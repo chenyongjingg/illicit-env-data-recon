@@ -253,4 +253,6 @@
 ## 终检
 - frozen_facts diff PASS（0 增删改；14 处去重）；reproduce_check **170/170 PASS**；traceability **58/58 PASS**；citation_audit 33/33 flags reviewed OK（新增 `main:64` `spc2026interp`）；numbering_audit PASS；正文无 `[UNVERIFIED]`；`[TODO: DOI]` 恰 1 处。
 - 投稿包重建（docx + pdf + md）；`submission_package_nc/` 含 `ROUND6_SUMMARY.md`、`illicit-env-data-recon_v1.0_zenodo.zip`、`zenodo_metadata.json`、`ZENODO_GITHUB_RELEASE_STEPS.md`。
-- GitHub `chenyongjingg/illicit-env-data-recon`（public）：主分支更新到 Round-6 快照，annotated tag `v1.0` 移到新提交（投稿前；该 tag 即将由 Zenodo 归档）。
+- GitHub `chenyongjingg/illicit-env-data-recon`（public）：主分支更新到 Round-6 快照（`b44974a`），其后又加一个「逐字节存储」提交并重建包，tag `v1.0` 指向最终 tip（投稿前；该 tag 即将由 Zenodo 归档）。新增 `.gitattributes`（`* -text`）并逐字节存储，使 `MANIFEST_SHA256.json`（729 条）在任意 clone、GitHub archive 与 Zenodo zip 中都成立（此前 CRLF→LF 规范化使抽样 202/400 条 manifest 哈希对不上 git 存储字节）；实测 tag→tip，7 个 raw 文件（含 manuscript_ns.md）哈希与 manifest 一致，无 `01_raw`/PII。
+
+★ 终检发现的缺陷（已修）：`pipeline/frozen_facts.py` 的 `diff` 分支残留 `open(wordcount_report.md, "w")` ⇒ 每次 `diff` 都把词数报告截成 0 字节；已删该行，用 `pipeline/wordcount_report.py` 重生成（1,639 B），重跑 `diff` 确认不再改动它；随后重建仓库包/投稿包并同步 GitHub。

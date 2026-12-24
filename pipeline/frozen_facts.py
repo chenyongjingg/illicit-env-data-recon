@@ -94,7 +94,6 @@ def main():
             L += ["## FAILURES", ""] + ["- " + f for f in fails]
         L += ["", "## Occurrence-count decreases that are de-duplication only (token still present elsewhere; allowed by the editing brief)", ""]
         L += (["- " + d for d in dedup] if dedup else ["(none)"])
-        wr = open(os.path.join(VAL, "wordcount_report.md"), "w", encoding="utf-8")
         open(os.path.join(VAL, "frozen_facts_diff.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
         print("RESULT:", "PASS" if not fails else "FAIL", "| dedup entries:", len(dedup))
         for f in fails: print("  FAIL:", f)

@@ -264,8 +264,12 @@
   "github": {
    "repo": "chenyongjingg/illicit-env-data-recon",
    "public": true,
-   "tag": "v1.0 (moved to Round-6 snapshot commit)"
+   "tag": "v1.0 -> tip commit (Round-6 snapshot b44974a + byte-exact storage .gitattributes + frozen_facts diff fix)",
+   "manifest": "729/729 match git blobs and raw GitHub files at v1.0"
   },
-  "package": "submission_package_nc/ rebuilt (docx + pdf + md; zenodo bundle + metadata + release steps + ROUND6_SUMMARY)"
+  "package": "submission_package_nc/ rebuilt (docx + pdf + md; zenodo bundle + metadata + release steps + ROUND6_SUMMARY)",
+  "fixes_at_final_check": [
+   "frozen_facts.py diff no longer opens wordcount_report.md for writing (it truncated the report); report regenerated (1,639 B); packages rebuilt"
+  ]
  }
 }
