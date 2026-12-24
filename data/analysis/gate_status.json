@@ -1,0 +1,78 @@
+{
+ "n_records": 40,
+ "n_direct": 29,
+ "n_direct_multi_source": 4,
+ "direct_multi_source_ids": [
+  "RED-CRT-001",
+  "RED-CRT-006",
+  "RED-CRT-007",
+  "RED-REG-001"
+ ],
+ "gate": "GO",
+ "disputed_fields_total": 2,
+ "triangulation_source_types": {
+  "structural": [
+   "court",
+   "news",
+   "procuratorate",
+   "regulator"
+  ],
+  "learning": [
+   "court",
+   "news",
+   "procuratorate",
+   "regulator"
+  ],
+  "demand": [
+   "court",
+   "news",
+   "procuratorate",
+   "regulator",
+   "telegram"
+  ],
+  "institutional": [
+   "academic",
+   "court",
+   "news",
+   "procuratorate",
+   "regulator"
+  ]
+ },
+ "M4_met": true,
+ "breakdown_source_type": {
+  "academic": 1,
+  "court": 10,
+  "darknet_index": 7,
+  "news": 9,
+  "procuratorate": 2,
+  "regulator": 9,
+  "telegram": 2
+ },
+ "breakdown_asset_type": {
+  "environmental_monitoring": 21,
+  "gis_layer": 8,
+  "location_trace": 7,
+  "other": 3,
+  "remote_sensing": 1
+ },
+ "breakdown_role": {
+  "brokerage": 4,
+  "demand": 5,
+  "full_chain": 3,
+  "supply": 28
+ },
+ "breakdown_tier": {
+  "acquisition": 7,
+  "monetization": 22,
+  "processing": 11
+ },
+ "breakdown_env_link": {
+  "direct": 29,
+  "indirect": 11
+ },
+ "breakdown_cross_validation": {
+  "multi_source": 5,
+  "single_source": 26,
+  "unverified": 9
+ }
+}

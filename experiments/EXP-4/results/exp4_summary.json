@@ -1,0 +1,72 @@
+{
+ "n_unit_points_base4": 4,
+ "median_base4": 3008.9,
+ "range_base4": [
+  170.0,
+  18576.51
+ ],
+ "n_unit_points_expanded10": 10,
+ "median_expanded10": 2792.7,
+ "range_expanded10": [
+  30.0,
+  18576.51
+ ],
+ "price_layer_expanded5": [
+  170.0,
+  2585.4,
+  3000,
+  8311.2,
+  18576.5
+ ],
+ "median_price_layer": 3000,
+ "proceeds_layer_expanded5": [
+  30.0,
+  45.6,
+  108.5,
+  3432.4,
+  6430.2
+ ],
+ "median_proceeds_layer": 108.5,
+ "log10_spread_expanded": 619.2,
+ "note": "Unit prices are amount / quantity reported in the source; layers: price = fees/receipts/contract price; proceeds = illegal gains confiscated or reported. Zhangzhou unit is per vehicle (3,000+ RMB) with 8 vehicles used; its quantity is vehicles, not reports.",
+ "expansion_entries": 14,
+ "expansion_new_cases": 13,
+ "total_records_base_plus_expansion": 53,
+ "main_records": 40,
+ "main_monitoring_records": 21,
+ "repeat_offense_counts_main": {
+  "unknown": 28,
+  "no": 9,
+  "yes": 3
+ },
+ "prosecution_year_counts_monitoring": {
+  "2018": 1,
+  "2024": 5,
+  "2025": 4,
+  "2023": 1,
+  "2011": 1,
+  "2022": 1,
+  "2026": 8
+ },
+ "enforcement_trigger_counts_monitoring": {
+  "数据异常+飞行检查": 1,
+  "检察办案": 1,
+  "巡检/数据异常": 1,
+  "重污染天气应急管控核查": 1,
+  "检查": 2,
+  "专家逐份核查/专项行动": 1,
+  "生态环境部帮扶组检查发现线索": 1,
+  "最高法典型案例": 1,
+  "比对测试发现数据失真": 1,
+  "专项监督帮扶": 1,
+  "监控视频时间不符": 1,
+  "行政处罚信息梳理": 1,
+  "线上筛查CALID异常数据": 1,
+  "现场检查": 1,
+  "数据核查": 1,
+  "现场检查+仪器使用记录比对": 1,
+  "专班现场核查": 1,
+  "国家安全机关工作发现": 2,
+  "国家安全/气象部门核查": 1
+ }
+}

@@ -1,0 +1,43 @@
+ahmia shapefile 3
+ahmia GIS data 100
+ahmia satellite imagery 100
+ahmia remote sensing 100
+ahmia location data 100
+ahmia phone location 100
+ahmia geolocation data 100
+ahmia NDVI 1
+ahmia land cover 100
+ahmia population data 100
+ahmia mobility data 100
+ahmia drone imagery 100
+ahmia LiDAR 49
+ahmia environmental data 100
+ahmia maps 100
+ahmia China satellite data 100
+ahmia China GIS shapefile 6
+ahmia huanjing jiance 0
+ahmia weijian shuju 0
+ahmia 位置 数据 54
+ahmia 遥感 影像 21
+ahmia 地图 数据 61
+ahmia 环境监测数据 31
+tg iran_shapefile 200
+tg gishusam 200
+tg GISData 200
+tg remotesensing 200
+comparison summary:
+  shapefile            n1=3    n2=3    common=3   new=0   missing=0  
+  GIS data             n1=100  n2=100  common=10  new=29  missing=0  
+  satellite imagery    n1=100  n2=100  common=10  new=30  missing=0  
+  remote sensing       n1=100  n2=100  common=10  new=30  missing=0  
+  location data        n1=100  n2=100  common=8   new=30  missing=0  
+  phone location       n1=100  n2=100  common=9   new=30  missing=0  
+  geolocation data     n1=100  n2=100  common=10  new=29  missing=0  
+  NDVI                 n1=1    n2=1    common=1   new=0   missing=0  
+  land cover           n1=100  n2=100  common=10  new=19  missing=0  
+  population data      n1=100  n2=100  common=10  new=29  missing=0  
+  mobility data        n1=100  n2=100  common=10  new=29  missing=0  
+  drone imagery        n1=100  n2=100  common=6   new=27  missing=0  
+  LiDAR                n1=49   n2=49   common=10  new=30  missing=0  
+  environmental data   n1=100  n2=100  common=10  new=29  missing=0  
+  maps                 n1=100  n2=100  common=10  new=30  missing=0  

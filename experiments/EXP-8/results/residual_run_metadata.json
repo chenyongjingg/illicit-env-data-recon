@@ -1,0 +1,18 @@
+{
+ "cities": [
+  "nanjing",
+  "beijing",
+  "shanghai"
+ ],
+ "rates": [
+  5,
+  10,
+  20
+ ],
+ "arms": [
+  "directional",
+  "random"
+ ],
+ "draws": 30,
+ "elapsed_s": 667.2
+}

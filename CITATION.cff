@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite the repository and the associated manuscript."
+title: "Pricing environmental compliance: data fraud and the integrity of climate-adaptation investment — replication data and code"
+type: software
+authors:
+  - family-names: "Chen"
+    given-names: "Yongjin"
+  - family-names: "Xue"
+    given-names: "Ziying"
+  - family-names: "Zhu"
+    given-names: "Songze"
+    email: "20196846@ppsuc.edu.cn"
+    affiliation: "People's Public Security University of China, Beijing 100038, China"
+version: "round3"
+date-released: "2026-12-24"
+license: "CC-BY-4.0"
+keywords:
+  - illicit environmental data
+  - compliance record falsification
+  - environmental monitoring
+  - label poisoning
+  - climate adaptation
+  - traceable priority setting
+references:
+  - type: article
+    title: "Pricing environmental compliance: data fraud and the integrity of climate-adaptation investment"
+    authors:
+      - family-names: "Chen"
+        given-names: "Yongjin"
+      - family-names: "Xue"
+        given-names: "Ziying"
+      - family-names: "Zhu"
+        given-names: "Songze"
+    year: 2026
+    notes: "Manuscript under submission; DOI to be inserted after publication"

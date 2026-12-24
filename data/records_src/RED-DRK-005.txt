@@ -1,0 +1,9 @@
+RECORD_ID: RED-DRK-005
+SOURCE_TYPE: darknet_index
+TITLE: DPF and EGR Delete Maps | PlateVault
+RETRIEVAL_DATE: 2026-12-24
+DOCS: ahmia.fi search index
+SOURCE_URLS: https://ahmia.fi/search/?q=maps
+
+--- EVIDENCE EXCERPTS (verbatim listing text returned by Ahmia index) ---
+DPF and EGR Delete Maps | PlateVault — VIN-specific remap files for emissions compliance workarounds.

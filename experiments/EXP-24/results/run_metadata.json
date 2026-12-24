@@ -1,0 +1,34 @@
+{
+ "l8_scene": "LC08_L2SP_120038_20210801_02_T1",
+ "l8_date": "2021-08-01",
+ "bbox": [
+  118.7,
+  31.92,
+  119.2,
+  32.22
+ ],
+ "crs": "EPSG:32650",
+ "res_m": 1000.0,
+ "grid_height": 35,
+ "grid_width": 48,
+ "n_cells": 727,
+ "candidates": 27,
+ "queried_at": "2026-12-24T19:42:05+08:00",
+ "source": "Microsoft Planetary Computer STAC landsat-c2-l2; signed asset URLs; Collection 2 Level-2",
+ "scenes": [
+  {
+   "scene": "LC09_L2SP_120038_20220812_02_T1",
+   "scene_datetime": "2022-08-12",
+   "cloud_cover_pct": 10.25,
+   "n_valid": 724
+  },
+  {
+   "scene": "LC09_L2SP_120038_20220711_02_T1",
+   "scene_datetime": "2022-07-11",
+   "cloud_cover_pct": 4.18,
+   "n_valid": 433
+  }
+ ],
+ "elapsed_s": 134.7,
+ "decoding": "ST_B10 DN*0.00341802+149.0-273.15 (C); SR DN*2.75e-5-0.2; QA_PIXEL bits 0-4 flagged; average resampling to 1-km UTM 50N; cells with cloud_frac<=0.10 kept"
+}

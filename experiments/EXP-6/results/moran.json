@@ -1,0 +1,56 @@
+[
+ {
+  "city": "nanjing",
+  "n": 727,
+  "n_blocks_5km": 73,
+  "fold_sizes_spatial": [
+   173,
+   110,
+   169,
+   172,
+   103
+  ],
+  "moran_I_LST": 0.533,
+  "p_LST": 0.001,
+  "moran_I_resid_rf_randomcv": 0.203,
+  "p_resid_randomcv": 0.001,
+  "moran_I_resid_rf_spatialcv": 0.278,
+  "p_resid_spatialcv": 0.001
+ },
+ {
+  "city": "beijing",
+  "n": 1379,
+  "n_blocks_5km": 63,
+  "fold_sizes_spatial": [
+   200,
+   367,
+   235,
+   379,
+   198
+  ],
+  "moran_I_LST": 0.552,
+  "p_LST": 0.001,
+  "moran_I_resid_rf_randomcv": 0.274,
+  "p_resid_randomcv": 0.001,
+  "moran_I_resid_rf_spatialcv": 0.391,
+  "p_resid_spatialcv": 0.001
+ },
+ {
+  "city": "shanghai",
+  "n": 1596,
+  "n_blocks_5km": 76,
+  "fold_sizes_spatial": [
+   340,
+   384,
+   211,
+   363,
+   298
+  ],
+  "moran_I_LST": 0.423,
+  "p_LST": 0.001,
+  "moran_I_resid_rf_randomcv": 0.222,
+  "p_resid_randomcv": 0.001,
+  "moran_I_resid_rf_spatialcv": 0.299,
+  "p_resid_spatialcv": 0.001
+ }
+]

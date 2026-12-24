@@ -1,0 +1,9 @@
+RECORD_ID: RED-DRK-003
+SOURCE_TYPE: darknet_index
+TITLE: Location history 30 days · Location · Leaked Halo
+RETRIEVAL_DATE: 2026-12-24
+DOCS: ahmia.fi search index
+SOURCE_URLS: https://ahmia.fi/search/?q=location+data
+
+--- EVIDENCE EXCERPTS (verbatim listing text returned by Ahmia index) ---
+Location history 30 days · Location · Leaked Halo — Location history 30 days: Thirty days of saved location points with timestamps and place names. Sample day sent as proof. Location...

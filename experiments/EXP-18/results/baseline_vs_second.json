@@ -1,0 +1,200 @@
+{
+ "shapefile": {
+  "n_baseline": 3,
+  "n_second": 3,
+  "n_common": 3,
+  "n_new": 0,
+  "n_missing": 0,
+  "new_titles": []
+ },
+ "GIS data": {
+  "n_baseline": 100,
+  "n_second": 100,
+  "n_common": 10,
+  "n_new": 29,
+  "n_missing": 0,
+  "new_titles": [
+   "Abyss DATA No description provided vafei4gep45sc2lresqsrx7pclakatga43nzeqwacyjwy2k35lbobdyd.onion — 3 weeks, 1 day —",
+   "Abyss-data No description provided 3ev4metjirohtdpshsqlkrqcmxq6zu3d7obrdhglpy5jpbr7whmlfgqd.onion — 4 days, 11 hours —",
+   "AiLock Data Leaks No description provided dhnsppqjaaa22lsqxl2tfhji4ca43743kubltnodvsft3hkvai77p6ad.onion — 3 weeks, 1 day —",
+   "BIG DATA No description provided bfdforumon7c2iprvgeqmdlbczvwahbqgz2y7ft5uodmijfl4tbqvnad.onion — 2 weeks, 2 days —",
+   "Big Data No description provided lsnonion2dv35xqlfv2batqdhyasi7oa734h7t4z2py43de4wb6jlyad.onion — 3 weeks, 1 day —"
+  ]
+ },
+ "satellite imagery": {
+  "n_baseline": 100,
+  "n_second": 100,
+  "n_common": 10,
+  "n_new": 30,
+  "n_missing": 0,
+  "new_titles": [
+   "5MEO DMT 1ml Vice City Labs (Cart+Battery) - Darkweb Dispensary START YOUR JOURNEY WITH 5MEO DMT 1ml Vice City Labs (Cart+Battery) gaklwru23azbl753erocd63e7ez3vzgvv2l6vwvcsztldle5qvsxkoid.onion — 1 da",
+   "Astrofotografie No description provided arrrrv3dzzoluxubt3p24lpn7qu4rxuem3fb4kcmboji3dgpkgt4b2ad.onion — 3 weeks, 1 day —",
+   "Best Spyware for Tracking Phones 2026 | Pro Hackers - Pro Hackers Published on November 19, 2026 | By Pro Hackers Team | Reading time: 37 minutes csvpae7udaf5eg2dah5fw3oi375jo4qktugpptdi6rdcw2pf35mwzs",
+   "Buy Counterfeit £20 GBP Notes - Alpha Market Buy Counterfeit £20 GBP Notes nhwgwluvixuvjxrlk2fx4rkytoxkz6ouiqdeaqxutiwsfyggkti6jwid.onion — 2 weeks —",
+   "Buy Indian Rupee Notes Online - UMBRA MARKET Buy Indian Rupee Notes Online The Indian Rupee (INR) is the official currency of India and an important part of the country's economic and cultural heritag"
+  ]
+ },
+ "remote sensing": {
+  "n_baseline": 100,
+  "n_second": 100,
+  "n_common": 10,
+  "n_new": 30,
+  "n_missing": 0,
+  "new_titles": [
+   "Android Remote Implant | NullRoute Exchange Full device control: SMS, gallery, mic, live location. picfbg4toz5azymdfsyq5ljwal5wujblehlbfkfkzhrmpmkljigmbxqd.onion — 1 day, 12 hours —",
+   "Audit Section Remote Entry | LedgerHunt Remote access inside audit firm case management fspu56eoyk5wnndu3gmdcasxawal3by7tzyajpy6diso7hzkpj4qycyd.onion — 1 day, 10 hours —",
+   "Chrome Remote Desktop Grab | TraceVector Decrypt CRD host config and pair as trusted device. 6yijxgb5yxrpyny3slkeab7f4i6nfysz2fgjjgvprciyp6ore3coxlyd.onion — 14 hours, 11 minutes —",
+   "Desktop Remote Implant | NullSector Intel Persistent implant on target laptop, live screen and file access. j5r4xanw5sds2b3cdh7dofcbwyeclcgizh25tn427rpjmidtw3y43qqd.onion — 1 day, 11 hours —",
+   "Hardware Wallet Remote Compromise | WhoisVault Ledger/Trezor access from infected host machine. ppz24dsjho3kla76c5bzydpkpd5xvh5n2umrkr7sjls5e6xvi7r5l6qd.onion — 11 hours, 5 minutes —"
+  ]
+ },
+ "location data": {
+  "n_baseline": 100,
+  "n_second": 100,
+  "n_common": 8,
+  "n_new": 30,
+  "n_missing": 0,
+  "new_titles": [
+   "Alex Xu's Resume Location: Email: cgit: No description provided duwq3shurnywtxq5z76dbcy7gbqyjgel4vzauxupuc4v773tiyxif5qd.onion — 3 weeks, 1 day —",
+   "Cache-Based Location Lookup | NumStrike Unbarred location confidence radius from carrier cache. gbxubrsazxwku6mvu4oz44kyqa7uaziw5mmaxe6a4x624eibx6o7srqd.onion — 1 day, 9 hours —",
+   "Clamped Car Location Sweep | PlateTrace Locate seized or clamped vehicles from plate and postcode. kuzmxxkziuv3nerqslr3sguwzf34fo3si72672dvoh42muzdnoroioyd.onion — 12 hours, 35 minutes —",
+   "Cold Storage Location Inference | TraceLayer Physical signer and vault location inferred from habits and mail. yn7m6mr6i5tqa2z3gr3wc6ilyx5h2bnvteetud5bnkcv4dedmollzoqd.onion — 1 day, 14 hours —",
+   "Device location history · Phone · Cipherbolt Device location history: Location pulled from account and app sources. Useful where the phone is off but the accounts are still live. Phone from Cipherbolt"
+  ]
+ },
+ "phone location": {
+  "n_baseline": 100,
+  "n_second": 100,
+  "n_common": 9,
+  "n_new": 30,
+  "n_missing": 0,
+  "new_titles": [
+   "Alex Xu's Resume Location: Email: cgit: No description provided duwq3shurnywtxq5z76dbcy7gbqyjgel4vzauxupuc4v773tiyxif5qd.onion — 3 weeks, 1 day —",
+   "Cache-Based Location Lookup | NumStrike Unbarred location confidence radius from carrier cache. gbxubrsazxwku6mvu4oz44kyqa7uaziw5mmaxe6a4x624eibx6o7srqd.onion — 1 day, 9 hours —",
+   "Clamped Car Location Sweep | PlateTrace Locate seized or clamped vehicles from plate and postcode. kuzmxxkziuv3nerqslr3sguwzf34fo3si72672dvoh42muzdnoroioyd.onion — 12 hours, 35 minutes —",
+   "Cold Storage Location Inference | TraceLayer Physical signer and vault location inferred from habits and mail. yn7m6mr6i5tqa2z3gr3wc6ilyx5h2bnvteetud5bnkcv4dedmollzoqd.onion — 1 day, 14 hours —",
+   "Data location note · Compliance · OctetHollow Data location note: Records where an address resolves and which registry holds it. Plain wording for a processor or transfer file. Compliance from… mugrfw"
+  ]
+ },
+ "geolocation data": {
+  "n_baseline": 100,
+  "n_second": 100,
+  "n_common": 10,
+  "n_new": 29,
+  "n_missing": 0,
+  "new_titles": [
+   "Abyss DATA No description provided vafei4gep45sc2lresqsrx7pclakatga43nzeqwacyjwy2k35lbobdyd.onion — 3 weeks, 1 day —",
+   "Abyss-data No description provided 3ev4metjirohtdpshsqlkrqcmxq6zu3d7obrdhglpy5jpbr7whmlfgqd.onion — 4 days, 11 hours —",
+   "AiLock Data Leaks No description provided dhnsppqjaaa22lsqxl2tfhji4ca43743kubltnodvsft3hkvai77p6ad.onion — 3 weeks, 1 day —",
+   "BIG DATA No description provided bfdforumon7c2iprvgeqmdlbczvwahbqgz2y7ft5uodmijfl4tbqvnad.onion — 2 weeks, 2 days —",
+   "Big Data No description provided lsnonion2dv35xqlfv2batqdhyasi7oa734h7t4z2py43de4wb6jlyad.onion — 3 weeks, 1 day —"
+  ]
+ },
+ "NDVI": {
+  "n_baseline": 1,
+  "n_second": 1,
+  "n_common": 1,
+  "n_new": 0,
+  "n_missing": 0,
+  "new_titles": []
+ },
+ "land cover": {
+  "n_baseline": 100,
+  "n_second": 100,
+  "n_common": 10,
+  "n_new": 19,
+  "n_missing": 0,
+  "new_titles": [
+   "AMAZON ⭐ AMAZON GIFT ⭐ AMAZON GIFT CARDS ⭐ MONEY TRANSFERS Amazon Land is the best Amazon Gift Cards seller on the TorMart - Multisig Escrow Marketplace ⭐ AMAZON GIFT CARDS secure and untraceable! ⭐ T",
+   "Amazon Land No description provided 2hek7b3bml77x7q2uvsqcmzoagb2gw5gf2oqaqhue7tfipfby3bhmzqd.onion — 3 weeks, 1 day —",
+   "Amazon Land No description provided deepmehruhlkmelzffkpcxathectjtnanzkgk7xw7ibuj6qieubpecqd.onion — 1 day, 9 hours —",
+   "Amazon Land No description provided deepmej5tgxnpsmdgtvfghdg4dc2jwsddao473qtjmnbvs47dhxn3pid.onion — 3 weeks, 1 day —",
+   "Cover message and vacation set · support inbox · TicketVeil Cover message and vacation set: Writes and applies an out of office and cover message on the support mailbox with the right dates. Sample wo"
+  ]
+ },
+ "population data": {
+  "n_baseline": 100,
+  "n_second": 100,
+  "n_common": 10,
+  "n_new": 29,
+  "n_missing": 0,
+  "new_titles": [
+   "Abyss DATA No description provided vafei4gep45sc2lresqsrx7pclakatga43nzeqwacyjwy2k35lbobdyd.onion — 3 weeks, 1 day —",
+   "Abyss-data No description provided 3ev4metjirohtdpshsqlkrqcmxq6zu3d7obrdhglpy5jpbr7whmlfgqd.onion — 4 days, 11 hours —",
+   "AiLock Data Leaks No description provided dhnsppqjaaa22lsqxl2tfhji4ca43743kubltnodvsft3hkvai77p6ad.onion — 3 weeks, 1 day —",
+   "BIG DATA No description provided bfdforumon7c2iprvgeqmdlbczvwahbqgz2y7ft5uodmijfl4tbqvnad.onion — 2 weeks, 2 days —",
+   "Big Data No description provided lsnonion2dv35xqlfv2batqdhyasi7oa734h7t4z2py43de4wb6jlyad.onion — 3 weeks, 1 day —"
+  ]
+ },
+ "mobility data": {
+  "n_baseline": 100,
+  "n_second": 100,
+  "n_common": 10,
+  "n_new": 29,
+  "n_missing": 0,
+  "new_titles": [
+   "Abyss DATA No description provided vafei4gep45sc2lresqsrx7pclakatga43nzeqwacyjwy2k35lbobdyd.onion — 3 weeks, 1 day —",
+   "Abyss-data No description provided 3ev4metjirohtdpshsqlkrqcmxq6zu3d7obrdhglpy5jpbr7whmlfgqd.onion — 4 days, 11 hours —",
+   "AiLock Data Leaks No description provided dhnsppqjaaa22lsqxl2tfhji4ca43743kubltnodvsft3hkvai77p6ad.onion — 3 weeks, 1 day —",
+   "BIG DATA No description provided bfdforumon7c2iprvgeqmdlbczvwahbqgz2y7ft5uodmijfl4tbqvnad.onion — 2 weeks, 2 days —",
+   "Big Data No description provided lsnonion2dv35xqlfv2batqdhyasi7oa734h7t4z2py43de4wb6jlyad.onion — 3 weeks, 1 day —"
+  ]
+ },
+ "drone imagery": {
+  "n_baseline": 100,
+  "n_second": 100,
+  "n_common": 6,
+  "n_new": 27,
+  "n_missing": 0,
+  "new_titles": [
+   "/intel/ - Intelligence No description provided 6j6f4u6kagclscu4jan7nqn4rumq6dnm4el7egzrqalqxx7a42rk56yd.onion — 3 weeks, 1 day —",
+   "Backpack Drone Jammer with High Power, 6-band WiFi GPS up to 500m - Dark Web Market Backpack Drone Jammer with High Power, 6-band WiFi GPS up to 500m zc6wjj5i24jpnbko4htsf6hvrpwv6cdzst2ozrsc7cnr7flwk3",
+   "BitStore | DJI Phantom 2 Vision+ PLUS V3.0 Quadcopter DRONE CAMERA 14MP No description provided bitstordaj3gl4rqgnrys55tf25nj63y5jgdzz7mur3g2grof2izxfad.onion — 3 weeks, 1 day —",
+   "Buy Indian Rupee Notes Online - UMBRA MARKET Buy Indian Rupee Notes Online The Indian Rupee (INR) is the official currency of India and an important part of the country's economic and cultural heritag",
+   "Code of Conduct - DebConf 22 No description provided p6eqtjmvwkiw2pteelfqi4oj4nqwzb64xdvacijuavclxhcpqostipad.onion — 3 weeks, 1 day —"
+  ]
+ },
+ "LiDAR": {
+  "n_baseline": 49,
+  "n_second": 49,
+  "n_common": 10,
+  "n_new": 30,
+  "n_missing": 0,
+  "new_titles": [
+   "Aceitando Monero | Monero - seguro, privado, não rastreável A guide on how to accept a payment in Monero using the GUI wallet monerotoruzizulg5ttgat2emf4d6fbmiea25detrmmy7erypseyteyd.onion — 1 week, 3",
+   "Blog Oficial do Bitcoin Mixer - Guias e Notícias do Projeto Quer saber mais o que é o mixer bitcoin e como funciona? Guias completos e informações detalhadas podem ser encontradas em nosso blog oficia",
+   "Carded iPhone 14 PRO Available-Money Transfer Carded iPhone 14 PRO Available.We do this using a completely secure and untraceable method. Please wait for 5 minutes for the delivery. uup2rvuxzyfbrd3xik",
+   "IPhone 13 Pro Max 5G 512GB - Graphite - Buy Apple product Buy product Apple iPhone, iPad Apple, MacBook Apple, Watch Apple ahfx7erpoljwqvaf6wyzk4bxeuynccmywjc5boseuycbozl6lu5mltqd.onion — 3 weeks —",
+   "IPhone 13 Pro Max 5G 512GB - Graphite - Buy Apple product Buy product Apple iPhone, iPad Apple, MacBook Apple, Watch Apple ayepjmw5uz2vu4arjegsbrfazm2di4tq46rlhkbxj2sefzrga5fq7uid.onion — 3 weeks —"
+  ]
+ },
+ "environmental data": {
+  "n_baseline": 100,
+  "n_second": 100,
+  "n_common": 10,
+  "n_new": 29,
+  "n_missing": 0,
+  "new_titles": [
+   "Abyss DATA No description provided vafei4gep45sc2lresqsrx7pclakatga43nzeqwacyjwy2k35lbobdyd.onion — 3 weeks, 1 day —",
+   "Abyss-data No description provided 3ev4metjirohtdpshsqlkrqcmxq6zu3d7obrdhglpy5jpbr7whmlfgqd.onion — 4 days, 11 hours —",
+   "AiLock Data Leaks No description provided dhnsppqjaaa22lsqxl2tfhji4ca43743kubltnodvsft3hkvai77p6ad.onion — 3 weeks, 1 day —",
+   "BIG DATA No description provided bfdforumon7c2iprvgeqmdlbczvwahbqgz2y7ft5uodmijfl4tbqvnad.onion — 2 weeks, 2 days —",
+   "Big Data No description provided lsnonion2dv35xqlfv2batqdhyasi7oa734h7t4z2py43de4wb6jlyad.onion — 3 weeks, 1 day —"
+  ]
+ },
+ "maps": {
+  "n_baseline": 100,
+  "n_second": 100,
+  "n_common": 10,
+  "n_new": 30,
+  "n_missing": 0,
+  "new_titles": [
+   "ApophisOS Devices — Full Linux. Always. Any Hardware. ApophisOS pre-installed devices. Pay with Monero, Bitcoin, Kaspa or Litecoin. Free shipping in the US. jop4hyqffh5e4fhnovjtxmr7lcrt2n3zg65gw7c22wk",
+   "Bitcoin Base : What is it? : Wiki Wiki : Bitcoin Base Answers : invest5fhdmfx6i6quradhfn6bdob3vrgwmuoqdbf7zrjv336gyy4gid.onion — 3 weeks, 1 day —",
+   "Bitcoin Devs Should Be Learning Isogeny Cryptography How isogenies can solve Bitcoin's Quantum problems conduit4u4zsimbgvcatj6lyy36ot6k7w7bvbvivgwhbgzs7gfds7qad.onion — 3 weeks, 1 day —",
+   "Buy MDMA Crystal Powder – Molly For Sale – Cocaine, Ecstasy, Cannabis Prescriptions No description provided 6mtovhtejlwovln5lq6bnkvldjb3wvcmuoz3ff7qlits2yuqmb7s5vyd.onion — 9 hours, 54 minutes —",
+   "Debconf3 - Oslo No description provided ctndhon5ms5qw4zvip4lirgofkgs5f6pmxnloszzssftudzo34rbeyad.onion — 3 weeks, 1 day —"
+  ]
+ }
+}

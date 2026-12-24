@@ -1,0 +1,1477 @@
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/compliance_engine.py audit
+# Audit log summary
+
+- Generated: 2026-12-24T19:33:02+08:00 (Asia/Shanghai)
+- Engine: `pipeline/compliance_engine.py` (separate process; allowlist `config/allowlist.json`; rate limit 5 s/host).
+- **Timing note:** reconnaissance fetches were executed before this engine existed; the engine was run post hoc over the stored snapshots and corpus. Rate limiting was not enforced on those fetches. This is disclosed in the report.
+- Documents scanned: 127; characters: 1585932
+- PII pattern hits: 18-digit ID 0; 11-digit mobile 1; passport-like 0 (total 1). No hit triggers a stored raw value; any future text passing through `pseudonymise()` is tokenised and the mapping is Fernet-encrypted at `data/pii/mapping.enc.json`.
+- Fetched URLs audited: 135; outside allowlist: 12
+- No .onion host was visited; Ahmia was queried through its public search page only. Telegram was read through `t.me/s/*` public preview pages only (no account, no joining, no interaction).
+- Raw snapshot directories `01_raw/` are kept local and are not part of any submission package.
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/screener.py
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\jieba\_compat.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+docs: 87 relevant: 44 non-relevant: 43
+A: {'auc': 0.895877378435518, 'precision': 0.8666666666666667, 'recall': 0.8863636363636364, 'f1': 0.8764044943820225, 'cm': [[37, 6], [5, 39]]}
+B: {'auc': 0.8937632135306555, 'precision': 0.8444444444444444, 'recall': 0.8636363636363636, 'f1': 0.8539325842696629, 'cm': [[36, 7], [6, 38]]}
+cross-model disagreement on same corpus: 0.023
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/reliability.py
+round: round2 (A vs B2) | records: 40
+  asset_type                       kappa=0.923  agree=0.95  disagree=2
+  transaction_role                 kappa=0.516  agree=0.775 disagree=9
+  chain_tier                       kappa=0.652  agree=0.8   disagree=8
+  evidence_of_environmental_link   kappa=0.88   agree=0.95  disagree=2
+  actors.type                      kappa=0.653  agree=0.775 disagree=9
+  cross_validation_status          kappa=0.806  agree=0.9   disagree=4
+  mech.structural                  kappa=0.434  agree=0.812 disagree=15
+  mech.learning                    kappa=0.44   agree=0.863 disagree=11
+  mech.demand                      kappa=0.155  agree=0.688 disagree=24
+  mech.institutional               kappa=0.338  agree=0.775 disagree=17
+  price_or_quantity                kappa=None   agree=0.375 disagree=25
+  actors.role                      kappa=None   agree=0.0   disagree=40
+kappa>=0.75 share: 0.3 | below: ['transaction_role', 'chain_tier', 'actors.type', 'mech.structural', 'mech.learning', 'mech.demand', 'mech.institutional']
+arbitration items: 93 across 33 records
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/finalize.py
+{
+ "n_records": 40,
+ "n_direct": 29,
+ "n_direct_multi_source": 4,
+ "direct_multi_source_ids": [
+  "RED-CRT-001",
+  "RED-CRT-006",
+  "RED-CRT-007",
+  "RED-REG-001"
+ ],
+ "gate": "GO",
+ "disputed_fields_total": 2,
+ "triangulation_source_types": {
+  "structural": [
+   "court",
+   "news",
+   "procuratorate",
+   "regulator"
+  ],
+  "learning": [
+   "court",
+   "news",
+   "procuratorate",
+   "regulator"
+  ],
+  "demand": [
+   "court",
+   "news",
+   "procuratorate",
+   "regulator",
+   "telegram"
+  ],
+  "institutional": [
+   "academic",
+   "court",
+   "news",
+   "procuratorate",
+   "regulator"
+  ]
+ },
+ "M4_met": true,
+ "breakdown_source_type": {
+  "academic": 1,
+  "court": 10,
+  "darknet_index": 7,
+  "news": 9,
+  "procuratorate": 2,
+  "regulator": 9,
+  "telegram": 2
+ },
+ "breakdown_asset_type": {
+  "environmental_monitoring": 21,
+  "gis_layer": 8,
+  "location_trace": 7,
+  "other": 3,
+  "remote_sensing": 1
+ },
+ "breakdown_role": {
+  "brokerage": 4,
+  "demand": 5,
+  "full_chain": 3,
+  "supply": 28
+ },
+ "breakdown_tier": {
+  "acquisition": 7,
+  "monetization": 22,
+  "processing": 11
+ },
+ "breakdown_env_link": {
+  "direct": 29,
+  "indirect": 11
+ },
+ "breakdown_cross_validation": {
+  "multi_source": 5,
+  "single_source": 26,
+  "unverified": 9
+ }
+}
+db written: D:\Foresets\illicit_env_data_recon_2026-12-24\data\illicit_env.sqlite
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/sensitivity.py
+{
+ "structural": {
+  "primary_mean": 0.6,
+  "all_A_mean": 0.6,
+  "all_B_mean": 0.6,
+  "delta_if_all_A": 0.0,
+  "delta_if_all_B": 0.0
+ },
+ "learning": {
+  "primary_mean": 0.325,
+  "all_A_mean": 0.325,
+  "all_B_mean": 0.325,
+  "delta_if_all_A": 0.0,
+  "delta_if_all_B": 0.0
+ },
+ "demand": {
+  "primary_mean": 0.675,
+  "all_A_mean": 0.675,
+  "all_B_mean": 0.675,
+  "delta_if_all_A": 0.0,
+  "delta_if_all_B": 0.0
+ },
+ "institutional": {
+  "primary_mean": 0.825,
+  "all_A_mean": 0.825,
+  "all_B_mean": 0.775,
+  "delta_if_all_A": 0.0,
+  "delta_if_all_B": -0.05
+ }
+}
+disputed record-fields: 2
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/prices.py
+prices: 28 | legal anchors: 5
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/figures.py
+figures written to D:\Foresets\illicit_env_data_recon_2026-12-24\data\figures
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/make_report.py
+report written
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/final_status.py
+FINAL STATUS — Illicit Environmental Data Market study
+Generated: 2026-12-24T19:33:32+08:00 (Asia/Shanghai)
+
+Total records: 40
+Direct environmental-link records: 29
+Direct AND multi-source records: 4 (RED-CRT-001, RED-CRT-006, RED-CRT-007, RED-REG-001)
+CONCLUSION: GO (pre-registered gate: >=1 direct multi-source record)
+Circuit breaker (direct records < 10 after M2): NOT triggered (29 >= 10)
+
+Reliability round 1 (A vs B, paraphrased codebook): share of fields with kappa>=0.75 = 20%
+  asset_type=0.96; transaction_role=0.62; chain_tier=0.45; evidence_of_environmental_link=0.74; actors.type=0.60; cross_validation_status=0.76; mech.structural=0.53; mech.learning=0.39; mech.demand=0.44; mech.institutional=0.36
+Reliability round 2 (A vs B2, revised codebook with hard rules; final): share kappa>=0.75 = 30%
+  asset_type=0.92; transaction_role=0.52; chain_tier=0.65; evidence_of_environmental_link=0.88; actors.type=0.65; cross_validation_status=0.81; mech.structural=0.43; mech.learning=0.44; mech.demand=0.15; mech.institutional=0.34
+  Fields >=0.75: asset_type, evidence_of_environmental_link, cross_validation_status
+  Fields <0.75 (arbitrated): transaction_role, chain_tier, actors.type, mech.structural, mech.learning, mech.demand, mech.institutional
+Disputed record-fields after arbitration: 2
+Sensitivity (mechanism mean if disputed fields took all-A vs all-B instead of primary):
+  structural: primary 0.600 | all-A 0.600 (delta +0.000) | all-B 0.600 (delta +0.000)
+  learning: primary 0.325 | all-A 0.325 (delta +0.000) | all-B 0.325 (delta +0.000)
+  demand: primary 0.675 | all-A 0.675 (delta +0.000) | all-B 0.675 (delta +0.000)
+  institutional: primary 0.825 | all-A 0.825 (delta +0.000) | all-B 0.775 (delta -0.050)
+
+Milestones:
+  M1  Collection + screener: PARTIAL — all 12 keyword groups + legal anchors executed via 360 Search/WebSearch/direct sites; wenshu.court.gov.cn yielded 0 machine-readable judgments (substituted per protocol); screener AUC 0.896 (>=0.85: PASS), precision 0.87, recall 0.89, n=87 docs.
+  M2  Dual coding + cases: PARTIAL — kappa>=0.75 field share 30% (gate >=80%: FAIL); case files 9 (>=5: PASS), each with timeline + role network + price points + 3 verified verbatim quotes.
+  M3  Longitudinal cohort: PENDING — 1 baseline snapshot(s) (t0 2026-12-24); 8-week series not achievable in-session and not fabricated.
+  M4  Mechanism triangulation: PASS — structural: court, news, procuratorate, regulator; learning: court, news, procuratorate, regulator; demand: court, news, procuratorate, regulator, telegram; institutional: academic, court, news, procuratorate, regulator
+  M5  Outputs: PASS — 5 figures (300 dpi PNG + PDF), mechanism matrix CSV, captions, methods draft, limitations.
+
+Access gaps: wenshu 0 full texts; 12309 not systematically harvested; Taobao/Xianyu search not machine-readable; FTC primary page 404 from host (law-firm summary used); 2 Telegram channels; Ahmia public index only.
+Compliance: separate-process engine run post hoc over 103 snapshots; 0 ID/passport hits; 1 mobile-pattern hit; 0 URLs outside allowlist v1.1 (9 before amendment); no .onion visited; no account/interaction.
+Decision: GO on the scoping gate; M2 reliability gate NOT met after one repair round (downgraded to exploratory coding with arbitration and sensitivity); M3 pending calendar time.
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/price_layers.py
+{
+ "mixed_four_base": [
+  170.0,
+  2585.4,
+  3432.4,
+  18576.5
+ ],
+ "mixed_four_median": 3008.9,
+ "mixed_four_leave_one_out_median": {
+  "RED-REG-004": 3432.4,
+  "RED-REG-002": 3432.4,
+  "RED-CRT-006": 2585.4,
+  "RED-CRT-007": 2585.4
+ },
+ "price_only_three": [
+  170.0,
+  2585.4,
+  18576.5
+ ],
+ "price_only_median": 2585.4,
+ "proceeds_only": [
+  3432.4
+ ],
+ "shenzhen_denominator_1900_2000_2100": [
+  178.9,
+  170.0,
+  161.9
+ ],
+ "xiamen_fee_per_report_if_receipts_cover_100_80_50pct_of_fees": [
+  2585.4,
+  3231.7,
+  5170.7
+ ],
+ "pudong_denominator_1000_to_1999": [
+  1140.0,
+  570.3
+ ],
+ "ordering_robust": "Shenzhen is the lowest and Nanjing the highest under all variants; whether Xiamen exceeds Xi'an depends on which share of fees the bank receipts cover (at 50% coverage Xiamen 5,171 > Xi'an 3,432)."
+}
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/manuscript_data.py
+[
+ {
+  "asset_type": "environmental_monitoring",
+  "records": 21,
+  "source_types": "court;news;procuratorate;regulator",
+  "direct": 21,
+  "indirect_or_none": 0,
+  "multi_source": 4,
+  "single_source": 17,
+  "unverified": 0,
+  "n_unit_price_points": 4,
+  "unit_price_median_rmb": 3004.4,
+  "unit_price_range_rmb": "170.0-18576.5",
+  "example_records": "RED-CRT-001, RED-CRT-002, RED-CRT-003, RED-CRT-004"
+ },
+ {
+  "asset_type": "location_trace",
+  "records": 7,
+  "source_types": "academic;court;darknet_index;news;procuratorate",
+  "direct": 0,
+  "indirect_or_none": 7,
+  "multi_source": 1,
+  "single_source": 4,
+  "unverified": 2,
+  "n_unit_price_points": 3,
+  "unit_price_median_rmb": 9.2,
+  "unit_price_range_rmb": "1.9-1140.0",
+  "example_records": "RED-CRT-010, RED-CRT-011, RED-CRT-012, RED-DRK-003"
+ },
+ {
+  "asset_type": "gis_layer",
+  "records": 8,
+  "source_types": "darknet_index;news;telegram",
+  "direct": 7,
+  "indirect_or_none": 1,
+  "multi_source": 0,
+  "single_source": 3,
+  "unverified": 5,
+  "n_unit_price_points": 1,
+  "unit_price_median_rmb": 5714.3,
+  "unit_price_range_rmb": "5714.3-5714.3",
+  "example_records": "RED-DRK-001, RED-DRK-002, RED-DRK-008, RED-SEC-001"
+ },
+ {
+  "asset_type": "remote_sensing",
+  "records": 1,
+  "source_types": "darknet_index",
+  "direct": 1,
+  "indirect_or_none": 0,
+  "multi_source": 0,
+  "single_source": 0,
+  "unverified": 1,
+  "n_unit_price_points": 0,
+  "unit_price_median_rmb": "",
+  "unit_price_range_rmb": "",
+  "example_records": "RED-DRK-007"
+ },
+ {
+  "asset_type": "other",
+  "records": 3,
+  "source_types": "darknet_index;news",
+  "direct": 0,
+  "indirect_or_none": 3,
+  "multi_source": 0,
+  "single_source": 2,
+  "unverified": 1,
+  "n_unit_price_points": 4,
+  "unit_price_median_rmb": 800.0,
+  "unit_price_range_rmb": "300.0-1400.0",
+  "example_records": "RED-DRK-005, RED-ECM-001, RED-ECM-002"
+ }
+]
+legal anchors: 5
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/make_analysis_notes.py
+written analysis notes
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/fig_prisma.py
+prisma written
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\experiments/EXP-4/exp4_expansion.py
+{
+ "n_unit_points_base4": 4,
+ "median_base4": 3008.9,
+ "range_base4": [
+  170.0,
+  18576.51
+ ],
+ "n_unit_points_expanded10": 10,
+ "median_expanded10": 2792.7,
+ "range_expanded10": [
+  30.0,
+  18576.51
+ ],
+ "price_layer_expanded5": [
+  170.0,
+  2585.4,
+  3000,
+  8311.2,
+  18576.5
+ ],
+ "median_price_layer": 3000,
+ "proceeds_layer_expanded5": [
+  30.0,
+  45.6,
+  108.5,
+  3432.4,
+  6430.2
+ ],
+ "median_proceeds_layer": 108.5,
+ "log10_spread_expanded": 619.2,
+ "note": "Unit prices are amount / quantity reported in the source; layers: price = fees/receipts/contract price; proceeds = illegal gains confiscated or reported. Zhangzhou unit is per vehicle (3,000+ RMB) with 8 vehicles used; its quantity is vehicles, not reports.",
+ "expansion_entries": 14,
+ "expansion_new_cases": 13,
+ "total_records_base_plus_expansion": 53,
+ "main_records": 40,
+ "main_monitoring_records": 21,
+ "repeat_offense_counts_main": {
+  "unknown": 28,
+  "no": 9,
+  "yes": 3
+ },
+ "prosecution_year_counts_monitoring": {
+  "2018": 1,
+  "2024": 5,
+  "2025": 4,
+  "2023": 1,
+  "2011": 1,
+  "2022": 1,
+  "2026": 8
+ },
+ "enforcement_trigger_counts_monitoring": {
+  "数据异常+飞行检查": 1,
+  "检察办案": 1,
+  "巡检/数据异常": 1,
+  "重污染天气应急管控核查": 1,
+  "检查": 2,
+  "专家逐份核查/专项行动": 1,
+  "生态环境部帮扶组检查发现线索": 1,
+  "最高法典型案例": 1,
+  "比对测试发现数据失真": 1,
+  "专项监督帮扶": 1,
+  "监控视频时间不符": 1,
+  "行政处罚信息梳理": 1,
+  "线上筛查CALID异常数据": 1,
+  "现场检查": 1,
+  "数据核查": 1,
+  "现场检查+仪器使用记录比对": 1,
+  "专班现场核查": 1,
+  "国家安全机关工作发现": 2,
+  "国家安全/气象部门核查": 1
+ }
+}
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\experiments/EXP-12/exp12_robustness.py
+                         field  n_coders   A_B  A_B2   A_D  B_B2   B_D  B2_D  fleiss_kappa  mean_modal_agreement
+                    asset_type         4 0.961 0.923 0.921 0.883 0.960 0.922         0.928                 0.969
+              transaction_role         4 0.623 0.516 0.428 0.490 0.454 0.650         0.523                 0.869
+                    chain_tier         4 0.449 0.652 0.543 0.498 0.405 0.688         0.529                 0.844
+evidence_of_environmental_link         4 0.740 0.880 0.772 0.795 0.684 0.881         0.793                 0.956
+                   actors.type         4 0.604 0.653 0.777 0.379 0.619 0.660         0.617                 0.869
+       cross_validation_status         4 0.764 0.806 0.806 0.954 0.954 1.000         0.883                 0.969
+               mech.structural         4 0.534 0.434 0.495 0.665 0.731 0.835         0.543                 0.863
+                 mech.learning         4 0.391 0.440 0.440 0.780 0.780 1.000         0.538                 0.906
+                   mech.demand         4 0.440 0.155 0.193 0.536 0.603 0.915         0.387                 0.787
+            mech.institutional         4 0.362 0.338 0.158 0.644 0.409 0.442         0.305                 0.781
+
+[reuse] experiments/EXP-1/exp1_poisoning.py (output exists: experiments/EXP-1/results/draws.csv; use --force-heavy to rerun)
+
+[reuse] experiments/EXP-7/exp7_sensitivity.py (output exists: experiments/EXP-7/results/draws.csv; use --force-heavy to rerun)
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\experiments/EXP-7/exp7_summarise.py
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+{
+ "n_contrast_tests": 216,
+ "n_sig_bh05": 197,
+ "n_ties": 15,
+ "n_negative": 0,
+ "n_positive": 201,
+ "n_nonpositive": 15,
+ "min_contrast": 0.0,
+ "max_contrast": 100.0,
+ "nonpositive_configs": [
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 0.5,
+   "rate_pct": 1.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 0.5,
+   "rate_pct": 5.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 0.5,
+   "rate_pct": 10.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 0.5,
+   "rate_pct": 20.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 1.0,
+   "rate_pct": 1.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 1.0,
+   "rate_pct": 5.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 1.0,
+   "rate_pct": 10.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 1.5,
+   "rate_pct": 1.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 1.5,
+   "rate_pct": 5.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 2.0,
+   "rate_pct": 1.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 2.0,
+   "rate_pct": 5.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 2.5,
+   "rate_pct": 1.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 3.0,
+   "rate_pct": 1.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "nanjing",
+   "model": "ridge",
+   "delta": 0.5,
+   "rate_pct": 1.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "nanjing",
+   "model": "ridge",
+   "delta": 1.0,
+   "rate_pct": 1.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  }
+ ],
+ "by_rate_directional_dropout": {
+  "1.0": 6.94,
+  "5.0": 25.25,
+  "10.0": 44.56,
+  "20.0": 66.86
+ },
+ "by_delta_directional_dropout": {
+  "0.5": 18.6,
+  "1.0": 30.85,
+  "1.5": 43.47,
+  "2.0": 49.85,
+  "2.5": 58.16,
+  "3.0": 66.41
+ },
+ "by_delta_random_dropout": {
+  "0.5": 3.01,
+  "1.0": 5.63,
+  "1.5": 7.69,
+  "2.0": 9.04,
+  "2.5": 10.45,
+  "3.0":
+
+[reuse] experiments/EXP-6/exp6_spatial.py (output exists: experiments/EXP-6/results/summary.csv; use --force-heavy to rerun)
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\experiments/EXP-6/exp6_summarise.py
+{
+ "moran": [
+  {
+   "city": "nanjing",
+   "n": 727,
+   "n_blocks_5km": 73,
+   "fold_sizes_spatial": [
+    173,
+    110,
+    169,
+    172,
+    103
+   ],
+   "moran_I_LST": 0.533,
+   "p_LST": 0.001,
+   "moran_I_resid_rf_randomcv": 0.203,
+   "p_resid_randomcv": 0.001,
+   "moran_I_resid_rf_spatialcv": 0.278,
+   "p_resid_spatialcv": 0.001
+  },
+  {
+   "city": "beijing",
+   "n": 1379,
+   "n_blocks_5km": 63,
+   "fold_sizes_spatial": [
+    200,
+    367,
+    235,
+    379,
+    198
+   ],
+   "moran_I_LST": 0.552,
+   "p_LST": 0.001,
+   "moran_I_resid_rf_randomcv": 0.274,
+   "p_resid_randomcv": 0.001,
+   "moran_I_resid_rf_spatialcv": 0.391,
+   "p_resid_spatialcv": 0.001
+  },
+  {
+   "city": "shanghai",
+   "n": 1596,
+   "n_blocks_5km": 76,
+   "fold_sizes_spatial": [
+    340,
+    384,
+    211,
+    363,
+    298
+   ],
+   "moran_I_LST": 0.423,
+   "p_LST": 0.001,
+   "moran_I_resid_rf_randomcv": 0.222,
+   "p_resid_randomcv": 0.001,
+   "moran_I_resid_rf_spatialcv": 0.299,
+   "p_resid_spatialcv": 0.001
+  }
+ ],
+ "spatialcv_models": [
+  {
+   "model": "gbm",
+   "city": "beijing",
+   "contrast": 44.667,
+   "bh_q": 0.0
+  },
+  {
+   "model": "gbm",
+   "city": "nanjing",
+   "contrast": 16.136,
+   "bh_q": 0.0
+  },
+  {
+   "model": "gbm",
+   "city": "shanghai",
+   "contrast": 56.744,
+   "bh_q": 0.0
+  },
+  {
+   "model": "gbm_nc",
+   "city": "beijing",
+   "contrast": 32.083,
+   "bh_q": 0.0
+  },
+  {
+   "model": "gbm_nc",
+   "city": "nanjing",
+   "contrast": 17.442,
+   "bh_q": 0.0
+  },
+  {
+   "model": "gbm_nc",
+   "city": "shanghai",
+   "contrast": 69.658,
+   "bh_q": 0.0
+  },
+  {
+   "model": "rf",
+   "city": "beijing",
+   "contrast": 29.333,
+   "bh_q": 0.0
+  },
+  {
+   "model": "rf",
+   "city": "nanjing",
+   "contrast": 19.111,
+   "bh_q": 0.0
+  },
+  {
+   "model": "rf",
+   "city": "shanghai",
+   "contrast": 61.548,
+   "bh_q": 0.0
+  },
+  {
+   "model": "rf_nc",
+   "city": "beijing",
+   "contrast": 55.555,
+   "bh_q": 0.0
+  },
+  {
+   "model": "rf_nc",
+   "city": "nanjing",
+   "contrast": 27.667,
+   "bh_q": 0.0
+  },
+  {
+   "model": "rf_nc",
+   "city": "shanghai",
+   "contrast": 61.461,
+   "bh_q": 0.0
+  },
+  {
+   "model": "ridge",
+   "city": "beijing",
+   "contrast": 50.0,
+   "bh_q": 0.0
+  },
+  {
+   "model": "ridge",
+   "city": "nanjing",
+   "contrast": 8.75,
+   "bh_q": 0.0
+  },
+  {
+   "model": "ridge",
+   "city": "shanghai",
+   "contrast": 20.915,
+   "bh_q": 0.0
+  },
+  {
+   "model": "ridge_nc",
+   "city": "beijing",
+   "contrast": 75.0,
+   "bh_q": 0.0
+  },
+  {
+   "model": "ridge_nc",
+   "city": "nanjing",
+   "contrast": 11.087,
+   "bh_q": 0.0
+  },
+  {
+   "model": "ridge_nc",
+   "city": "shanghai",
+   "contrast": 17.693,
+   "bh_q": 0.0
+  },
+  {
+   "model": "spatial",
+   "city": "beijing",
+   "contrast": 55.333,
+   "bh_q": 0.0
+  },
+  {
+   "model": "spatial",
+   "city": "nanjing",
+   "contrast": 9.38,
+   "bh_q": 0.0
+  },
+  {
+   "model": "spatial",
+   "city": "shanghai",
+   "contrast": 35.034,
+   "bh_q": 0.0
+  }
+ ],
+ "randomcv_models": [
+  {
+   "model": "gbm",
+   "city": "beijing",
+   "contrast":
+
+[reuse] experiments/EXP-8/exp8_audit.py (output exists: experiments/EXP-8/results/summary.csv; use --force-heavy to rerun)
+
+[reuse] experiments/EXP-8/residual_auc3.py (output exists: experiments/EXP-8/results/residual_summary_3city.csv; use --force-heavy to rerun)
+
+[reuse] experiments/EXP-9/exp9_targeting.py (output exists: experiments/EXP-9/results/summary.csv; use --force-heavy to rerun)
+
+[reuse] experiments/EXP-10/exp10_rules.py (output exists: experiments/EXP-10/results/summary.csv; use --force-heavy to rerun)
+
+[reuse] experiments/EXP-14/exp14_clustered.py (output exists: experiments/EXP-14/results/clustered_draws.csv; use --force-heavy to rerun)
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\experiments/EXP-14/exp14_summarise.py
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+{
+ "independent_directional_dir10": {
+  "dropout": 49.85,
+  "budget": 1784.2,
+  "popdrop": 5460.0
+ },
+ "independent_random_dir10": {
+  "dropout": 9.04,
+  "budget": -2.3,
+  "popdrop": 1160.6
+ },
+ "clustered_directional_dir10": {
+  "dropout": 51.77,
+  "budget": 1833.7,
+  "popdrop": 6798.4
+ },
+ "clustered_random_dir10": {
+  "dropout": 12.38,
+  "budget": -38.0,
+  "popdrop": 1544.2
+ },
+ "clustered_cluster_size_mean": 15.1,
+ "clustered_n_centers_mean": 8.7,
+ "dropout_dir_gt_rnd_counts": {
+  "clustered": 9,
+  "independent": 9
+ },
+ "dropout_contrasts_total": 9
+}
+contamination         arm  delta  rate_pct      metric   n  mean  boot_lo  boot_hi
+    clustered directional    2.0      10.0 dropout_pct 270 51.77    48.67    54.94
+    clustered      random    2.0      10.0 dropout_pct 270 12.38    10.76    14.04
+  independent directional    2.0      10.0 dropout_pct 270 49.85    46.60    53.02
+  independent      random    2.0      10.0 dropout_pct 270  9.04     7.96    10.18
+
+[reuse] experiments/EXP-14/exp14_detection.py (output exists: experiments/EXP-14/results/detection_draws.csv; use --force-heavy to rerun)
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\experiments/EXP-15/exp15_costbenefit.py
+{
+ "M10_independent_popweighted": 1575.4,
+ "M10_independent_uniform": 1276.6,
+ "M10_independent_vulnerability": 1407.9,
+ "M10_clustered_popweighted": 1833.7,
+ "M10_linear_fit": 1668.8,
+ "linearity_R2": 0.9967
+}
+       mode strategy  TPR  recovered_per_10k  audit_cost_per_10k  net_per_10k  recovered_per_10k_audit_budget
+independent   random  0.1              132.0               200.0        -68.0                          6602.0
+independent residual  0.3              507.9               200.0        307.9                         25396.0
+independent combined  0.2              311.7               200.0        111.7                         15584.0
+  clustered   random  0.1              148.1               200.0        -51.9                          7403.0
+  clustered residual  0.2              423.6               200.0        223.6                         21178.0
+  clustered combined  0.2              394.6               200.0        194.6                         19732.0
+       mode    strategy  cost_per_record  audit_frac    TPR  net_per_10k
+  clustered    combined               50        0.30 0.4623        697.6
+  clustered    combined              200        0.20 0.3663        271.6
+  clustered    combined              500        0.01 0.0210        -11.5
+  clustered local_moran               50        0.30 0.3076        414.1
+  clustered local_moran              200        0.10 0.1164         13.4
+  clustered local_moran              500        0.01 0.0070        -37.2
+  clustered      random               50        0.30 0.2530        314.0
+  clustered      random              200        0.01 0.0062         -8.7
+  clustered      random              500        0.01 0.0062        -38.7
+  clustered    residual               50        0.30 0.4953        758.2
+  clustered    residual              200        0.20 0.3900        315.1
+  clustered    residual              500        0.01 0.0174        -18.2
+  clustered uncertainty               50        0.30 0.3607        511.4
+  clustered uncertainty              200        0.30 0.3607         61.4
+  clustered uncertainty              500        0.01 0.0047        -41.3
+independent    combined               50        0.30 0.4207        512.8
+independent    combined              200        0.20 0.3271        115.4
+independent    combined              500        0.01 0.0172        -22.9
+independent local_moran               50        0.30 0.2648        267.2
+independent local_moran              200        0.01 0.0024        -16.2
+independent local_moran              500        0.01 0.0024        -46.2
+independent      random               50        0.30 0.2519        246.8
+independent      random              200        0.01 0.0073         -8.4
+independent      random              500        0.01 0.0073        -38.4
+independent    residual               50        0.30 0.6219        829.7
+independent    residual              200        0.20 0.5205        420.0
+independent    residual              500        0.10 0.3224          7.9
+independent uncertainty               50        0.30 0.4266        522.1
+independent uncertainty              200        0.30 0.4266         72.1
+independent uncertainty              500        0.01 0.0057        -41.0
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\experiments/EXP-16/exp16_decomposition.py
+model_R2: {'dropout': 0.822, 'budget': 0.652, 'popdrop': 0.661} | within-config draw variance share: 0.032
+dropout {'C(city)': 0.101, 'C(model)': 0.135, 'C(delta)': 0.129, 'C(rate_pct)': 0.457, 'Residual': 0.178, 'model_R2': 0.822}
+budget {'C(city)': 0.123, 'C(model)': 0.155, 'C(delta)': 0.075, 'C(rate_pct)': 0.3, 'Residual': 0.348, 'model_R2': 0.652}
+popdrop {'C(city)': 0.227, 'C(model)': 0.113, 'C(delta)': 0.078, 'C(rate_pct)': 0.242, 'Residual': 0.339, 'model_R2': 0.661}
+pooled (delta=2, rate=10%): {'pooled': 40.568, 'se': 5.084, 'ci_lo': 30.603, 'ci_hi': 50.533, 'tau2': 229.608, 'I2': 99.91, 'pi_lo': 3.711, 'pi_hi': 77.425}
+ties: 15
+   city model  delta  rate_pct  mean  std
+beijing ridge    0.5       1.0   0.0  0.0
+beijing ridge    0.5       5.0   0.0  0.0
+beijing ridge    0.5      10.0   0.0  0.0
+beijing ridge    0.5      20.0   0.0  0.0
+beijing ridge    1.0       1.0   0.0  0.0
+beijing ridge    1.0       5.0   0.0  0.0
+beijing ridge    1.0      10.0   0.0  0.0
+beijing ridge    1.5       1.0   0.0  0.0
+beijing ridge    1.5       5.0   0.0  0.0
+beijing ridge    2.0       1.0   0.0  0.0
+beijing ridge    2.0       5.0   0.0  0.0
+beijing ridge    2.5       1.0   0.0  0.0
+beijing ridge    3.0       1.0   0.0  0.0
+nanjing ridge    0.5       1.0   0.0  0.0
+nanjing ridge    1.0       1.0   0.0  0.0
+
+[reuse] experiments/EXP-18/exp18_channels.py (output exists: experiments/EXP-18/results/snapshot2.json; use --force-heavy to rerun)
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\experiments/EXP-18/exp18_summary.py
+{
+ "n_queries_baseline": 15,
+ "n_queries_second": 23,
+ "n_match_counts_identical": 15,
+ "mean_top10_overlap": 7.8,
+ "n_queries_full_top10_overlap": 7,
+ "extra_queries_total_matches": {
+  "China satellite data": 100,
+  "China GIS shapefile": 6,
+  "huanjing jiance": 0,
+  "weijian shuju": 0,
+  "位置 数据": 54,
+  "遥感 影像": 21,
+  "地图 数据": 61,
+  "环境监测数据": 31
+ },
+ "extra_relevant_in_top10": {
+  "China satellite data": 1,
+  "China GIS shapefile": 0,
+  "huanjing jiance": 0,
+  "weijian shuju": 0,
+  "位置 数据": 0,
+  "遥感 影像": 0,
+  "地图 数据": 0,
+  "环境监测数据": 0
+ },
+ "telegram": {
+  "iran_shapefile": {
+   "status": 200,
+   "n_msgs": 20
+  },
+  "gishusam": {
+   "status": 200,
+   "n_msgs": 20
+  },
+  "GISData": {
+   "status": 200,
+   "n_msgs": 0
+  },
+  "remotesensing": {
+   "status": 200,
+   "n_msgs": 0
+  }
+ },
+ "second_fetched_at": "2026-12-24T12:58:55+08:00"
+}
+             query  n_baseline  n_second  top10_overlap  top10_n
+         shapefile           3         3              3        3
+          GIS data         100       100              8       10
+ satellite imagery         100       100             10       10
+    remote sensing         100       100             10       10
+     location data         100       100              8       10
+    phone location         100       100              9       10
+  geolocation data         100       100              8       10
+              NDVI           1         1              1        1
+        land cover         100       100             10       10
+   population data         100       100              8       10
+     mobility data         100       100              8       10
+     drone imagery         100       100              6       10
+             LiDAR          49        49             10       10
+environmental data         100       100              8       10
+              maps         100       100             10       10
+
+[reuse] EXP-21 (output exists; use --force-heavy to rerun)
+
+[reuse] experiments/EXP-22/exp22_dose.py (output exists: experiments/EXP-22/results/draws.csv; use --force-heavy to rerun)
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\experiments/EXP-22/exp22_summarise.py
+C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_wilcoxon.py:181: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+{
+ "rate10": {
+  "directional": {
+   "dropout": 47.61,
+   "budget": 1575.4,
+   "popdrop": 5319.8
+  },
+  "nonvuln": {
+   "dropout": 1.28,
+   "budget": -335.8,
+   "popdrop": 133.7
+  },
+  "randsign": {
+   "dropout": 20.44,
+   "budget": -313.5,
+   "popdrop": 2616.7
+  }
+ },
+ "contrast_dir_minus_randsign_10": [
+  {
+   "city": "beijing",
+   "model": "gbm",
+   "contrast": 36.67,
+   "boot_lo": 31.11,
+   "boot_hi": 41.67,
+   "wilcoxon_p": 0.0,
+   "bh_q": 0.0
+  },
+  {
+   "city": "beijing",
+   "model": "rf",
+   "contrast": 39.7,
+   "boot_lo": 32.12,
+   "boot_hi": 46.67,
+   "wilcoxon_p": 0.0,
+   "bh_q": 0.0
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "contrast": 34.44,
+   "boot_lo": 33.33,
+   "boot_hi": 36.67,
+   "wilcoxon_p": 0.0,
+   "bh_q": 0.0
+  },
+  {
+   "city": "nanjing",
+   "model": "gbm",
+   "contrast": 15.0,
+   "boot_lo": 11.83,
+   "boot_hi": 18.25,
+   "wilcoxon_p": 0.0,
+   "bh_q": 0.0
+  },
+  {
+   "city": "nanjing",
+   "model": "rf",
+   "contrast": 12.63,
+   "boot_lo": 10.44,
+   "boot_hi": 14.82,
+   "wilcoxon_p": 0.0,
+   "bh_q": 0.0
+  },
+  {
+   "city": "nanjing",
+   "model": "ridge",
+   "contrast": 9.01,
+   "boot_lo": 8.3,
+   "boot_hi": 9.72,
+   "wilcoxon_p": 0.0,
+   "bh_q": 0.0
+  },
+  {
+   "city": "shanghai",
+   "model": "gbm",
+   "contrast": 47.78,
+   "boot_lo": 44.81,
+   "boot_hi": 50.56,
+   "wilcoxon_p": 0.0,
+   "bh_q": 0.0
+  },
+  {
+   "city": "shanghai",
+   "model": "rf",
+   "contrast": 27.47,
+   "boot_lo": 25.16,
+   "boot_hi": 29.73,
+   "wilcoxon_p": 0.0,
+   "bh_q": 0.0
+  },
+  {
+   "city": "shanghai",
+   "model": "ridge",
+   "contrast": 21.76,
+   "boot_lo": 20.85,
+   "boot_hi": 22.68,
+   "wilcoxon_p": 0.0,
+   "bh_q": 0.0
+  }
+ ],
+ "n_pos_dir_gt_randsign_10": 9,
+ "n_pos_dir_gt_nonvuln_10": 9
+}
+        arm  rate_pct      metric   n  mean  boot_lo  boot_hi
+directional      10.0 dropout_pct 270 47.60    44.77    50.51
+    nonvuln      10.0 dropout_pct 270  1.28     0.97     1.61
+   randsign      10.0 dropout_pct 270 20.44    18.52    22.31
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\experiments/EXP-23/exp23_reconcile.py --jobs 8
+ top_frac          rule  budget_mean  budget_lo  budget_hi  popdrop  dropout
+      0.0    population       1906.3      162.8     5006.1   2925.4     61.8
+      0.0       uniform       1423.8      144.9     3055.6   2925.4     61.8
+      0.0 vulnerability       1618.4      200.7     3480.2   2925.4     61.8
+      0.1    population       1575.4       77.8     4717.2   5319.8     47.6
+      0.1       uniform       1276.6       72.5     3562.5   5319.8     47.6
+      0.1 vulnerability       1407.9       89.9     4104.2   5319.8     47.6
+      0.2    population       1649.5      -35.0     3774.4   7731.8     43.9
+      0.2       uniform       1143.3      275.9     3331.5   7731.8     43.9
+      0.2 vulnerability       1283.5      227.7     3690.1   7731.8     43.9
+       mode  audit_frac    strategy  n_units  mean_diff  ci_lo  ci_hi  frac_units_positive  sign_p  bh_q
+independent        0.05    residual       90      0.119  0.112  0.127                1.000   0.000 0.000
+independent        0.05 uncertainty       90     -0.005 -0.010  0.000                0.344   0.004 0.006
+independent        0.05 local_moran       90     -0.001 -0.006  0.003                0.411   0.113 0.113
+independent        0.05    combined       90      0.062  0.055  0.068                0.967   0.000 0.000
+independent        0.10    residual       90      0.239  0.228  0.247                1.000   0.000 0.000
+independent        0.10 uncertainty       90      0.028  0.017  0.038                0.667   0.002 0.003
+independent        0.10 local_moran       90      0.019  0.010  0.027                0.656   0.004 0.004
+independent        0.10    combined       90      0.114  0.105  0.123                0.989   0.000 0.000
+independent        0.20    residual       90      0.351  0.337  0.364                1.000   0.000 0.000
+independent        0.20 uncertainty       90      0.105  0.085  0.124                0.856   0.000 0.000
+independent        0.20 local_moran       90      0.021  0.010  0.032                0.600   0.073 0.073
+independent        0.20    combined       90      0.158  0.144  0.171                0.967   0.000 0.000
+  clustered        0.05    residual       90      0.075  0.067  0.084                0.956   0.000 0.000
+  clustered        0.05 uncertainty       90      0.005 -0.002  0.012                0.422   0.170 0.170
+  clustered        0.05 local_moran       90      0.010  0.004  0.017                0.611   0.045 0.059
+  clustered        0.05    combined       90      0.070  0.060  0.079                0.933   0.000 0.000
+  clustered        0.10    residual       90      0.150  0.140  0.161                1.000   0.000 0.000
+  clustered        0.10 uncertainty       90      0.029  0.018  0.041                0.633   0.015 0.015
+  clustered        0.10 local_moran       90      0.036  0.025  0.046                0.756   0.000 0.000
+  clustered        0.10    combined       90      0.134  0.123  0.146                0.989   0.000 0.000
+  clustered        0.20    residual       90      0.221  0.208  0.234                1.000   0.000 0.000
+  clustered        0.20 uncertainty       90      0.070  0.051  0.090                0.711   0.000 0.000
+  clustered        0.20 local_moran       90      0.051  0.038  0.065                0.778   0.000 0.000
+  clustered        0.20    combined       90      0.198  0.185  0.211                1.000   0.000 0.000
+elapsed 126.5
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/ns_figures.py
+Fig1, Fig2 written
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/ns_figures_exp.py
+Fig3/4 source: EXP-21 OOF
+Fig3-7 written
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/fig_supply_network.py
+ED Fig2 written
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/fig_prisma.py
+prisma written
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/ns_extended_data.py
+ED21 written 13 rows
+ED22 written 3 rows
+ED tables written: 48 files
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/manuscript_ns_build.py
+refs cited: 72 | abstract words: 149 | main words (Intro-Limitations): 3500 | methods words: 3991
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/reproduce_check.py
+PASS 146 FAIL 0 of 146
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/traceability.py
+claims: 59 | PASS: 59 | FAIL: 0 | verbatim anchored: 51 / 51 | derived: 4 | count: 4
+
+>>> C:\Python314\python.exe D:\Foresets\illicit_env_data_recon_2026-12-24\pipeline/make_submission_package_nc.py
+NC package assembled: 89 files in D:\Foresets\illicit_env_data_recon_2026-12-24\submission_package_nc
+
+ALL DONE
+EXIT 0
+EXIT 0

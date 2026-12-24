@@ -1,0 +1,14 @@
+record_id,asset_type,layer,unit_price_base,unit_price_low,unit_price_high,denominator,denominator_note
+RED-REG-004,environmental_monitoring,price,170.0,161.9,178.95,"~2,000 reports","source: 近两千份; range for 1,900-2,100"
+RED-REG-002,environmental_monitoring,price,2585.37,2585.37,3231.71,205 false reports,"530,000 is bank receipts (a lower bound on fees); if receipts cover 80% of fees, total fees = 530,000/0.8 and unit price = (530,000/0.8)/205"
+RED-CRT-006,environmental_monitoring,proceeds,3432.43,3432.43,3432.43,222 false reports,"illegal gains 76.2万元 (refined from 76万余元 by the MEE article, EXP-R09)"
+RED-CRT-007,environmental_monitoring,price,18576.51,18576.51,18576.51,85 false reports,fees; court treated full fee as illegal gains
+RED-REG-005,environmental_monitoring,price,86000,86000,86000,1 EIA-acceptance package,"project fee, not per report"
+RED-CRT-011,location_trace,proceeds,1.94,1.94,1.94,"70,214 track records",illegal gains
+RED-CRT-012,location_trace,proceeds,9.22,9.22,7.97,320+ track records,illegal gains
+RED-CRT-010,location_trace,proceeds,1140.0,570.29,1140.0,"1,000+ location records","1,000 is a lower bound denominator -> 1,140 is an upper bound"
+RED-SEC-001,gis_layer,proceeds,5714.29,5714.29,5714.29,7 classified maps,"proceeds; single sale, not a market price"
+RED-ECM-001,other,price,300,300,300,1 report,"asking price, press investigation"
+RED-ECM-001,other,price,1000,1000,1000,1 report,second broker quote
+RED-ECM-001,other,price,1400,1400,1400,1 report,claimed agency quote
+RED-ECM-002,other,price,600,600,600,1 certificate set,asking price

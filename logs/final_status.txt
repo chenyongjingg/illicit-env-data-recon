@@ -1,0 +1,32 @@
+FINAL STATUS — Illicit Environmental Data Market study
+Generated: 2026-12-24T19:33:32+08:00 (Asia/Shanghai)
+
+Total records: 40
+Direct environmental-link records: 29
+Direct AND multi-source records: 4 (RED-CRT-001, RED-CRT-006, RED-CRT-007, RED-REG-001)
+CONCLUSION: GO (pre-registered gate: >=1 direct multi-source record)
+Circuit breaker (direct records < 10 after M2): NOT triggered (29 >= 10)
+
+Reliability round 1 (A vs B, paraphrased codebook): share of fields with kappa>=0.75 = 20%
+  asset_type=0.96; transaction_role=0.62; chain_tier=0.45; evidence_of_environmental_link=0.74; actors.type=0.60; cross_validation_status=0.76; mech.structural=0.53; mech.learning=0.39; mech.demand=0.44; mech.institutional=0.36
+Reliability round 2 (A vs B2, revised codebook with hard rules; final): share kappa>=0.75 = 30%
+  asset_type=0.92; transaction_role=0.52; chain_tier=0.65; evidence_of_environmental_link=0.88; actors.type=0.65; cross_validation_status=0.81; mech.structural=0.43; mech.learning=0.44; mech.demand=0.15; mech.institutional=0.34
+  Fields >=0.75: asset_type, evidence_of_environmental_link, cross_validation_status
+  Fields <0.75 (arbitrated): transaction_role, chain_tier, actors.type, mech.structural, mech.learning, mech.demand, mech.institutional
+Disputed record-fields after arbitration: 2
+Sensitivity (mechanism mean if disputed fields took all-A vs all-B instead of primary):
+  structural: primary 0.600 | all-A 0.600 (delta +0.000) | all-B 0.600 (delta +0.000)
+  learning: primary 0.325 | all-A 0.325 (delta +0.000) | all-B 0.325 (delta +0.000)
+  demand: primary 0.675 | all-A 0.675 (delta +0.000) | all-B 0.675 (delta +0.000)
+  institutional: primary 0.825 | all-A 0.825 (delta +0.000) | all-B 0.775 (delta -0.050)
+
+Milestones:
+  M1  Collection + screener: PARTIAL — all 12 keyword groups + legal anchors executed via 360 Search/WebSearch/direct sites; wenshu.court.gov.cn yielded 0 machine-readable judgments (substituted per protocol); screener AUC 0.896 (>=0.85: PASS), precision 0.87, recall 0.89, n=87 docs.
+  M2  Dual coding + cases: PARTIAL — kappa>=0.75 field share 30% (gate >=80%: FAIL); case files 9 (>=5: PASS), each with timeline + role network + price points + 3 verified verbatim quotes.
+  M3  Longitudinal cohort: PENDING — 1 baseline snapshot(s) (t0 2026-12-24); 8-week series not achievable in-session and not fabricated.
+  M4  Mechanism triangulation: PASS — structural: court, news, procuratorate, regulator; learning: court, news, procuratorate, regulator; demand: court, news, procuratorate, regulator, telegram; institutional: academic, court, news, procuratorate, regulator
+  M5  Outputs: PASS — 5 figures (300 dpi PNG + PDF), mechanism matrix CSV, captions, methods draft, limitations.
+
+Access gaps: wenshu 0 full texts; 12309 not systematically harvested; Taobao/Xianyu search not machine-readable; FTC primary page 404 from host (law-firm summary used); 2 Telegram channels; Ahmia public index only.
+Compliance: separate-process engine run post hoc over 103 snapshots; 0 ID/passport hits; 1 mobile-pattern hit; 0 URLs outside allowlist v1.1 (9 before amendment); no .onion visited; no account/interaction.
+Decision: GO on the scoping gate; M2 reliability gate NOT met after one repair round (downgraded to exploratory coding with arbitration and sensitivity); M3 pending calendar time.

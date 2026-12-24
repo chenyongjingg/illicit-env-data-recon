@@ -1,0 +1,9 @@
+RECORD_ID: RED-DRK-004
+SOURCE_TYPE: darknet_index
+TITLE: Location history · Location · Cipher Trace
+RETRIEVAL_DATE: 2026-12-24
+DOCS: ahmia.fi search index
+SOURCE_URLS: https://ahmia.fi/search/?q=location+data
+
+--- EVIDENCE EXCERPTS (verbatim listing text returned by Ahmia index) ---
+Location history · Location · Cipher Trace — Location history: Thirty day position log from the device, mapped points with times. Sample day before final payment, replacements inside...

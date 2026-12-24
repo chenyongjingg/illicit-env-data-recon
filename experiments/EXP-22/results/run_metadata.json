@@ -1,0 +1,27 @@
+{
+ "cities": [
+  "nanjing",
+  "beijing",
+  "shanghai"
+ ],
+ "models": [
+  "rf",
+  "gbm",
+  "ridge"
+ ],
+ "rates": [
+  0.01,
+  0.05,
+  0.1,
+  0.2
+ ],
+ "arms_new": [
+  "nonvuln",
+  "randsign"
+ ],
+ "draws": 30,
+ "trees": 300,
+ "delta": 2.0,
+ "elapsed_s": 385.1,
+ "directional_source": "experiments/EXP-1/results/draws.csv (identical seed key)"
+}

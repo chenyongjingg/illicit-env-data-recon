@@ -1,0 +1,210 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=936, pipe_handle=1192)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 131, in _main
+    prepare(preparation_data)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                                  run_name="__mp_main__")
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-9\exp9_targeting.py", line 10, in <module>
+    from scipy.stats import spearmanr
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\__init__.py", line 657, in <module>
+    from ._mgc import multiscale_graphcorr
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_mgc.py", line 8, in <module>
+    from scipy.ndimage import _measurements
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\ndimage\__init__.py", line 157, in <module>
+    from ._support_alternative_backends import *
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\ndimage\_support_alternative_backends.py", line 7, in <module>
+    from ._ndimage_api import *   # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\ndimage\_ndimage_api.py", line 9, in <module>
+    from ._filters import *    # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\ndimage\_filters.py", line 43, in <module>
+    from . import _rank_filter_1d
+ImportError: DLL load failed while importing _rank_filter_1d: 页面文件太小，无法完成操作。
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=936, pipe_handle=1088)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 131, in _main
+    prepare(preparation_data)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=936, pipe_handle=1280)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                                  run_name="__mp_main__")
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 131, in _main
+    prepare(preparation_data)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 287, in run_path
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                                  run_name="__mp_main__")
+  File "<frozen runpy>", line 88, in _run_code
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-9\exp9_targeting.py", line 10, in <module>
+    from scipy.stats import spearmanr
+  File "D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-9\exp9_targeting.py", line 10, in <module>
+    from scipy.stats import spearmanr
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\__init__.py", line 657, in <module>
+    from ._mgc import multiscale_graphcorr
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_mgc.py", line 8, in <module>
+    from scipy.ndimage import _measurements
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\__init__.py", line 657, in <module>
+    from ._mgc import multiscale_graphcorr
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\ndimage\__init__.py", line 157, in <module>
+    from ._support_alternative_backends import *
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_mgc.py", line 8, in <module>
+    from scipy.ndimage import _measurements
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\ndimage\__init__.py", line 157, in <module>
+    from ._support_alternative_backends import *
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\ndimage\_support_alternative_backends.py", line 7, in <module>
+    from ._ndimage_api import *   # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\ndimage\_support_alternative_backends.py", line 7, in <module>
+    from ._ndimage_api import *   # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\ndimage\_ndimage_api.py", line 9, in <module>
+    from ._filters import *    # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\ndimage\_ndimage_api.py", line 9, in <module>
+    from ._filters import *    # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\ndimage\_filters.py", line 41, in <module>
+    from . import _nd_image
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\ndimage\_filters.py", line 41, in <module>
+    from . import _nd_image
+ImportError: DLL load failed while importing _nd_image: 页面文件太小，无法完成操作。
+ImportError: DLL load failed while importing _nd_image: 页面文件太小，无法完成操作。
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=936, pipe_handle=1236)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 131, in _main
+    prepare(preparation_data)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                                  run_name="__mp_main__")
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-9\exp9_targeting.py", line 10, in <module>
+    from scipy.stats import spearmanr
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\__init__.py", line 657, in <module>
+    from ._mgc import multiscale_graphcorr
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\stats\_mgc.py", line 8, in <module>
+    from scipy.ndimage import _measurements
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\ndimage\__init__.py", line 157, in <module>
+    from ._support_alternative_backends import *
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\ndimage\_support_alternative_backends.py", line 115, in <module>
+    f = capabilities(
+        delegate_xp(delegator, MODULE_NAME)(bare_func)
+        if SCIPY_ARRAY_API else bare_func
+    )
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\_lib\_array_api.py", line 845, in decorator
+    doc = FunctionDoc(f)
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\_lib\_docscrape.py", line 589, in __init__
+    NumpyDocString.__init__(self, doc, config)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\_lib\_docscrape.py", line 148, in __init__
+    self._parse()
+    ~~~~~~~~~~~^^
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\_lib\_docscrape.py", line 420, in _parse
+    self["See Also"] = self._parse_see_also(content)
+                       ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\scipy\_lib\_docscrape.py", line 317, in _parse_see_also
+    line_match = self._line_rgx.match(line)
+MemoryError
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=936, pipe_handle=1160)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 131, in _main
+    prepare(preparation_data)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\multiprocessing\spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                                  run_name="__mp_main__")
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-9\exp9_targeting.py", line 14, in <module>
+    from exp1_poisoning import load_city, make_model, zscore, FEATURES
+  File "D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-1\exp1_poisoning.py", line 10, in <module>
+    import numpy as np, pandas as pd, sklearn
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\sklearn\__init__.py", line 70, in <module>
+    from sklearn.base import clone  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\sklearn\base.py", line 19, in <module>
+    from sklearn.utils._metadata_requests import _MetadataRequester, _routing_enabled
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\sklearn\utils\__init__.py", line 9, in <module>
+    from sklearn.utils._chunking import gen_batches, gen_even_slices
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\sklearn\utils\_chunking.py", line 11, in <module>
+    from sklearn.utils._param_validation import Interval, validate_params
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\sklearn\utils\_param_validation.py", line 17, in <module>
+    from sklearn.utils.validation import _is_arraylike_not_scalar
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\sklearn\utils\validation.py", line 14, in <module>
+    import joblib
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\joblib\__init__.py", line 120, in <module>
+    from .memory import MemorizedResult, Memory, expires_after, register_store_backend
+  File "C:\Users\33378\AppData\Roaming\Python\Python314\site-packages\joblib\memory.py", line 11, in <module>
+    import asyncio
+  File "C:\Python314\Lib\asyncio\__init__.py", line 8, in <module>
+    from .base_events import *
+MemoryError
+done 1/9 elapsed 6s
+done 2/9 elapsed 9s
+done 3/9 elapsed 10s
+done 4/9 elapsed 95s
+done 5/9 elapsed 153s
+done 6/9 elapsed 174s
+done 7/9 elapsed 206s
+done 8/9 elapsed 335s
+done 9/9 elapsed 384s
+              arm  dropout  dropout_lo  dropout_hi  prec  rec  budget  popdrop
+     feature_pass    38.65       13.16       75.00  1.00 0.49  441.07  4027.29
+label_directional    47.68       10.64       90.91  1.00 0.49 1607.05  5300.05
+     label_random     9.94        0.00       36.36  0.21 0.10   37.64  1237.37
+   target_rho0.00     2.97        0.00       16.67  0.00 0.00 -110.55   352.57
+   target_rho0.25    15.78        0.00       54.54  0.25 0.12  379.47  2047.73
+   target_rho0.50    26.73        0.00       70.83  0.50 0.24  748.91  3230.51
+   target_rho0.75    38.56       10.64       75.00  0.75 0.37 1142.40  4260.06
+   target_rho1.00    48.76       10.64       90.91  1.00 0.49 1634.98  5404.92

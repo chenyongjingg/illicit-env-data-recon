@@ -1,0 +1,8 @@
+        arm  rate_pct  auc_mean  auc_lo  auc_hi  tpr5  tpr10  res_pois
+directional         5     0.872   0.773   0.925 0.468  0.663        90
+directional        10     0.807   0.744   0.850 0.291  0.498        90
+directional        20     0.570   0.508   0.628 0.057  0.135        90
+     random         5     0.903   0.800   0.955 0.575  0.757        90
+     random        10     0.902   0.816   0.948 0.579  0.757        90
+     random        20     0.897   0.831   0.940 0.579  0.751        90
+elapsed 667.2

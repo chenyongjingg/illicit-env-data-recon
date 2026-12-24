@@ -1,0 +1,16 @@
+city,model,delta,rate_pct,mean,std
+beijing,ridge,0.5,1.0,0.0,0.0
+beijing,ridge,0.5,5.0,0.0,0.0
+beijing,ridge,0.5,10.0,0.0,0.0
+beijing,ridge,0.5,20.0,0.0,0.0
+beijing,ridge,1.0,1.0,0.0,0.0
+beijing,ridge,1.0,5.0,0.0,0.0
+beijing,ridge,1.0,10.0,0.0,0.0
+beijing,ridge,1.5,1.0,0.0,0.0
+beijing,ridge,1.5,5.0,0.0,0.0
+beijing,ridge,2.0,1.0,0.0,0.0
+beijing,ridge,2.0,5.0,0.0,0.0
+beijing,ridge,2.5,1.0,0.0,0.0
+beijing,ridge,3.0,1.0,0.0,0.0
+nanjing,ridge,0.5,1.0,0.0,0.0
+nanjing,ridge,1.0,1.0,0.0,0.0

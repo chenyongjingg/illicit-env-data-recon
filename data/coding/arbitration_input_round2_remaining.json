@@ -1,0 +1,226 @@
+{
+ "round": "round2 remaining (A vs B2)",
+ "fields": [
+  "transaction_role",
+  "chain_tier",
+  "actors.type",
+  "mech.structural",
+  "mech.learning",
+  "mech.demand",
+  "mech.institutional"
+ ],
+ "items": {
+  "RED-CRT-002": {
+   "transaction_role": {
+    "A": "supply",
+    "B": "full_chain"
+   },
+   "chain_tier": {
+    "A": "monetization",
+    "B": "processing"
+   },
+   "mech.learning": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-CRT-004": {
+   "transaction_role": {
+    "A": "supply",
+    "B": "full_chain"
+   }
+  },
+  "RED-CRT-005": {
+   "transaction_role": {
+    "A": "supply",
+    "B": "full_chain"
+   }
+  },
+  "RED-CRT-010": {
+   "transaction_role": {
+    "A": "brokerage",
+    "B": "full_chain"
+   }
+  },
+  "RED-ECM-001": {
+   "transaction_role": {
+    "A": "supply",
+    "B": "full_chain"
+   },
+   "actors.type": {
+    "A": "broker",
+    "B": "vendor"
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-INT-001": {
+   "transaction_role": {
+    "A": "full_chain",
+    "B": "brokerage"
+   },
+   "mech.demand": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.institutional": {
+    "A": 2,
+    "B": 0
+   }
+  },
+  "RED-SEC-002": {
+   "transaction_role": {
+    "A": "demand",
+    "B": "full_chain"
+   }
+  },
+  "RED-SEC-003": {
+   "transaction_role": {
+    "A": "demand",
+    "B": "full_chain"
+   },
+   "actors.type": {
+    "A": "unknown",
+    "B": "vendor"
+   },
+   "mech.demand": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-CRT-008": {
+   "mech.structural": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.demand": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-CRT-009": {
+   "mech.structural": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-INT-002": {
+   "chain_tier": {
+    "A": "monetization",
+    "B": "acquisition"
+   },
+   "actors.type": {
+    "A": "vendor",
+    "B": "unknown"
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-REG-001": {
+   "mech.structural": {
+    "A": 1,
+    "B": 2
+   }
+  },
+  "RED-REG-009": {
+   "chain_tier": {
+    "A": "processing",
+    "B": "monetization"
+   },
+   "mech.demand": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-TLG-001": {
+   "chain_tier": {
+    "A": "monetization",
+    "B": "acquisition"
+   },
+   "actors.type": {
+    "A": "broker",
+    "B": "vendor"
+   }
+  },
+  "RED-CRT-003": {
+   "actors.type": {
+    "A": "vendor",
+    "B": "insider"
+   },
+   "mech.structural": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.demand": {
+    "A": 0,
+    "B": 1
+   }
+  },
+  "RED-SEC-004": {
+   "actors.type": {
+    "A": "unknown",
+    "B": "insider"
+   }
+  },
+  "RED-SEC-005": {
+   "actors.type": {
+    "A": "unknown",
+    "B": "insider"
+   }
+  },
+  "RED-CRT-006": {
+   "mech.structural": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.demand": {
+    "A": 2,
+    "B": 1
+   }
+  },
+  "RED-CRT-007": {
+   "mech.demand": {
+    "A": 2,
+    "B": 1
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 2
+   }
+  },
+  "RED-ECM-002": {
+   "mech.structural": {
+    "A": 0,
+    "B": 1
+   }
+  },
+  "RED-REG-002": {
+   "mech.demand": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-REG-008": {
+   "mech.institutional": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-CRT-001": {
+   "mech.demand": {
+    "A": 2,
+    "B": 0
+   }
+  },
+  "RED-TLG-002": {
+   "mech.demand": {
+    "A": 1,
+    "B": 0
+   }
+  }
+ }
+}

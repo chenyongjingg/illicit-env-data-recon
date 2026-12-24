@@ -1,0 +1,15 @@
+{
+ "cities": [
+  "nanjing",
+  "beijing",
+  "shanghai"
+ ],
+ "modes": [
+  "independent",
+  "clustered"
+ ],
+ "draws": 30,
+ "rate": 0.1,
+ "delta": 2.0,
+ "elapsed_s": 150.9
+}

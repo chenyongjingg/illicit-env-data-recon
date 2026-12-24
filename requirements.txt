@@ -1,0 +1,14 @@
+# Environment used for all analyses (tested)
+# Python 3.14.4 (Windows 11); see experiments/*/results/run_metadata.json for per-run versions
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+scikit-learn==1.8.0
+matplotlib==3.10.9
+python-docx>=1.1
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+jieba>=0.42
+cryptography>=42
+pandoc (external binary, for docx conversion; optional)

@@ -1,0 +1,162 @@
+{
+ "n_contrast_tests": 216,
+ "n_sig_bh05": 197,
+ "n_ties": 15,
+ "n_negative": 0,
+ "n_positive": 201,
+ "n_nonpositive": 15,
+ "min_contrast": 0.0,
+ "max_contrast": 100.0,
+ "nonpositive_configs": [
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 0.5,
+   "rate_pct": 1.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 0.5,
+   "rate_pct": 5.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 0.5,
+   "rate_pct": 10.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 0.5,
+   "rate_pct": 20.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 1.0,
+   "rate_pct": 1.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 1.0,
+   "rate_pct": 5.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 1.0,
+   "rate_pct": 10.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 1.5,
+   "rate_pct": 1.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 1.5,
+   "rate_pct": 5.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 2.0,
+   "rate_pct": 1.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 2.0,
+   "rate_pct": 5.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 2.5,
+   "rate_pct": 1.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "beijing",
+   "model": "ridge",
+   "delta": 3.0,
+   "rate_pct": 1.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "nanjing",
+   "model": "ridge",
+   "delta": 0.5,
+   "rate_pct": 1.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  },
+  {
+   "city": "nanjing",
+   "model": "ridge",
+   "delta": 1.0,
+   "rate_pct": 1.0,
+   "contrast": 0.0,
+   "wilcoxon_p": NaN
+  }
+ ],
+ "by_rate_directional_dropout": {
+  "1.0": 6.94,
+  "5.0": 25.25,
+  "10.0": 44.56,
+  "20.0": 66.86
+ },
+ "by_delta_directional_dropout": {
+  "0.5": 18.6,
+  "1.0": 30.85,
+  "1.5": 43.47,
+  "2.0": 49.85,
+  "2.5": 58.16,
+  "3.0": 66.41
+ },
+ "by_delta_random_dropout": {
+  "0.5": 3.01,
+  "1.0": 5.63,
+  "1.5": 7.69,
+  "2.0": 9.04,
+  "2.5": 10.45,
+  "3.0": 11.22
+ },
+ "by_delta_budget_dir": {
+  "0.5": 487.0,
+  "1.0": 973.0,
+  "1.5": 1446.0,
+  "2.0": 1784.0,
+  "2.5": 2045.0,
+  "3.0": 2365.0
+ }
+}

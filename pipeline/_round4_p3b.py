@@ -1,0 +1,28 @@
+# -*- coding: utf-8 -*-
+"""Round 4 Phase 3 trims to keep the main text <=3,500 words after literature additions."""
+import io
+ROOT = r"D:\Foresets\illicit_env_data_recon_2026-12-24"
+p = ROOT + r"\manuscript_ns\manuscript_ns_template.md"
+s = io.open(p, encoding="utf-8").read()
+R = [
+ ("Machine-learning heat-vulnerability indices now rank neighbourhoods for cooling investment, and their priority maps differ with the variables and method chosen {{qu2026,sun2026}}.",
+  "Machine-learning heat-vulnerability indices now rank neighbourhoods for cooling investment, and their priority maps differ with variables and method {{qu2026,sun2026}}."),
+ ("and research on third-party monitoring documents manipulation and its incentives in Chinese air-quality control {{wangma2024}} and firm-commissioned testing {{zhang2022}}, asking whether third-party monitoring and audits improve data quality {{niu2020,zhaoL2021,liu2016,duflo2013,greenstone2022,wang2023}}.",
+  "and third-party monitoring studies document manipulation and its incentives in Chinese air-quality control {{wangma2024}} and firm-commissioned testing {{zhang2022}}, and ask whether monitoring and audits improve data quality {{niu2020,zhaoL2021,liu2016,duflo2013,greenstone2022,wang2023}}."),
+ ("This differs from machine-learning verification of emissions data, which checks whether reported values are internally consistent {{yu2023}}, and from poisoning attacks on temperature forecasts, which target forecast error {{chichifoi2025}}; here the outcome is the allocation of adaptation funds.",
+  "Unlike machine-learning verification of reported emissions {{yu2023}} or poisoning attacks on temperature forecasts {{chichifoi2025}}, the outcome here is the allocation of adaptation funds."),
+ ("Three gaps frame our contribution. First, research on monitoring and MRV documents manipulation and its incentives {{wangma2024,zhang2022,tang2018,chung2024}} but does not price falsified records; we provide a record-level unit-price schedule for compliance-record falsification. Second, machine learning in emissions trading verifies reported values {{yu2023}} and poisoning studies measure forecast error {{chichifoi2025}}; neither estimates the distributional consequence of directional contamination for adaptation priority lists, which our simulation quantifies. Third, audit studies examine whether verification works {{duflo2013,greenstone2022}}; we connect detection to misallocation and to an explicit cost–recovery boundary.",
+  "Three gaps frame our contribution. First, monitoring and MRV research documents manipulation and its incentives {{wangma2024,zhang2022,tang2018,chung2024}} but does not price falsified records; we provide a record-level unit-price schedule. Second, machine-learning verification of reported emissions {{yu2023}} and poisoning studies of temperature forecasts {{chichifoi2025}} do not estimate distributional consequences for adaptation priority lists, which our simulation quantifies. Third, audit studies examine whether verification works {{duflo2013,greenstone2022}}; we connect detection to misallocation and to an explicit cost–recovery boundary."),
+ ("an exploratory tabulation of interpretive labels (transaction role, chain tier and actor type recorded for each case) is given in Extended Data Table 21 and is not used as evidence.",
+  "interpretive labels are tabulated in Extended Data Table 21 (exploratory)."),
+ ("Audit re-measurement is precise but low-yield at random locations: at 10% coverage, random audit detected {{exp8_rand_tpr10}}% (positive predictive value {{exp8_rand_ppv10}}%). Ranking records by a residual risk score raised detection to {{exp8_resid_tpr10}}% (positive predictive value {{exp8_resid_ppv10}}%) and cut audits per poisoned cell caught from {{exp8_rand_audits}} to {{exp8_resid_audits}}; paired over 90 city–draw units the difference was {{e23_diff_res}} pp (95% CI {{e23_diff_res_lo}}–{{e23_diff_res_hi}}; 90 of 90 units positive; Benjamini–Hochberg q < 0.001; Extended Data Table 19).",
+  "Audit re-measurement is precise but low-yield at random locations: at 10% coverage, random audit detected {{exp8_rand_tpr10}}% (PPV {{exp8_rand_ppv10}}%). A residual risk score raised detection to {{exp8_resid_tpr10}}% (PPV {{exp8_resid_ppv10}}%) and cut audits per poisoned cell caught from {{exp8_rand_audits}} to {{exp8_resid_audits}}; over 90 paired city–draw units the difference was {{e23_diff_res}} pp (95% CI {{e23_diff_res_lo}}–{{e23_diff_res_hi}}; 90 of 90 positive; Benjamini–Hochberg q < 0.001; Extended Data Table 19)."),
+ ("When contaminated cells are drawn as compact clusters around randomly placed supplier centres (4-km radius; mean {{e14_cluster_size}} cells in {{e14_ncenters}} clusters per draw) rather than independently,",
+  "With contaminated cells drawn as compact clusters around random supplier centres (4-km radius; mean {{e14_cluster_size}} cells in {{e14_ncenters}} clusters per draw) rather than independently,"),
+ ("each reached the index cap of 100 matches, dominated by unrelated content; relevant listings were parcel-GIS data, device location histories, vehicle emission-defeat map files and satellite-hacking service advertisements, none environmental-purpose dataset sales.",
+  "each hit the index cap of 100, dominated by unrelated content; relevant listings were parcel-GIS data, device location histories, vehicle emission-defeat map files and satellite-hacking advertisements, none environmental-purpose dataset sales."),
+]
+for old, new in R:
+    n = s.count(old); assert n == 1, (n, old[:70]); s = s.replace(old, new)
+io.open(p, "w", encoding="utf-8", newline="\n").write(s)
+print("phase3b trims applied")

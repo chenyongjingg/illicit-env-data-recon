@@ -1,0 +1,56 @@
+[
+ {
+  "case_id": "CASE-01",
+  "record_id": "RED-CRT-001",
+  "title": "Linfen air-quality monitoring falsification (Shanxi, 2017-2018)",
+  "asset": "environmental_monitoring"
+ },
+ {
+  "case_id": "CASE-02",
+  "record_id": "RED-CRT-006",
+  "title": "Xi'an testing company 'guaranteed pass' false monitoring reports (2021-2024)",
+  "asset": "environmental_monitoring"
+ },
+ {
+  "case_id": "CASE-03",
+  "record_id": "RED-CRT-007",
+  "title": "Nanjing environmental testing company: 85 false reports across 55 clients (2023)",
+  "asset": "environmental_monitoring"
+ },
+ {
+  "case_id": "CASE-04",
+  "record_id": "RED-CRT-010",
+  "title": "Shanghai Pudong: telecom insider selling base-station location traces (2024-2025)",
+  "asset": "location_trace"
+ },
+ {
+  "case_id": "CASE-05",
+  "record_id": "RED-SEC-001",
+  "title": "PhD student selling seven classified terrain maps to an overseas institution (2004, disclosed 2025)",
+  "asset": "gis_layer"
+ },
+ {
+  "case_id": "CASE-06",
+  "record_id": "RED-CRT-002",
+  "title": "Shanghai Jiading: outsourced O&M firms falsify data to conceal discharge (2024-2026)",
+  "asset": "environmental_monitoring"
+ },
+ {
+  "case_id": "CASE-07",
+  "record_id": "RED-REG-004",
+  "title": "Shenzhen Longgang: motor-vehicle emission testing certificates at scale (~2,000 reports, 2023-2024)",
+  "asset": "environmental_monitoring"
+ },
+ {
+  "case_id": "CASE-08",
+  "record_id": "RED-REG-002",
+  "title": "Xiamen Kailixin: 205 false monitoring reports for 75 polluting units (2022-2024)",
+  "asset": "environmental_monitoring"
+ },
+ {
+  "case_id": "CASE-09",
+  "record_id": "RED-CRT-011",
+  "title": "Pei County: vehicle-track black market chain (crawler + GPS 'stickers', 2025-2026)",
+  "asset": "location_trace"
+ }
+]

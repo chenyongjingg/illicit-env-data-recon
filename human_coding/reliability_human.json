@@ -1,0 +1,81 @@
+{
+ "status": "pending human coding",
+ "llm_pair_reference": {
+  "pair": "LLM A vs LLM B2",
+  "n_records": 40,
+  "fields": [
+   {
+    "field": "asset_type",
+    "kappa": 0.923,
+    "agreement": 0.95,
+    "n": 40
+   },
+   {
+    "field": "transaction_role",
+    "kappa": 0.516,
+    "agreement": 0.775,
+    "n": 40
+   },
+   {
+    "field": "chain_tier",
+    "kappa": 0.652,
+    "agreement": 0.8,
+    "n": 40
+   },
+   {
+    "field": "evidence_of_environmental_link",
+    "kappa": 0.88,
+    "agreement": 0.95,
+    "n": 40
+   },
+   {
+    "field": "actors_type",
+    "kappa": 0.653,
+    "agreement": 0.775,
+    "n": 40
+   },
+   {
+    "field": "cross_validation_status",
+    "kappa": 0.806,
+    "agreement": 0.9,
+    "n": 40
+   },
+   {
+    "field": "structural",
+    "kappa": 0.434,
+    "agreement": 0.812,
+    "n": 40
+   },
+   {
+    "field": "learning",
+    "kappa": 0.44,
+    "agreement": 0.863,
+    "n": 40
+   },
+   {
+    "field": "demand",
+    "kappa": 0.155,
+    "agreement": 0.688,
+    "n": 40
+   },
+   {
+    "field": "institutional",
+    "kappa": 0.338,
+    "agreement": 0.775,
+    "n": 40
+   },
+   {
+    "field": "price_or_quantity",
+    "kappa": null,
+    "agreement": 0.375,
+    "n": 40
+   },
+   {
+    "field": "actors_role",
+    "kappa": null,
+    "agreement": 0.0,
+    "n": 40
+   }
+  ]
+ }
+}

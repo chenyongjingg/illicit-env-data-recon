@@ -1,0 +1,151 @@
+{
+ "headline_10pct_pooled": {
+  "directional": {
+   "dropout_pct": {
+    "mean": 47.605,
+    "median": 42.5,
+    "lo": 10.638,
+    "hi": 84.479
+   },
+   "jaccard": {
+    "mean": 0.719,
+    "median": 0.758,
+    "lo": 0.468,
+    "hi": 0.878
+   },
+   "spearman_rho": {
+    "mean": 0.356,
+    "median": 0.469,
+    "lo": 0.004,
+    "hi": 0.616
+   },
+   "bias_vulnerable_c": {
+    "mean": -0.787,
+    "median": -0.841,
+    "lo": -1.013,
+    "hi": -0.39
+   },
+   "budget_shift_per_10k": {
+    "mean": 1575.427,
+    "median": 631.93,
+    "lo": 77.75,
+    "hi": 4717.168
+   },
+   "vuln_pop_dropped_per_100k": {
+    "mean": 5319.808,
+    "median": 4001.4,
+    "lo": 109.94,
+    "hi": 14532.37
+   }
+  },
+  "random": {
+   "dropout_pct": {
+    "mean": 8.905,
+    "median": 7.98,
+    "lo": 0.0,
+    "hi": 28.939
+   },
+   "jaccard": {
+    "mean": 0.852,
+    "median": 0.818,
+    "lo": 0.736,
+    "hi": 0.991
+   },
+   "spearman_rho": {
+    "mean": 0.473,
+    "median": 0.567,
+    "lo": 0.186,
+    "hi": 0.655
+   },
+   "bias_vulnerable_c": {
+    "mean": -0.2,
+    "median": -0.202,
+    "lo": -0.328,
+    "hi": -0.016
+   },
+   "budget_shift_per_10k": {
+    "mean": -11.665,
+    "median": -4.48,
+    "lo": -598.298,
+    "hi": 479.891
+   },
+   "vuln_pop_dropped_per_100k": {
+    "mean": 1186.274,
+    "median": 525.795,
+    "lo": 0.0,
+    "hi": 4997.107
+   }
+  },
+  "threshold": {
+   "dropout_pct": {
+    "mean": 62.319,
+    "median": 78.947,
+    "lo": 0.0,
+    "hi": 100.0
+   },
+   "jaccard": {
+    "mean": 0.687,
+    "median": 0.828,
+    "lo": 0.391,
+    "hi": 0.986
+   },
+   "spearman_rho": {
+    "mean": 0.448,
+    "median": 0.544,
+    "lo": 0.17,
+    "hi": 0.627
+   },
+   "bias_vulnerable_c": {
+    "mean": -0.383,
+    "median": -0.363,
+    "lo": -0.799,
+    "hi": -0.129
+   },
+   "budget_shift_per_10k": {
+    "mean": 2910.589,
+    "median": 2535.715,
+    "lo": -20.75,
+    "hi": 7401.24
+   },
+   "vuln_pop_dropped_per_100k": {
+    "mean": 7823.57,
+    "median": 2635.59,
+    "lo": 0.0,
+    "hi": 22941.025
+   }
+  }
+ },
+ "dose_response_directional": {
+  "1.0": {
+   "dropout_pct": 7.665,
+   "budget_shift_per_10k": 123.693,
+   "vuln_pop_dropped_per_100k": 1044.846
+  },
+  "5.0": {
+   "dropout_pct": 26.829,
+   "budget_shift_per_10k": 734.715,
+   "vuln_pop_dropped_per_100k": 3285.929
+  },
+  "10.0": {
+   "dropout_pct": 47.605,
+   "budget_shift_per_10k": 1575.427,
+   "vuln_pop_dropped_per_100k": 5319.808
+  },
+  "20.0": {
+   "dropout_pct": 76.435,
+   "budget_shift_per_10k": 3188.596,
+   "vuln_pop_dropped_per_100k": 8493.71
+  }
+ },
+ "heterogeneity_directional_10pct": {
+  "city": {
+   "H": 69.941,
+   "p": 6.492654819528958e-16
+  },
+  "model": {
+   "H": 161.318,
+   "p": 9.336063254255521e-36
+  }
+ },
+ "assumption": "Uniform per-cell budget across the top-decile priority list; vulnerable = pop >= 70th pct and NDVI <= median; priority = predicted LST."
+}

@@ -1,0 +1,1 @@
+record_id,field,coder1_label,coder2_label,adjudicator_choice(one of the two|disputed),reason(<=30 words),adjudicator_id,timestamp

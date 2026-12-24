@@ -1,0 +1,36 @@
+{
+ "cities": [
+  "nanjing",
+  "beijing",
+  "shanghai"
+ ],
+ "models": [
+  "rf",
+  "gbm",
+  "ridge"
+ ],
+ "rates": [
+  0.01,
+  0.05,
+  0.1,
+  0.2
+ ],
+ "arms": [
+  "directional",
+  "random",
+  "threshold"
+ ],
+ "draws": 30,
+ "trees": 300,
+ "delta": 2.0,
+ "seed": 7,
+ "top_fraction": 0.1,
+ "pop_percentile": 70.0,
+ "python": "3.14.4",
+ "sklearn": "1.8.0",
+ "numpy": "2.4.6",
+ "pandas": "3.0.3",
+ "elapsed_s": 224.2,
+ "seed_scheme": "zlib.crc32('%d|city|rate|draw|arm') deterministic across processes",
+ "data_source": "ScienceDB archive (Landsat 8 Collection 2 L2; GHSL R2023A); cells.csv per city"
+}

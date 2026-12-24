@@ -1,0 +1,39 @@
+{
+ "mixed_four_base": [
+  170.0,
+  2585.4,
+  3432.4,
+  18576.5
+ ],
+ "mixed_four_median": 3008.9,
+ "mixed_four_leave_one_out_median": {
+  "RED-REG-004": 3432.4,
+  "RED-REG-002": 3432.4,
+  "RED-CRT-006": 2585.4,
+  "RED-CRT-007": 2585.4
+ },
+ "price_only_three": [
+  170.0,
+  2585.4,
+  18576.5
+ ],
+ "price_only_median": 2585.4,
+ "proceeds_only": [
+  3432.4
+ ],
+ "shenzhen_denominator_1900_2000_2100": [
+  178.9,
+  170.0,
+  161.9
+ ],
+ "xiamen_fee_per_report_if_receipts_cover_100_80_50pct_of_fees": [
+  2585.4,
+  3231.7,
+  5170.7
+ ],
+ "pudong_denominator_1000_to_1999": [
+  1140.0,
+  570.3
+ ],
+ "ordering_robust": "Shenzhen is the lowest and Nanjing the highest under all variants; whether Xiamen exceeds Xi'an depends on which share of fees the bank receipts cover (at 50% coverage Xiamen 5,171 > Xi'an 3,432)."
+}

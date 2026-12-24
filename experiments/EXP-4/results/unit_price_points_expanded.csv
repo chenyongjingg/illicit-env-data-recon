@@ -1,0 +1,11 @@
+label,layer,unit_price_rmb,quantity,source
+Shenzhen (RED-REG-004),price,170.0,2000,main
+Xiamen (RED-REG-002),price,2585.37,205,main
+Xi'an (RED-CRT-006),proceeds,3432.43,222,main
+Nanjing (RED-CRT-007),price,18576.51,85,main
+Guangdong Guohuan (EXP-R01),price,8311.25,80,expansion
+Bengbu Zeyu (EXP-R05),proceeds,108.45,71,expansion
+Kaifeng Guangyu (EXP-R06),proceeds,30.0,7382,expansion
+Deyang Hengda (EXP-R07),proceeds,45.58,43,expansion
+Shanxi Fangchuang (EXP-R08),proceeds,6430.23,172,expansion
+Zhangzhou Mingjin (EXP-R04),price,3000,8,expansion

@@ -1,0 +1,11 @@
+RECORD_ID: RED-INT-002
+SOURCE_TYPE: academic
+TITLE: arXiv 2609.16232：商业位置数据经纪与空间隐私
+RETRIEVAL_DATE: 2026-12-24
+DOCS: intl__arxiv_abs_2609
+SOURCE_URLS: https://arxiv.org/abs/2609.16232
+
+--- EVIDENCE EXCERPTS (verbatim) ---
+### DOC: intl__arxiv_abs_2609
+URL: https://arxiv.org/abs/2609.16232
+This capability creates governance challenges that general AI ethics discussions do not fully capture, including passive location inference from mobility traces, spatially structured bias amplification driven by spatial autocorrelation and scale effects, hallucinated spatial facts, and uncertainty compounding across multimodal geospatial inputs. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy.

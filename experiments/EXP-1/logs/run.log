@@ -1,0 +1,10 @@
+done nanjing rf elapsed 284s
+done nanjing gbm elapsed 432s
+done nanjing ridge elapsed 433s
+done beijing rf elapsed 906s
+done beijing gbm elapsed 1111s
+done beijing ridge elapsed 1112s
+done shanghai rf elapsed 1609s
+done shanghai gbm elapsed 1828s
+done shanghai ridge elapsed 1829s
+wrote experiments/EXP-1/results/draws.csv 3240 rows; elapsed 1829.3 s

@@ -1,0 +1,5 @@
+mechanism,academic_mean,court_mean,darknet_index_mean,news_mean,procuratorate_mean,regulator_mean,telegram_mean,academic_n,court_n,darknet_index_n,news_n,procuratorate_n,regulator_n,telegram_n,overall_mean,n_with_trace(>=1),n_corroborated(2)
+structural,0.0,1.2,0.0,0.667,1.0,0.444,0.0,1,10,7,9,2,9,2,0.6,21,3
+learning,0.0,0.5,0.0,0.444,0.5,0.333,0.0,1,10,7,9,2,9,2,0.325,11,2
+demand,0.0,1.4,0.0,0.667,1.0,0.444,0.5,1,10,7,9,2,9,2,0.675,22,5
+institutional,1.0,1.1,0.0,1.111,1.0,1.0,0.0,1,10,7,9,2,9,2,0.825,30,3

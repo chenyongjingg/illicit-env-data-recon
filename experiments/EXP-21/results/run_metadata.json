@@ -1,0 +1,31 @@
+{
+ "cities": [
+  "nanjing",
+  "beijing",
+  "shanghai"
+ ],
+ "models": [
+  "rf",
+  "gbm",
+  "ridge"
+ ],
+ "rates": [
+  0.01,
+  0.05,
+  0.1,
+  0.2
+ ],
+ "arms": [
+  "directional",
+  "random",
+  "threshold"
+ ],
+ "draws": 30,
+ "trees": 200,
+ "folds": 5,
+ "delta": 2.0,
+ "seed": 7,
+ "elapsed_s": 1979.9,
+ "seed_scheme": "same det_seed as EXP-1 (indices identical to EXP-1); folds KFold(shuffle, random_state=draw)",
+ "evaluation": "out-of-fold (5-fold random CV)"
+}

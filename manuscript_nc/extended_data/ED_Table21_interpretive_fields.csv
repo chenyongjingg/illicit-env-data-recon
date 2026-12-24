@@ -1,0 +1,14 @@
+group,category,n,note
+Transaction role (base 40),supply,28,
+Transaction role (base 40),demand,5,
+Transaction role (base 40),brokerage,3,excludes one disputed record (RED-INT-002; 4 raw)
+Transaction role (base 40),full_chain,3,
+Chain tier (base 40),acquisition,7,
+Chain tier (base 40),processing,11,
+Chain tier (base 40),monetization,22,
+Actor type (18 compliance cases among base 21 env-monitoring),insider,4,
+Actor type (18 compliance cases among base 21 env-monitoring),vendor,14,
+Mechanism score = 0 / 1 / 2 (base 40),structural,19 / 18 / 3,low cross-codebook agreement; exploratory
+Mechanism score = 0 / 1 / 2 (base 40),learning,29 / 9 / 2,low cross-codebook agreement; exploratory
+Mechanism score = 0 / 1 / 2 (base 40),demand,18 / 17 / 5,low cross-codebook agreement; exploratory
+Mechanism score = 0 / 1 / 2 (base 40),institutional,10 / 27 / 3,low cross-codebook agreement; exploratory

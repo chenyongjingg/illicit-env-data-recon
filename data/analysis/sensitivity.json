@@ -1,0 +1,43 @@
+{
+ "n_disputed_record_fields": 2,
+ "disputed": [
+  [
+   "RED-INT-001",
+   "mech.institutional"
+  ],
+  [
+   "RED-INT-002",
+   "transaction_role"
+  ]
+ ],
+ "mechanisms": {
+  "structural": {
+   "primary_mean": 0.6,
+   "all_A_mean": 0.6,
+   "all_B_mean": 0.6,
+   "delta_if_all_A": 0.0,
+   "delta_if_all_B": 0.0
+  },
+  "learning": {
+   "primary_mean": 0.325,
+   "all_A_mean": 0.325,
+   "all_B_mean": 0.325,
+   "delta_if_all_A": 0.0,
+   "delta_if_all_B": 0.0
+  },
+  "demand": {
+   "primary_mean": 0.675,
+   "all_A_mean": 0.675,
+   "all_B_mean": 0.675,
+   "delta_if_all_A": 0.0,
+   "delta_if_all_B": 0.0
+  },
+  "institutional": {
+   "primary_mean": 0.825,
+   "all_A_mean": 0.825,
+   "all_B_mean": 0.775,
+   "delta_if_all_A": 0.0,
+   "delta_if_all_B": -0.05
+  }
+ }
+}

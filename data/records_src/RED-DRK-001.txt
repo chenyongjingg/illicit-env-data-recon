@@ -1,0 +1,9 @@
+RECORD_ID: RED-DRK-001
+SOURCE_TYPE: darknet_index
+TITLE: ANPR Camera Site Map Export | REGVault Intelligence
+RETRIEVAL_DATE: 2026-12-24
+DOCS: ahmia.fi search index
+SOURCE_URLS: https://ahmia.fi/search/?q=shapefile
+
+--- EVIDENCE EXCERPTS (verbatim listing text returned by Ahmia index) ---
+ANPR Camera Site Map Export | REGVault Intelligence — Camera site granularity in shapefile.

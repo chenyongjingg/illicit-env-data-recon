@@ -1,0 +1,468 @@
+[
+ {
+  "record_id": "RED-CRT-001",
+  "source_type": "court",
+  "title": "山西临汾国控空气自动监测数据造假案（2017–2018）",
+  "docs": [
+   "court__mee_linfen_2018_tongbao",
+   "court__people_linfen_2018",
+   "court__xinhua_linfen_2018"
+  ],
+  "urls": [
+   "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/201808/t20180830_629831.html",
+   "http://env.people.com.cn/n1/2018/0806/c1010-30211707.html",
+   "http://www.news.cn/politics/2018-08/06/c_1123229760.htm"
+  ]
+ },
+ {
+  "record_id": "RED-CRT-002",
+  "source_type": "procuratorate",
+  "title": "上海嘉定：第三方运维机构伪造监测数据帮助偷排案",
+  "docs": [
+   "court__spp_jiading_202610",
+   "court__jcrb_meiyan_202610"
+  ],
+  "urls": [
+   "https://www.spp.gov.cn/spp/zdgz/202610/t20261019_738864.shtml",
+   "https://www.jcrb.com/fw/jszb/zx/202610/t20261022_1037234.html"
+  ]
+ },
+ {
+  "record_id": "RED-CRT-003",
+  "source_type": "court",
+  "title": "岳阳楼区：运维专员篡改环境监测设备参数案",
+  "docs": [
+   "court__yueyang_xie_2025"
+  ],
+  "urls": [
+   "http://yylqfy.hunancourt.gov.cn/article/detail/2025/04/id/8784364.shtml"
+  ]
+ },
+ {
+  "record_id": "RED-CRT-004",
+  "source_type": "court",
+  "title": "舞钢：运维公司篡改自动监测数据案",
+  "docs": [
+   "court__wugang_henan_2023"
+  ],
+  "urls": [
+   "https://hnwgfy.hncourt.gov.cn/public/detail.php?id=2976"
+  ]
+ },
+ {
+  "record_id": "RED-CRT-005",
+  "source_type": "court",
+  "title": "大城：干扰CEMS 37天上传虚假数据案",
+  "docs": [
+   "court__hebei_dacheng_2025"
+  ],
+  "urls": [
+   "https://lfdcxfy.hebeicourt.gov.cn/article/detail/2025/10/id/9034745.shtml"
+  ]
+ },
+ {
+  "record_id": "RED-CRT-006",
+  "source_type": "court",
+  "title": "西安某检测校准公司提供虚假证明文件案（222份假报告）",
+  "docs": [
+   "court__shaanxi_railway_case",
+   "court__spc_2024_env_cases"
+  ],
+  "urls": [
+   "https://sthjt.shaanxi.gov.cn/ztzl/dlb/dxal/202503/t20250320_3464406.html",
+   "https://www.court.gov.cn/zixun/xiangqing/457751.html"
+  ]
+ },
+ {
+  "record_id": "RED-CRT-007",
+  "source_type": "court",
+  "title": "南京白某环境科技公司85份虚假检测报告案",
+  "docs": [
+   "court__jschina_nanjing_case",
+   "court__xdkb_nanjing_case"
+  ],
+  "urls": [
+   "https://zgjssw.jschina.com.cn/yaowen/202503/t20250323_8469284.shtml",
+   "http://www.xdkb.net/p1/js/j9vvd/525329.html"
+  ]
+ },
+ {
+  "record_id": "RED-CRT-008",
+  "source_type": "court",
+  "title": "湖南新化机动车检测公司出具虚假排放检验报告案",
+  "docs": [
+   "court__gmw_hunan_vehicle_2025"
+  ],
+  "urls": [
+   "https://legal.gmw.cn/2025-07/16/content_38157025.htm"
+  ]
+ },
+ {
+  "record_id": "RED-CRT-009",
+  "source_type": "court",
+  "title": "上海首例：第三方运维负责人在进样管道加装自来水管路案",
+  "docs": [
+   "court__sh_first_case_acef"
+  ],
+  "urls": [
+   "http://www.acef-water.com.cn/display.php?id=1676"
+  ]
+ },
+ {
+  "record_id": "RED-CRT-010",
+  "source_type": "court",
+  "title": "上海浦东：通信公司运维工程师出售基站定位信息案",
+  "docs": [
+   "court__gmw_pudong_114",
+   "court__shfzb_pudong_114"
+  ],
+  "urls": [
+   "https://m.gmw.cn/2026-01/15/content_1304304460.htm",
+   "http://www.shfzb.com.cn/shfzb/html/2026-01/13/content_150410_3035943.htm"
+  ]
+ },
+ {
+  "record_id": "RED-CRT-011",
+  "source_type": "procuratorate",
+  "title": "江苏沛县：行车轨迹黑色产业链案",
+  "docs": [
+   "court__jsjc_cheliang_202610"
+  ],
+  "urls": [
+   "https://www.jsjc.gov.cn/shzs/fzzc/202610/t20261012_1364235.shtml"
+  ]
+ },
+ {
+  "record_id": "RED-CRT-012",
+  "source_type": "court",
+  "title": "闽清：倒卖车辆行踪轨迹信息案",
+  "docs": [
+   "court__xinzhou_cheliang_2025",
+   "court__gmw_zhang_mq_2025"
+  ],
+  "urls": [
+   "https://xzxffy.shanxify.gov.cn/article/detail/2025/02/id/8702766.shtml",
+   "https://m.gmw.cn/2025-06/16/content_1304060941.htm"
+  ]
+ },
+ {
+  "record_id": "RED-REG-001",
+  "source_type": "regulator",
+  "title": "生态环境部通报中碳能投等4机构碳排放报告数据弄虚作假（2022）",
+  "docs": [
+   "regulator__mee_2022_carbon_4inst",
+   "news__people_carbon_20220316"
+  ],
+  "urls": [
+   "https://www.mee.gov.cn/ywgz/ydqhbh/wsqtkz/202203/t20220314_971398.shtml",
+   "http://paper.people.com.cn/rmrbwap/html/2022-03/16/nw.D110000renmrb_20220316_4-15.htm"
+  ]
+ },
+ {
+  "record_id": "RED-REG-002",
+  "source_type": "regulator",
+  "title": "厦门凯力信检测公司205份虚假监测报告案",
+  "docs": [
+   "regulator__mee_2024_batch18"
+  ],
+  "urls": [
+   "https://www.mee.gov.cn/ywgz/sthjzf/zfzdyxzcf/202408/t20240808_1083614.shtml"
+  ]
+ },
+ {
+  "record_id": "RED-REG-003",
+  "source_type": "regulator",
+  "title": "河北从瑞环保科技公司出具虚假环境监测报告案",
+  "docs": [
+   "regulator__mee_2024_batch18"
+  ],
+  "urls": [
+   "https://www.mee.gov.cn/ywgz/sthjzf/zfzdyxzcf/202408/t20240808_1083614.shtml"
+  ]
+ },
+ {
+  "record_id": "RED-REG-004",
+  "source_type": "regulator",
+  "title": "深圳龙岗机动车检验机构虚假排放检验报告案",
+  "docs": [
+   "regulator__gd_2026_batch3"
+  ],
+  "urls": [
+   "https://gdee.gd.gov.cn/gkmlpt/content/4/4974/post_4974981.html"
+  ]
+ },
+ {
+  "record_id": "RED-REG-005",
+  "source_type": "regulator",
+  "title": "中山某五金加工厂环评验收全链条造假案",
+  "docs": [
+   "regulator__gd_2026_batch3"
+  ],
+  "urls": [
+   "https://gdee.gd.gov.cn/gkmlpt/content/4/4974/post_4974981.html"
+  ]
+ },
+ {
+  "record_id": "RED-REG-006",
+  "source_type": "regulator",
+  "title": "平顶山德平热电厂碳排放报告伪造数据案",
+  "docs": [
+   "regulator__pds_carbon_penalty"
+  ],
+  "urls": [
+   "https://sthjj.pds.gov.cn/contents/11283/459561.html"
+  ]
+ },
+ {
+  "record_id": "RED-REG-007",
+  "source_type": "regulator",
+  "title": "吕梁中阳钢铁碳排放计量数据篡改案",
+  "docs": [
+   "regulator__lvliang_carbon_penalty"
+  ],
+  "urls": [
+   "http://www.lvliang.gov.cn/llxxgk/zfxxgk/xxgkml/gbmwj/hbj/fdzdgknr_55371/hjbhly_55382/xzcfxzqz_55384/202611/t20261120_2076366.html"
+  ]
+ },
+ {
+  "record_id": "RED-REG-008",
+  "source_type": "regulator",
+  "title": "湖北2026第七批：武汉某检测公司监测数据推算造假案",
+  "docs": [
+   "regulator__huangshi_2026_batch7"
+  ],
+  "urls": [
+   "http://sthjj.huangshi.gov.cn/zwgk/fdzdgk/wsgs/202612/t20261223_1384243.html"
+  ]
+ },
+ {
+  "record_id": "RED-REG-009",
+  "source_type": "regulator",
+  "title": "湖北2026第七批：襄阳某检测公司CEMS比对检测造假案",
+  "docs": [
+   "regulator__huangshi_2026_batch7"
+  ],
+  "urls": [
+   "http://sthjj.huangshi.gov.cn/zwgk/fdzdgk/wsgs/202612/t20261223_1384243.html"
+  ]
+ },
+ {
+  "record_id": "RED-SEC-001",
+  "source_type": "news",
+  "title": "博士生沙某某向境外提供7幅涉密地形图案",
+  "docs": [
+   "security__gmw_shaxx_map_15yr",
+   "security__thepaper_shaxx_map"
+  ],
+  "urls": [
+   "https://m.gmw.cn/2025-11/11/content_1304220793.htm",
+   "https://www.thepaper.cn/newsdetail_forward_31938892"
+  ]
+ },
+ {
+  "record_id": "RED-SEC-002",
+  "source_type": "news",
+  "title": "境外A公司以汽车智能驾驶研究为掩护非法测绘案（2024）",
+  "docs": [
+   "security__gdzf_202410_cehui",
+   "security__163_cehui_2024"
+  ],
+  "urls": [
+   "https://www.gdzf.org.cn/index/shjj/content/post_170564.html",
+   "https://m.163.com/dy/article/KJ4SM7QP051481US.html"
+  ]
+ },
+ {
+  "record_id": "RED-SEC-003",
+  "source_type": "news",
+  "title": "国家安全机关2026年1月：以学术交流为掩护非法测绘提示",
+  "docs": [
+   "security__xinhua_20260113_cehui"
+  ],
+  "urls": [
+   "http://xinhuanet.com/politics/20260113/5fe35636f177440eb90777c23e71e0c8/c.html"
+  ]
+ },
+ {
+  "record_id": "RED-SEC-004",
+  "source_type": "news",
+  "title": "王某私设气象站向境外上传军事敏感区气象数据案",
+  "docs": [
+   "security__cpd_weather_202605",
+   "security__ifeng_weather_202605"
+  ],
+  "urls": [
+   "https://news.cpd.com.cn/n3569/526/t_1234960.html",
+   "https://news.ifeng.com/c/8tUGtiVHYRd"
+  ]
+ },
+ {
+  "record_id": "RED-SEC-005",
+  "source_type": "news",
+  "title": "刘某使用境外气象App致采集数据自动外传案",
+  "docs": [
+   "security__cpd_weather_202605"
+  ],
+  "urls": [
+   "https://news.cpd.com.cn/n3569/526/t_1234960.html"
+  ]
+ },
+ {
+  "record_id": "RED-SEC-006",
+  "source_type": "news",
+  "title": "A公司农田非法涉外气象探测站案（2026-01）",
+  "docs": [
+   "security__cnr_weather_20260129"
+  ],
+  "urls": [
+   "http://military.cnr.cn/nrjx/20260129/t20260129_527510097.shtml"
+  ]
+ },
+ {
+  "record_id": "RED-ECM-001",
+  "source_type": "news",
+  "title": "新京报调查：二手/电商平台300元定制“直出”检测报告",
+  "docs": [
+   "ecommerce__xinkb_furniture_20260825",
+   "ecommerce__bjnews_epaper_20260826",
+   "news__sohu_furniture"
+  ],
+  "urls": [
+   "https://www.163.com/dy/article/L55TVE2C05509IQZ.html",
+   "https://epaper.bjnews.com.cn/html/2026/20260826/20260826_A12/20260826_A12_01_3500_2092279738499338242.html",
+   "https://m.sohu.com/a/1067261894_410494/"
+  ]
+ },
+ {
+  "record_id": "RED-ECM-002",
+  "source_type": "news",
+  "title": "网店600元售卖甲醛检测资质证书",
+  "docs": [
+   "ecommerce__china_formaldehyde_cert_600"
+  ],
+  "urls": [
+   "https://news.china.com/socialgd/10000169/20250722/48640282.html"
+  ]
+ },
+ {
+  "record_id": "RED-DRK-007",
+  "source_type": "darknet_index",
+  "title": "0.zone每日暗网情报：自称出售“中国卫星数据库”数据",
+  "docs": [
+   "intl__zerozone_daily"
+  ],
+  "urls": [
+   "https://0.zone/dailyDetails/JLbCMJsBp1ppm_bb0pXQ"
+  ]
+ },
+ {
+  "record_id": "RED-DRK-008",
+  "source_type": "darknet_index",
+  "title": "数世咨询2026-07月报：韩国K-Defense国家地理空间数据暗网挂售",
+  "docs": [
+   "intl__dwcon_202607_report"
+  ],
+  "urls": [
+   "https://www.dwcon.cn/post/4983"
+  ]
+ },
+ {
+  "record_id": "RED-TLG-001",
+  "source_type": "telegram",
+  "title": "Telegram公开频道@iran_shapefile（GIS/遥感/Shapefile数据）",
+  "docs": [
+   "intl__telegram_iran_shapefile"
+  ],
+  "urls": [
+   "https://t.me/s/iran_shapefile"
+  ]
+ },
+ {
+  "record_id": "RED-TLG-002",
+  "source_type": "telegram",
+  "title": "Telegram公开频道@gishusam（GIS/遥感制图服务）",
+  "docs": [
+   "intl__telegram_gishusam"
+  ],
+  "urls": [
+   "https://t.me/s/gishusam"
+  ]
+ },
+ {
+  "record_id": "RED-INT-001",
+  "source_type": "news",
+  "title": "FTC v. Kochava 位置数据出售和解（2026-05）",
+  "docs": [
+   "intl__proskauer_kochava_2026"
+  ],
+  "urls": [
+   "https://www.proskauer.com/blog/ftc-remains-on-the-location-data-beat-agency-settles-long-running-kochava-enforcement-even-as-state-regulation-has-already-changed-the-landscape"
+  ]
+ },
+ {
+  "record_id": "RED-INT-002",
+  "source_type": "academic",
+  "title": "arXiv 2609.16232：商业位置数据经纪与空间隐私",
+  "docs": [
+   "intl__arxiv_abs_2609"
+  ],
+  "urls": [
+   "https://arxiv.org/abs/2609.16232"
+  ]
+ },
+ {
+  "record_id": "RED-DRK-001",
+  "source_type": "darknet_index",
+  "title": "ANPR Camera Site Map Export | REGVault Intelligence",
+  "docs": [
+   "ahmia"
+  ],
+  "urls": [
+   "https://ahmia.fi/search/?q=shapefile"
+  ]
+ },
+ {
+  "record_id": "RED-DRK-002",
+  "source_type": "darknet_index",
+  "title": "Parcel GIS Map Pull | TraceLayer",
+  "docs": [
+   "ahmia"
+  ],
+  "urls": [
+   "https://ahmia.fi/search/?q=GIS+data"
+  ]
+ },
+ {
+  "record_id": "RED-DRK-003",
+  "source_type": "darknet_index",
+  "title": "Location history 30 days · Location · Leaked Halo",
+  "docs": [
+   "ahmia"
+  ],
+  "urls": [
+   "https://ahmia.fi/search/?q=location+data"
+  ]
+ },
+ {
+  "record_id": "RED-DRK-004",
+  "source_type": "darknet_index",
+  "title": "Location history · Location · Cipher Trace",
+  "docs": [
+   "ahmia"
+  ],
+  "urls": [
+   "https://ahmia.fi/search/?q=location+data"
+  ]
+ },
+ {
+  "record_id": "RED-DRK-005",
+  "source_type": "darknet_index",
+  "title": "DPF and EGR Delete Maps | PlateVault",
+  "docs": [
+   "ahmia"
+  ],
+  "urls": [
+   "https://ahmia.fi/search/?q=maps"
+  ]
+ }
+]

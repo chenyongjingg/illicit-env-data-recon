@@ -1,0 +1,19 @@
+done 1/9 elapsed 3s
+done 2/9 elapsed 3s
+done 3/9 elapsed 28s
+done 4/9 elapsed 28s
+done 5/9 elapsed 45s
+done 6/9 elapsed 52s
+done 7/9 elapsed 64s
+done 8/9 elapsed 106s
+done 9/9 elapsed 121s
+        arm  top_frac          rule  budget_shift  budget_lo  budget_hi  dropout  popdrop
+directional       0.0    population        1905.0       93.9     4785.2     61.2   2919.1
+directional       0.0       uniform        1378.4        0.0     2777.8     61.2   2919.1
+directional       0.0 vulnerability        1575.7       17.1     3478.5     61.2   2919.1
+directional       0.1    population        1650.4       72.5     5102.7     48.0   5301.8
+directional       0.1       uniform        1282.8       72.5     3687.5     48.0   5301.8
+directional       0.1 vulnerability        1426.8       89.9     4268.3     48.0   5301.8
+directional       0.2    population        1669.3      -39.6     3940.6     44.0   7755.0
+directional       0.2       uniform        1152.4      275.9     3385.6     44.0   7755.0
+directional       0.2 vulnerability        1293.9      224.4     3812.1     44.0   7755.0

@@ -1,0 +1,46 @@
+{
+ "n_queries_baseline": 15,
+ "n_queries_second": 23,
+ "n_match_counts_identical": 15,
+ "mean_top10_overlap": 7.8,
+ "n_queries_full_top10_overlap": 7,
+ "extra_queries_total_matches": {
+  "China satellite data": 100,
+  "China GIS shapefile": 6,
+  "huanjing jiance": 0,
+  "weijian shuju": 0,
+  "位置 数据": 54,
+  "遥感 影像": 21,
+  "地图 数据": 61,
+  "环境监测数据": 31
+ },
+ "extra_relevant_in_top10": {
+  "China satellite data": 1,
+  "China GIS shapefile": 0,
+  "huanjing jiance": 0,
+  "weijian shuju": 0,
+  "位置 数据": 0,
+  "遥感 影像": 0,
+  "地图 数据": 0,
+  "环境监测数据": 0
+ },
+ "telegram": {
+  "iran_shapefile": {
+   "status": 200,
+   "n_msgs": 20
+  },
+  "gishusam": {
+   "status": 200,
+   "n_msgs": 20
+  },
+  "GISData": {
+   "status": 200,
+   "n_msgs": 0
+  },
+  "remotesensing": {
+   "status": 200,
+   "n_msgs": 0
+  }
+ },
+ "second_fetched_at": "2026-12-24T12:58:55+08:00"
+}

@@ -1,0 +1,462 @@
+{
+ "RED-CRT-001|transaction_role": {
+  "choice": "demand",
+  "disputed": false,
+  "reason": "张文清授意…组织指使许冬等实施干扰 — EPB director initiates; executors are station hires, no seller prices a service."
+ },
+ "RED-CRT-005|transaction_role": {
+  "choice": "demand",
+  "disputed": false,
+  "reason": "“某甲公司法定代表人李某某为节省公司经营成本，指使…干扰CEMS” — beneficiary initiates; 乙公司 vendor acts at client's request."
+ },
+ "RED-CRT-010|transaction_role": {
+  "choice": "supply",
+  "disputed": false,
+  "reason": "Record centres on 李某 “在某通信公司担任运维工程师” who queries and sells the location data; outsiders only relay orders."
+ },
+ "RED-CRT-012|transaction_role": {
+  "choice": "brokerage",
+  "disputed": false,
+  "reason": "“当起倒卖车辆行踪轨迹的‘中间商’” — buys online and resells; not the producer."
+ },
+ "RED-INT-001|transaction_role": {
+  "choice": "supply",
+  "disputed": false,
+  "reason": "FTC alleged “Kochava… collects information… and sells those lists to others” — one selling actor; buyers not detailed."
+ },
+ "RED-INT-002|transaction_role": {
+  "choice": "brokerage",
+  "disputed": true,
+  "reason": "Excerpt has no actor or transaction clause; only the record title (‘商业位置数据经纪’) points to brokerage."
+ },
+ "RED-CRT-005|chain_tier": {
+  "choice": "processing",
+  "disputed": false,
+  "reason": "“干扰CEMS…37天，上传虚假数据” — data falsified inside the O&M service; no fee amount stated."
+ },
+ "RED-CRT-002|chain_tier": {
+  "choice": "acquisition",
+  "disputed": true,
+  "reason": "No fee stated and “夜间停采” is sampling interference, but “伪造监测数据” is report fabrication — processing fits neither candidate."
+ },
+ "RED-CRT-003|chain_tier": {
+  "choice": "processing",
+  "disputed": false,
+  "reason": "“将设备系数K值1、B值0分别修改为0” — parameters altered inside the O&M service; no fee stated."
+ },
+ "RED-CRT-004|chain_tier": {
+  "choice": "processing",
+  "disputed": false,
+  "reason": "“篡改、伪造…自动监测数据、干扰环保自动监测设施” — data altered in service; no fee, price or gain stated."
+ },
+ "RED-CRT-006|chain_tier": {
+  "choice": "monetization",
+  "disputed": false,
+  "reason": "“违法所得76万余元” and “以‘包合格’承揽环境监测业务” — illegal gain stated."
+ },
+ "RED-CRT-007|chain_tier": {
+  "choice": "monetization",
+  "disputed": false,
+  "reason": "“违法获利157.9万余元”; “检测总费用合计1579003元” — fees stated."
+ },
+ "RED-CRT-008|chain_tier": {
+  "choice": "processing",
+  "disputed": false,
+  "reason": "OBD模拟器/作弊软件 → “出具检测合格的证明文件”; only fines, no fee or illegal gain stated."
+ },
+ "RED-CRT-009|chain_tier": {
+  "choice": "acquisition",
+  "disputed": false,
+  "reason": "“在自动监测设备进样管道上加装自来水管路” — sampling-collection interference only; no fee, no report fabrication."
+ },
+ "RED-CRT-011|chain_tier": {
+  "choice": "monetization",
+  "disputed": false,
+  "reason": "“每单收取800元至900元不等”, “每单300元” — prices stated for the service."
+ },
+ "RED-REG-001|chain_tier": {
+  "choice": "processing",
+  "disputed": false,
+  "reason": "Consulting contract mentioned but no fee amount; “篡改伪造检测报告…制作虚假煤样” inside service."
+ },
+ "RED-REG-002|chain_tier": {
+  "choice": "monetization",
+  "disputed": false,
+  "reason": "“初步查到银行回执金额53万余元”, “违法所得三十万元以上” — monetary amount for the reports stated."
+ },
+ "RED-REG-003|chain_tier": {
+  "choice": "processing",
+  "disputed": false,
+  "reason": "从瑞 case states no fee or amount; 虚假报告 issued (fabrication), so processing not monetization."
+ },
+ "RED-REG-004|chain_tier": {
+  "choice": "monetization",
+  "disputed": false,
+  "reason": "“近两千份检验（测）报告收费金额为34万余元” — fees stated."
+ },
+ "RED-REG-005|chain_tier": {
+  "choice": "monetization",
+  "disputed": false,
+  "reason": "“以人民币86000元的价格委托…代为办理…全套环保手续” — price stated."
+ },
+ "RED-DRK-001|evidence_of_environmental_link": {
+  "choice": "direct",
+  "disputed": false,
+  "reason": "“ANPR Camera Site Map Export…Camera site granularity in shapefile” — a GIS layer."
+ },
+ "RED-DRK-002|evidence_of_environmental_link": {
+  "choice": "direct",
+  "disputed": false,
+  "reason": "“Parcel GIS Map Pull…Acreage, boundary and structure footprints from GIS” — gis_layer."
+ },
+ "RED-DRK-005|evidence_of_environmental_link": {
+  "choice": "indirect",
+  "disputed": false,
+  "reason": "“DPF and EGR Delete Maps…emissions compliance workarounds” — an emissions-control product."
+ },
+ "RED-ECM-001|evidence_of_environmental_link": {
+  "choice": "indirect",
+  "disputed": false,
+  "reason": "“直出” 检测报告 is a testing/certification product, listed as indirect in the definitions."
+ },
+ "RED-CRT-005|actors.type": {
+  "choice": "insider",
+  "disputed": false,
+  "reason": "“指使本公司环保专员齐某某” — 法定代表人李某某 and 环保专员 are staff of the regulated firm 甲公司."
+ },
+ "RED-CRT-010|actors.type": {
+  "choice": "insider",
+  "disputed": false,
+  "reason": "“在某通信公司担任运维工程师的李某，利用职务之便违规查询” — employee of the data-owning telecom."
+ },
+ "RED-REG-005|actors.type": {
+  "choice": "vendor",
+  "disputed": false,
+  "reason": "“某环保科技有限公司承接后…转包” — third-party firm holding the 86000元 contract."
+ },
+ "RED-DRK-001|actors.type": {
+  "choice": "unknown",
+  "disputed": false,
+  "reason": "Ahmia listing gives only a brand name; firm status or role not stated."
+ },
+ "RED-DRK-002|actors.type": {
+  "choice": "unknown",
+  "disputed": false,
+  "reason": "Listing gives only the name “TraceLayer”; nothing stated about seller status."
+ },
+ "RED-DRK-003|actors.type": {
+  "choice": "unknown",
+  "disputed": false,
+  "reason": "Listing names only “Leaked Halo”; nothing stated about firm or role."
+ },
+ "RED-DRK-004|actors.type": {
+  "choice": "unknown",
+  "disputed": false,
+  "reason": "Listing names only “Cipher Trace”; nothing stated about seller."
+ },
+ "RED-DRK-005|actors.type": {
+  "choice": "unknown",
+  "disputed": false,
+  "reason": "Listing names only “PlateVault”; nothing stated about seller/firm role."
+ },
+ "RED-DRK-007|actors.type": {
+  "choice": "unknown",
+  "disputed": false,
+  "reason": "“售卖人：Frenshyny” on a darknet forum — marketplace seller, nothing further stated."
+ },
+ "RED-DRK-008|actors.type": {
+  "choice": "unknown",
+  "disputed": false,
+  "reason": "Seller handle “mosad” on a darknet trading platform; nothing further stated."
+ },
+ "RED-CRT-010|mech.structural": {
+  "choice": 2,
+  "disputed": false,
+  "reason": "Both 新闻晨报 and 上海法治报 DOCs state a “黑色产业链” with 内鬼/外部团伙 roles; distinct origins."
+ },
+ "RED-INT-002|mech.structural": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "Abstract fragment has no clause on market/chain structure; “spatially structured bias” is unrelated."
+ },
+ "RED-REG-002|mech.structural": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "“业务能力与业务量不匹配” (205 reports, 75 firms) — capacity-overload clause; single DOC."
+ },
+ "RED-REG-003|mech.structural": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "Only notes penalties “9次” across cities; no clause on market or chain structure."
+ },
+ "RED-REG-004|mech.structural": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "No clause on chain/market structure; only CALID 异车同码 enforcement finding."
+ },
+ "RED-REG-007|mech.structural": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "“协同平台…比原始的计控处计量数据查询表减少了144条数据记录” — multi-system metering structure; single DOC."
+ },
+ "RED-SEC-001|mech.structural": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "“A省旅游局与境外R机构签署旅游开发援助项目” — project-based access structure (DOC1)."
+ },
+ "RED-SEC-002|mech.structural": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "“层层外包/多次外包” (DOC1); both DOC blocks originate from 国家安全部 ⇒ count once."
+ },
+ "RED-SEC-006|mech.structural": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "“中外合资企业…供货商为境外某公司，其数据存储服务器搭建于境外” — chain structure; single DOC."
+ },
+ "RED-CRT-002|mech.structural": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "Both DOC blocks are 检察日报 content (same origin); “将…运维业务分别外包给第三方” counted once."
+ },
+ "RED-CRT-007|mech.structural": {
+  "choice": 2,
+  "disputed": false,
+  "reason": "Both 新华日报 and 现代快报 DOCs describe multi-department “全链条” cooperation in the fraud."
+ },
+ "RED-TLG-001|mech.structural": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "Channel bio lists GIS topics and admin contact only; no clause on how the trade is structured."
+ },
+ "RED-CRT-010|mech.learning": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "No clause on technique transmission, training or imitation; text only describes 承接订单 and 违规查询."
+ },
+ "RED-CRT-004|mech.learning": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "No clause on transmission, training or imitation; methods listed but no learned-from-prior-case clause."
+ },
+ "RED-REG-001|mech.learning": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "“授意指导多家控排企业临时制作煤样” — instruction in fabrication technique (MEE DOC)."
+ },
+ "RED-REG-002|mech.learning": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "No clause on training, transmission or imitation of prior cases."
+ },
+ "RED-REG-004|mech.learning": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "“为同类…提供可复制实操路径” is enforcement reference, not offender learning."
+ },
+ "RED-REG-008|mech.learning": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "“依据既往已测数据推算” is a back-calculation technique, not learning or imitation."
+ },
+ "RED-REG-009|mech.learning": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "“以案为鉴、以案促改，警示教育监测机构” — learning-from-cases clause in single DOC."
+ },
+ "RED-SEC-002|mech.learning": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "“外籍技术专家对B公司的测绘人员开展实操指导” (DOC1); same-origin 国家安全部 blocks count once."
+ },
+ "RED-SEC-003|mech.learning": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "Three “有公开案例显示” precedents plus 典型失泄密案件警示教育 in the DOC."
+ },
+ "RED-ECM-002|mech.learning": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "“并不是甲醛检测行业第一次被曝光造假”, earlier 人民日报 exposure, and “惯用手法”."
+ },
+ "RED-CRT-007|mech.learning": {
+  "choice": 2,
+  "disputed": false,
+  "reason": "Both DOCs: prior 2021/2022 penalties not deterring, and 试卷+答案 shortcut to 采样证 (“屡罚不改”)."
+ },
+ "RED-CRT-011|mech.learning": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "No clause on training, technique transmission or imitation; only piece-rate recruitment."
+ },
+ "RED-CRT-006|mech.learning": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "No clause on transmission or imitation; text describes 包合格 business model and 授意/默许."
+ },
+ "RED-CRT-010|mech.demand": {
+  "choice": 2,
+  "disputed": false,
+  "reason": "“通过境外软件承接‘订单’” appears in both DOCs (新闻晨报, 上海法治报)."
+ },
+ "RED-CRT-012|mech.demand": {
+  "choice": 2,
+  "disputed": false,
+  "reason": "Both DOCs: sale to 两名微信好友 at 450/500元 and “为另一微信好友查找某小车” (distinct origins)."
+ },
+ "RED-INT-002|mech.demand": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "No demand or buyer clause in the abstract fragment."
+ },
+ "RED-REG-001|mech.demand": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "Only MEE DOC has consulting-contract promise “可为电厂碳排放配额扭亏为盈”; 人民日报 DOC lacks it."
+ },
+ "RED-REG-003|mech.demand": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "No clause on clients seeking or commissioning the false reports."
+ },
+ "RED-REG-004|mech.demand": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "No clause on client demand; report only describes the inspection company's conduct."
+ },
+ "RED-REG-007|mech.demand": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "The firm falsifies its own report; no client or buyer clause."
+ },
+ "RED-REG-008|mech.demand": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "No client demand clause; the firm's own analysts fabricated data."
+ },
+ "RED-SEC-002|mech.demand": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "“为尽可能直接获取原始测绘数据，A公司…主导” (DOC1); same-origin 国家安全部 count once."
+ },
+ "RED-SEC-004|mech.demand": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "王某 “出于个人爱好” set up the station; no demand or buyer clause."
+ },
+ "RED-SEC-005|mech.demand": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "刘某 uses an overseas app; no buyer or demand clause stated."
+ },
+ "RED-SEC-006|mech.demand": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "No clause on demand; “以‘助力农业’为名建设” is cover, not demand."
+ },
+ "RED-REG-006|mech.demand": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "The plant falsified its own report; no buyer or client clause."
+ },
+ "RED-CRT-002|mech.demand": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "Same-origin 检察日报 article; “帮助该企业偷排”/“重经济效益…一包了之” counted once."
+ },
+ "RED-ECM-001|mech.demand": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "All three DOC blocks are 新京报's investigation (江西晨报/搜狐 reposts) ⇒ count once; “客户自行控制”."
+ },
+ "RED-DRK-005|mech.demand": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "Listing text states no buyer or demand clause."
+ },
+ "RED-CRT-005|mech.institutional": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "“签订《烟气在线连续监测系统运行服务合同书》” — contract-defined O&M duty; single DOC block."
+ },
+ "RED-CRT-010|mech.institutional": {
+  "choice": 2,
+  "disputed": false,
+  "reason": "Both DOCs cite “职务之便” and the 司法解释 definition of “行踪轨迹”."
+ },
+ "RED-CRT-012|mech.institutional": {
+  "choice": 0,
+  "disputed": false,
+  "reason": "No contract, licence or procedure clause; only generic “违反国家有关规定”."
+ },
+ "RED-INT-001|mech.institutional": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "Single DOC block (Proskauer blog); FTC order/consent provisions counted once."
+ },
+ "RED-CRT-003|mech.institutional": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "“按照环保部门要求，仪器量程不能锁定” and the 运维合同; single DOC."
+ },
+ "RED-CRT-004|mech.institutional": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "“为帮助…逃避环保部门监管” and 环境监测运维 role; single DOC."
+ },
+ "RED-CRT-006|mech.institutional": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "检验检测资质、从业禁止、司法建议 clauses in the 陕西 case DOC."
+ },
+ "RED-CRT-008|mech.institutional": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "“二年内…受过两次以上行政处罚” and 检验机构 rules; single DOC."
+ },
+ "RED-CRT-009|mech.institutional": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "“提供环保自动监测设备运维服务” + “违反国家规定，明知环境监测设备不能擅自改动”; single DOC."
+ },
+ "RED-REG-001|mech.institutional": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "《碳排放权交易管理办法（试行）》《核查指南》 and “受地方生态环境部门委托核查”."
+ },
+ "RED-REG-002|mech.institutional": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "“某企业委托…开展的自行监测报告” and 刑法解释/违法所得标准 clauses; single DOC."
+ },
+ "RED-REG-003|mech.institutional": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "Single DOC block (MEE batch 18); 行政处罚/行刑衔接 clauses counted once."
+ },
+ "RED-REG-004|mech.institutional": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "Violating 《机动车排放定期检验规范》/《深圳经济特区机动车排气污染防治条例》 stated."
+ },
+ "RED-REG-007|mech.institutional": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "《企业温室气体排放核算与报告指南钢铁行业》 and 《企业数据质量控制方案》 cited."
+ },
+ "RED-REG-006|mech.institutional": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "Violates 《碳排放权交易管理暂行条例》第十一条, quoted in full."
+ },
+ "RED-SEC-001|mech.institutional": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "“未按程序报批、未履行相应登记手续…保密制度执行刚性不足” (DOC2)."
+ },
+ "RED-SEC-002|mech.institutional": {
+  "choice": 1,
+  "disputed": false,
+  "reason": "《测绘法》 qualification/保密 rules (DOC1); both DOC blocks from 国家安全部 ⇒ count once."
+ }
+}

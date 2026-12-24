@@ -1,0 +1,38 @@
+{
+ "design": "majority-vote (>=2 of 3 model classes) top-decile list; in-sample EXP-1 protocol; rate 10%, delta 2 C, 30 draws, 300 trees, seed 7",
+ "directional_dropout_mean": 62.4,
+ "directional_ci": [
+  58.82,
+  66.2
+ ],
+ "random_dropout_mean": 12.14,
+ "random_ci": [
+  10.54,
+  13.75
+ ],
+ "contrast_mean_pp": 50.26,
+ "contrast_ci": [
+  46.04,
+  54.26
+ ],
+ "n_units": 90,
+ "n_units_positive": 90,
+ "by_city": {
+  "nanjing": {
+   "directional": 39.92,
+   "random": 10.24
+  },
+  "beijing": {
+   "directional": 75.93,
+   "random": 13.7
+  },
+  "shanghai": {
+   "directional": 71.36,
+   "random": 12.49
+  }
+ },
+ "mean_majority_clean_size": 112.33333333333333,
+ "mean_vuln_in_majority_clean": 36.666666666666664,
+ "elapsed_s": 164.1,
+ "created_at": "2026-12-24T19:47:29+0800"
+}

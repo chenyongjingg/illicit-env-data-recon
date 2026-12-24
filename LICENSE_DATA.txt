@@ -1,0 +1,3 @@
+Data, codebooks, coded tables and figures: Creative Commons Attribution 4.0 International (CC BY 4.0).
+Code: MIT License.
+Public regulatory/judicial documents remain subject to their original terms; raw third-party web pages are not redistributed here.

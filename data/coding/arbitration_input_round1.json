@@ -1,0 +1,461 @@
+{
+ "round": "round1 (A vs B)",
+ "fields": [
+  "transaction_role",
+  "chain_tier",
+  "evidence_of_environmental_link",
+  "actors.type",
+  "mech.structural",
+  "mech.learning",
+  "mech.demand",
+  "mech.institutional"
+ ],
+ "items": {
+  "RED-CRT-001": {
+   "transaction_role": {
+    "A": "full_chain",
+    "B": "demand"
+   }
+  },
+  "RED-CRT-005": {
+   "transaction_role": {
+    "A": "supply",
+    "B": "demand"
+   },
+   "chain_tier": {
+    "A": "processing",
+    "B": "acquisition"
+   },
+   "actors.type": {
+    "A": "vendor",
+    "B": "insider"
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-CRT-010": {
+   "transaction_role": {
+    "A": "brokerage",
+    "B": "supply"
+   },
+   "actors.type": {
+    "A": "broker",
+    "B": "insider"
+   },
+   "mech.structural": {
+    "A": 1,
+    "B": 2
+   },
+   "mech.learning": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.demand": {
+    "A": 1,
+    "B": 2
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 2
+   }
+  },
+  "RED-CRT-012": {
+   "transaction_role": {
+    "A": "supply",
+    "B": "brokerage"
+   },
+   "mech.demand": {
+    "A": 1,
+    "B": 2
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-INT-001": {
+   "transaction_role": {
+    "A": "full_chain",
+    "B": "supply"
+   },
+   "mech.institutional": {
+    "A": 2,
+    "B": 1
+   }
+  },
+  "RED-INT-002": {
+   "transaction_role": {
+    "A": "supply",
+    "B": "brokerage"
+   },
+   "mech.structural": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.demand": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-CRT-002": {
+   "chain_tier": {
+    "A": "monetization",
+    "B": "acquisition"
+   },
+   "mech.structural": {
+    "A": 2,
+    "B": 1
+   },
+   "mech.demand": {
+    "A": 2,
+    "B": 1
+   }
+  },
+  "RED-CRT-003": {
+   "chain_tier": {
+    "A": "processing",
+    "B": "acquisition"
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-CRT-004": {
+   "chain_tier": {
+    "A": "processing",
+    "B": "acquisition"
+   },
+   "mech.learning": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-CRT-006": {
+   "chain_tier": {
+    "A": "monetization",
+    "B": "processing"
+   },
+   "mech.learning": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-CRT-007": {
+   "chain_tier": {
+    "A": "monetization",
+    "B": "processing"
+   },
+   "mech.structural": {
+    "A": 1,
+    "B": 2
+   },
+   "mech.learning": {
+    "A": 1,
+    "B": 2
+   }
+  },
+  "RED-CRT-008": {
+   "chain_tier": {
+    "A": "monetization",
+    "B": "processing"
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-CRT-009": {
+   "chain_tier": {
+    "A": "processing",
+    "B": "acquisition"
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-CRT-011": {
+   "chain_tier": {
+    "A": "monetization",
+    "B": "acquisition"
+   },
+   "mech.learning": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-REG-001": {
+   "chain_tier": {
+    "A": "monetization",
+    "B": "processing"
+   },
+   "mech.learning": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.demand": {
+    "A": 2,
+    "B": 1
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-REG-002": {
+   "chain_tier": {
+    "A": "monetization",
+    "B": "processing"
+   },
+   "mech.structural": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.learning": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-REG-003": {
+   "chain_tier": {
+    "A": "monetization",
+    "B": "processing"
+   },
+   "mech.structural": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.demand": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.institutional": {
+    "A": 2,
+    "B": 1
+   }
+  },
+  "RED-REG-004": {
+   "chain_tier": {
+    "A": "monetization",
+    "B": "processing"
+   },
+   "mech.structural": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.learning": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.demand": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-REG-005": {
+   "chain_tier": {
+    "A": "monetization",
+    "B": "processing"
+   },
+   "actors.type": {
+    "A": "broker",
+    "B": "vendor"
+   }
+  },
+  "RED-DRK-001": {
+   "evidence_of_environmental_link": {
+    "A": "none",
+    "B": "direct"
+   },
+   "actors.type": {
+    "A": "unknown",
+    "B": "vendor"
+   }
+  },
+  "RED-DRK-002": {
+   "evidence_of_environmental_link": {
+    "A": "indirect",
+    "B": "direct"
+   },
+   "actors.type": {
+    "A": "unknown",
+    "B": "vendor"
+   }
+  },
+  "RED-DRK-005": {
+   "evidence_of_environmental_link": {
+    "A": "indirect",
+    "B": "direct"
+   },
+   "actors.type": {
+    "A": "unknown",
+    "B": "vendor"
+   },
+   "mech.demand": {
+    "A": 0,
+    "B": 1
+   }
+  },
+  "RED-ECM-001": {
+   "evidence_of_environmental_link": {
+    "A": "indirect",
+    "B": "direct"
+   },
+   "mech.demand": {
+    "A": 2,
+    "B": 1
+   }
+  },
+  "RED-DRK-003": {
+   "actors.type": {
+    "A": "unknown",
+    "B": "vendor"
+   }
+  },
+  "RED-DRK-004": {
+   "actors.type": {
+    "A": "unknown",
+    "B": "vendor"
+   }
+  },
+  "RED-DRK-007": {
+   "actors.type": {
+    "A": "unknown",
+    "B": "broker"
+   }
+  },
+  "RED-DRK-008": {
+   "actors.type": {
+    "A": "unknown",
+    "B": "broker"
+   }
+  },
+  "RED-REG-007": {
+   "mech.structural": {
+    "A": 0,
+    "B": 1
+   },
+   "mech.demand": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-SEC-001": {
+   "mech.structural": {
+    "A": 0,
+    "B": 1
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-SEC-002": {
+   "mech.structural": {
+    "A": 1,
+    "B": 2
+   },
+   "mech.learning": {
+    "A": 1,
+    "B": 2
+   },
+   "mech.demand": {
+    "A": 1,
+    "B": 2
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 2
+   }
+  },
+  "RED-SEC-006": {
+   "mech.structural": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.demand": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-TLG-001": {
+   "mech.structural": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-ECM-002": {
+   "mech.learning": {
+    "A": 0,
+    "B": 1
+   }
+  },
+  "RED-REG-008": {
+   "mech.learning": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.demand": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-REG-009": {
+   "mech.learning": {
+    "A": 0,
+    "B": 1
+   }
+  },
+  "RED-SEC-003": {
+   "mech.learning": {
+    "A": 0,
+    "B": 1
+   }
+  },
+  "RED-REG-006": {
+   "mech.demand": {
+    "A": 1,
+    "B": 0
+   },
+   "mech.institutional": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-SEC-004": {
+   "mech.demand": {
+    "A": 1,
+    "B": 0
+   }
+  },
+  "RED-SEC-005": {
+   "mech.demand": {
+    "A": 1,
+    "B": 0
+   }
+  }
+ }
+}

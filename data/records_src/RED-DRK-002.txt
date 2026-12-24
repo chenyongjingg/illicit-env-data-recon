@@ -1,0 +1,9 @@
+RECORD_ID: RED-DRK-002
+SOURCE_TYPE: darknet_index
+TITLE: Parcel GIS Map Pull | TraceLayer
+RETRIEVAL_DATE: 2026-12-24
+DOCS: ahmia.fi search index
+SOURCE_URLS: https://ahmia.fi/search/?q=GIS+data
+
+--- EVIDENCE EXCERPTS (verbatim listing text returned by Ahmia index) ---
+Parcel GIS Map Pull | TraceLayer — Acreage, boundary and structure footprints from GIS.

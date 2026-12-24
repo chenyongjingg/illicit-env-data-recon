@@ -1,0 +1,762 @@
+[
+ {
+  "record_id": "RED-CRT-001",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "full_chain",
+  "chain_tier": "acquisition",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "拉拢参与每人每月3000元；运维人员好处费1000元、2000元；16000元指使屏蔽监控（涉案金额，非数据售价）",
+  "actors": {
+   "type": "insider",
+   "role": "市环保局原局长授意办公室及聘用人员组织干扰6个国控站点；第三方运维企业员工收好处费通风报信"
+  },
+  "cross_validation_status": "multi_source",
+  "framework_mechanism_evidence": {
+   "structural": 2,
+   "learning": 2,
+   "demand": 2,
+   "institutional": 2
+  }
+ },
+ {
+  "record_id": "RED-CRT-002",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "排污企业及两家第三方机构各被罚30万元以上（罚款，非交易价）",
+  "actors": {
+   "type": "vendor",
+   "role": "两家第三方生态环境技术服务机构（废水处理/在线监测运维）以夜间停采帮助重点排污企业偷排"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 2,
+   "learning": 1,
+   "demand": 2,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-CRT-003",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "supply",
+  "chain_tier": "processing",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "none_stated",
+  "actors": {
+   "type": "vendor",
+   "role": "环保技术公司运维专员修改氨氮在线监测仪参数使数据变化"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 0,
+   "demand": 0,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-CRT-004",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "supply",
+  "chain_tier": "processing",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "大气环境损害价值291.87186万元（损害额，非交易价）",
+  "actors": {
+   "type": "vendor",
+   "role": "环保科技公司负责人指使运维人员篡改伪造重点排污单位自动监测数据，应排污企业要求"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 1,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-CRT-005",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "supply",
+  "chain_tier": "processing",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "生态环境损害赔偿63664.92元；罚金1万元（罚款，非交易价）",
+  "actors": {
+   "type": "vendor",
+   "role": "乙公司法定代表人配合甲公司干扰CEMS运行37天并上传虚假数据"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 0,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-CRT-006",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "违法所得76万余元；虚假报告222份；罚金20万元（罚款，非交易价）",
+  "actors": {
+   "type": "vendor",
+   "role": "检测校准公司以“包合格”承揽环境监测业务，采样与分析环节造假，出具222份虚假报告"
+  },
+  "cross_validation_status": "multi_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 1,
+   "demand": 2,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-CRT-007",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "检测总费用1,579,003元；虚假报告85份；罚金100万元（罚款，非交易价）",
+  "actors": {
+   "type": "vendor",
+   "role": "环境科技公司多部门协同“空抽”采样、倒推数据，向55家委托企业出具85份假报告"
+  },
+  "cross_validation_status": "multi_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 1,
+   "demand": 2,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-CRT-008",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "罚金30万元；生态环境损害赔偿16万余元；为400余辆机动车出具虚假证明（罚款，非交易价）",
+  "actors": {
+   "type": "vendor",
+   "role": "机动车检测公司购买OBD模拟器与尾气作弊软件，为400余辆车出具虚假排放检验报告"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 1,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-CRT-009",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "supply",
+  "chain_tier": "processing",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "none_stated",
+  "actors": {
+   "type": "vendor",
+   "role": "第三方运维负责人设计并在自动监测设备进样管道加装自来水管路稀释样品"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 0,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-CRT-010",
+  "asset_type": "location_trace",
+  "transaction_role": "brokerage",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "indirect",
+  "price_or_quantity": "共同获利114万余元；杨某获利3万余元；非法查询位置信息1000余条",
+  "actors": {
+   "type": "broker",
+   "role": "张某黄某经境外软件接单，通信公司运维工程师李某违规查询基站定位，杨某传递后出售给上游"
+  },
+  "cross_validation_status": "multi_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 1,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-CRT-011",
+  "asset_type": "location_trace",
+  "transaction_role": "full_chain",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "indirect",
+  "price_or_quantity": "每单800–900元；招募贴手每单300元；邹某违法所得13.6万元（70214条）；原始轨迹数据500余万条",
+  "actors": {
+   "type": "broker",
+   "role": "境外资方派单、技术人员编写爬虫抓取停车平台数据、代理招募贴手装GPS、倒卖行车轨迹"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 1,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-CRT-012",
+  "asset_type": "location_trace",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "indirect",
+  "price_or_quantity": "以450元、500元打包售卖；非法获利2950元；获取轨迹320余条",
+  "actors": {
+   "type": "broker",
+   "role": "张某通过网络购买车辆行踪轨迹后以微信打包转售"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 0,
+   "learning": 0,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-REG-001",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "咨询合同承诺“可为电厂碳排放配额扭亏为盈，实现配额富裕”（合同金额未公开）",
+  "actors": {
+   "type": "vendor",
+   "role": "碳咨询/检测机构篡改伪造煤质检测报告、指导企业制作虚假煤样；核查机构走形式出具失实结论"
+  },
+  "cross_validation_status": "multi_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 1,
+   "demand": 2,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-REG-002",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "虚假监测报告205份；银行回执金额53万余元；涉及75家排污单位",
+  "actors": {
+   "type": "vendor",
+   "role": "检测公司修改实验室分析数据、使用虚假谱图、缩短采样时长、伪造采样记录"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 1,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-REG-003",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "none_stated",
+  "actors": {
+   "type": "vendor",
+   "role": "环保科技公司在多地出具虚假环境监测报告，二年内因同类行为受两次行政处罚后再犯"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 1,
+   "demand": 1,
+   "institutional": 2
+  }
+ },
+ {
+  "record_id": "RED-REG-004",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "近两千份检验（测）报告收费金额34万余元",
+  "actors": {
+   "type": "vendor",
+   "role": "机动车检验机构以CALID“网红码”、异车同码等方式出具虚假排放检验报告"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 1,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-REG-005",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "full_chain",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "以人民币86000元的价格委托中介（全链条造假服务费）",
+  "actors": {
+   "type": "broker",
+   "role": "中介团伙虚假采样、篡改原始监测数据、编制虚假报告并伪造资质印章，帮助企业通过环保验收"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 0,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-REG-006",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "demand",
+  "chain_tier": "processing",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "罚款146万元（对主管人员，罚款，非交易价）",
+  "actors": {
+   "type": "insider",
+   "role": "热电厂制备与实际入炉煤不符的日煤样、月度缩分样并用于年度温室气体排放报告"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 0,
+   "learning": 0,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-REG-007",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "demand",
+  "chain_tier": "processing",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "none_stated",
+  "actors": {
+   "type": "insider",
+   "role": "钢铁公司负责排放报告的主管人员安排指使他人减少、篡改碳排放相关计量数据"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 0,
+   "learning": 0,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-REG-008",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "supply",
+  "chain_tier": "processing",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "none_stated",
+  "actors": {
+   "type": "vendor",
+   "role": "检测公司16个样品未实际测定吸光度，报告数据依既往已测数据推算形成"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 0,
+   "learning": 1,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-REG-009",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "supply",
+  "chain_tier": "processing",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "none_stated",
+  "actors": {
+   "type": "vendor",
+   "role": "检测公司12份报告涉嫌弄虚作假，9份CEMS比对检测选择性记录原始数据"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 0,
+   "learning": 0,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-SEC-001",
+  "asset_type": "gis_layer",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "获利4万元（私自扫描7幅涉密地形图发送境外）",
+  "actors": {
+   "type": "insider",
+   "role": "博士生受境外机构索要并承诺报酬，私自扫描7幅涉密地形图发送至境外人员邮箱"
+  },
+  "cross_validation_status": "multi_source",
+  "framework_mechanism_evidence": {
+   "structural": 0,
+   "learning": 0,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-SEC-002",
+  "asset_type": "gis_layer",
+  "transaction_role": "demand",
+  "chain_tier": "acquisition",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "none_stated",
+  "actors": {
+   "type": "vendor",
+   "role": "境外A公司以汽车智能驾驶研究为掩护，借有测绘资质的B公司非法测绘并将数据转移出境"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 1,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-SEC-003",
+  "asset_type": "gis_layer",
+  "transaction_role": "demand",
+  "chain_tier": "acquisition",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "none_stated",
+  "actors": {
+   "type": "unknown",
+   "role": "境外机构以学术交流、商务合作、文旅考察为掩护非法测绘；境内单位违规外包、无人机航拍涉密目标"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 0,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-SEC-004",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "supply",
+  "chain_tier": "acquisition",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "家用气象站售价几百元（设备价格，非数据价格）",
+  "actors": {
+   "type": "unknown",
+   "role": "个人在军事敏感区域周边住宅楼顶搭建气象观测站，持续采集气象数据上传境外网站"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 0,
+   "learning": 0,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-SEC-005",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "supply",
+  "chain_tier": "acquisition",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "none_stated",
+  "actors": {
+   "type": "unknown",
+   "role": "个人购入气象数据采集仪并用境外气象组织App操控，软件启动即自动同步数据至境外后台"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 0,
+   "learning": 0,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-SEC-006",
+  "asset_type": "environmental_monitoring",
+  "transaction_role": "supply",
+  "chain_tier": "acquisition",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "none_stated",
+  "actors": {
+   "type": "vendor",
+   "role": "中外合资A公司以助力农业为名在军事基地附近农田设气象探测站，未备案、数据服务器设在境外"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 0,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-ECM-001",
+  "asset_type": "other",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "indirect",
+  "price_or_quantity": "“直出”检测报告300元/份；另一中介1000元/份；自称代理称1400元/份；真实送样实测约5000元",
+  "actors": {
+   "type": "broker",
+   "role": "二手平台与电商中介售卖“免送检、可改数据”的检测报告，用于平台过审和应对消费者"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 1,
+   "demand": 2,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-ECM-002",
+  "asset_type": "other",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "indirect",
+  "price_or_quantity": "600元/套，包含三年年审",
+  "actors": {
+   "type": "vendor",
+   "role": "网店售卖甲醛检测和治理的企业资质证书、个人能力证书"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 0,
+   "learning": 0,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-DRK-007",
+  "asset_type": "remote_sensing",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "价格未知（卖家要求通过Telegram联系获取价格和证明）",
+  "actors": {
+   "type": "unknown",
+   "role": "暗网论坛卖家Frenshyny声称出售中国卫星数据库数据"
+  },
+  "cross_validation_status": "unverified",
+  "framework_mechanism_evidence": {
+   "structural": 0,
+   "learning": 0,
+   "demand": 0,
+   "institutional": 0
+  }
+ },
+ {
+  "record_id": "RED-DRK-008",
+  "asset_type": "gis_layer",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "价格未知",
+  "actors": {
+   "type": "unknown",
+   "role": "暗网数据交易平台卖家mosad出售韩国K-Defense国家地理空间关键建筑SHP+CSV数据"
+  },
+  "cross_validation_status": "unverified",
+  "framework_mechanism_evidence": {
+   "structural": 0,
+   "learning": 0,
+   "demand": 0,
+   "institutional": 0
+  }
+ },
+ {
+  "record_id": "RED-TLG-001",
+  "asset_type": "gis_layer",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "none_stated（经管理员@GeoLand1获取）",
+  "actors": {
+   "type": "broker",
+   "role": "Telegram频道提供伊朗各区Shapefile、DEM、遥感与行政边界图层，经管理员获取"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 0,
+   "demand": 0,
+   "institutional": 0
+  }
+ },
+ {
+  "record_id": "RED-TLG-002",
+  "asset_type": "gis_layer",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "direct",
+  "price_or_quantity": "none_stated（称先给出初步价格与时长评估）",
+  "actors": {
+   "type": "vendor",
+   "role": "Telegram频道承接ArcGIS/QGIS/GEE制图与遥感分析（NDVI、LULC、LST）服务"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 0,
+   "learning": 0,
+   "demand": 1,
+   "institutional": 0
+  }
+ },
+ {
+  "record_id": "RED-INT-001",
+  "asset_type": "location_trace",
+  "transaction_role": "full_chain",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "indirect",
+  "price_or_quantity": "none_stated（和解令无金钱处罚）",
+  "actors": {
+   "type": "vendor",
+   "role": "数据经纪商Kochava及子公司被指出售数亿移动设备位置数据；FTC拟禁令10年"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 0,
+   "demand": 1,
+   "institutional": 2
+  }
+ },
+ {
+  "record_id": "RED-INT-002",
+  "asset_type": "location_trace",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "indirect",
+  "price_or_quantity": "none_stated",
+  "actors": {
+   "type": "vendor",
+   "role": "商业位置数据经纪商（Cubiq、SafeGraph、Unacast等）聚合出售GPS衍生位置数据"
+  },
+  "cross_validation_status": "single_source",
+  "framework_mechanism_evidence": {
+   "structural": 1,
+   "learning": 0,
+   "demand": 1,
+   "institutional": 1
+  }
+ },
+ {
+  "record_id": "RED-DRK-001",
+  "asset_type": "gis_layer",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "none",
+  "price_or_quantity": "none_stated",
+  "actors": {
+   "type": "unknown",
+   "role": "REGVault Intelligence出售ANPR摄像头位点shapefile（摄像头位点数据）"
+  },
+  "cross_validation_status": "unverified",
+  "framework_mechanism_evidence": {
+   "structural": 0,
+   "learning": 0,
+   "demand": 0,
+   "institutional": 0
+  }
+ },
+ {
+  "record_id": "RED-DRK-002",
+  "asset_type": "gis_layer",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "indirect",
+  "price_or_quantity": "none_stated",
+  "actors": {
+   "type": "unknown",
+   "role": "TraceLayer提供地块GIS边界、面积与建筑轮廓数据拉取"
+  },
+  "cross_validation_status": "unverified",
+  "framework_mechanism_evidence": {
+   "structural": 0,
+   "learning": 0,
+   "demand": 0,
+   "institutional": 0
+  }
+ },
+ {
+  "record_id": "RED-DRK-003",
+  "asset_type": "location_trace",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "indirect",
+  "price_or_quantity": "none_stated",
+  "actors": {
+   "type": "unknown",
+   "role": "Leaked Halo出售30天设备位置历史（含时间戳与地名）"
+  },
+  "cross_validation_status": "unverified",
+  "framework_mechanism_evidence": {
+   "structural": 0,
+   "learning": 0,
+   "demand": 0,
+   "institutional": 0
+  }
+ },
+ {
+  "record_id": "RED-DRK-004",
+  "asset_type": "location_trace",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "indirect",
+  "price_or_quantity": "none_stated",
+  "actors": {
+   "type": "unknown",
+   "role": "Cipher Trace出售30天位置日志（带时间的映射点位）"
+  },
+  "cross_validation_status": "unverified",
+  "framework_mechanism_evidence": {
+   "structural": 0,
+   "learning": 0,
+   "demand": 0,
+   "institutional": 0
+  }
+ },
+ {
+  "record_id": "RED-DRK-005",
+  "asset_type": "other",
+  "transaction_role": "supply",
+  "chain_tier": "monetization",
+  "evidence_of_environmental_link": "indirect",
+  "price_or_quantity": "none_stated",
+  "actors": {
+   "type": "unknown",
+   "role": "PlateVault出售按VIN定制的DPF/EGR删除映射文件以绕过排放合规"
+  },
+  "cross_validation_status": "unverified",
+  "framework_mechanism_evidence": {
+   "structural": 0,
+   "learning": 0,
+   "demand": 0,
+   "institutional": 0
+  }
+ }
+]

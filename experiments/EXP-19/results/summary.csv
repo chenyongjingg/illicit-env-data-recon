@@ -1,0 +1,7 @@
+city,arm,n_draws,dropout_mean,ci_lo,ci_hi,jaccard_mean
+beijing,directional,30,75.93,71.11,80.37,0.7824
+beijing,random,30,13.7,9.63,18.15,0.8026
+nanjing,directional,30,39.92,38.02,41.9,0.6566
+nanjing,random,30,10.24,8.81,11.59,0.8383
+shanghai,directional,30,71.36,69.32,73.39,0.5324
+shanghai,random,30,12.49,10.85,14.18,0.7759

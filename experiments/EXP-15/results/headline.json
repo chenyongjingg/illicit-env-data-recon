@@ -1,0 +1,396 @@
+{
+ "M10_independent_popweighted": 1575.4,
+ "M10_independent_uniform": 1276.6,
+ "M10_independent_vulnerability": 1407.9,
+ "M10_clustered_popweighted": 1833.7,
+ "M10_linear_fit": 1668.8,
+ "linearity_R2": 0.9967,
+ "optimal_by_mode_strategy_cost": [
+  {
+   "mode": "clustered",
+   "strategy": "combined",
+   "cost_per_record": 50,
+   "audit_frac": 0.3,
+   "TPR": 0.4623,
+   "recovered_per_10k": 847.6,
+   "audit_cost_per_10k": 150.0,
+   "net_per_10k": 697.6,
+   "recovered_per_10k_audit_budget": 56509.0
+  },
+  {
+   "mode": "clustered",
+   "strategy": "combined",
+   "cost_per_record": 200,
+   "audit_frac": 0.2,
+   "TPR": 0.3663,
+   "recovered_per_10k": 671.6,
+   "audit_cost_per_10k": 400.0,
+   "net_per_10k": 271.6,
+   "recovered_per_10k_audit_budget": 16791.0
+  },
+  {
+   "mode": "clustered",
+   "strategy": "combined",
+   "cost_per_record": 500,
+   "audit_frac": 0.01,
+   "TPR": 0.021,
+   "recovered_per_10k": 38.5,
+   "audit_cost_per_10k": 50.0,
+   "net_per_10k": -11.5,
+   "recovered_per_10k_audit_budget": 7702.0
+  },
+  {
+   "mode": "clustered",
+   "strategy": "local_moran",
+   "cost_per_record": 50,
+   "audit_frac": 0.3,
+   "TPR": 0.3076,
+   "recovered_per_10k": 564.1,
+   "audit_cost_per_10k": 150.0,
+   "net_per_10k": 414.1,
+   "recovered_per_10k_audit_budget": 37604.0
+  },
+  {
+   "mode": "clustered",
+   "strategy": "local_moran",
+   "cost_per_record": 200,
+   "audit_frac": 0.1,
+   "TPR": 0.1164,
+   "recovered_per_10k": 213.4,
+   "audit_cost_per_10k": 200.0,
+   "net_per_10k": 13.4,
+   "recovered_per_10k_audit_budget": 10668.0
+  },
+  {
+   "mode": "clustered",
+   "strategy": "local_moran",
+   "cost_per_record": 500,
+   "audit_frac": 0.01,
+   "TPR": 0.007,
+   "recovered_per_10k": 12.8,
+   "audit_cost_per_10k": 50.0,
+   "net_per_10k": -37.2,
+   "recovered_per_10k_audit_budget": 2557.0
+  },
+  {
+   "mode": "clustered",
+   "strategy": "random",
+   "cost_per_record": 50,
+   "audit_frac": 0.3,
+   "TPR": 0.253,
+   "recovered_per_10k": 464.0,
+   "audit_cost_per_10k": 150.0,
+   "net_per_10k": 314.0,
+   "recovered_per_10k_audit_budget": 30933.0
+  },
+  {
+   "mode": "clustered",
+   "strategy": "random",
+   "cost_per_record": 200,
+   "audit_frac": 0.01,
+   "TPR": 0.0062,
+   "recovered_per_10k": 11.3,
+   "audit_cost_per_10k": 20.0,
+   "net_per_10k": -8.7,
+   "recovered_per_10k_audit_budget": 5667.0
+  },
+  {
+   "mode": "clustered",
+   "strategy": "random",
+   "cost_per_record": 500,
+   "audit_frac": 0.01,
+   "TPR": 0.0062,
+   "recovered_per_10k": 11.3,
+   "audit_cost_per_10k": 50.0,
+   "net_per_10k": -38.7,
+   "recovered_per_10k_audit_budget": 2267.0
+  },
+  {
+   "mode": "clustered",
+   "strategy": "residual",
+   "cost_per_record": 50,
+   "audit_frac": 0.3,
+   "TPR": 0.4953,
+   "recovered_per_10k": 908.2,
+   "audit_cost_per_10k": 150.0,
+   "net_per_10k": 758.2,
+   "recovered_per_10k_audit_budget": 60547.0
+  },
+  {
+   "mode": "clustered",
+   "strategy": "residual",
+   "cost_per_record": 200,
+   "audit_frac": 0.2,
+   "TPR": 0.39,
+   "recovered_per_10k": 715.1,
+   "audit_cost_per_10k": 400.0,
+   "net_per_10k": 315.1,
+   "recovered_per_10k_audit_budget": 17878.0
+  },
+  {
+   "mode": "clustered",
+   "strategy": "residual",
+   "cost_per_record": 500,
+   "audit_frac": 0.01,
+   "TPR": 0.0174,
+   "recovered_per_10k": 31.8,
+   "audit_cost_per_10k": 50.0,
+   "net_per_10k": -18.2,
+   "recovered_per_10k_audit_budget": 6365.0
+  },
+  {
+   "mode": "clustered",
+   "strategy": "uncertainty",
+   "cost_per_record": 50,
+   "audit_frac": 0.3,
+   "TPR": 0.3607,
+   "recovered_per_10k": 661.4,
+   "audit_cost_per_10k": 150.0,
+   "net_per_10k": 511.4,
+   "recovered_per_10k_audit_budget": 44097.0
+  },
+  {
+   "mode": "clustered",
+   "strategy": "uncertainty",
+   "cost_per_record": 200,
+   "audit_frac": 0.3,
+   "TPR": 0.3607,
+   "recovered_per_10k": 661.4,
+   "audit_cost_per_10k": 600.0,
+   "net_per_10k": 61.4,
+   "recovered_per_10k_audit_budget": 11024.0
+  },
+  {
+   "mode": "clustered",
+   "strategy": "uncertainty",
+   "cost_per_record": 500,
+   "audit_frac": 0.01,
+   "TPR": 0.0047,
+   "recovered_per_10k": 8.7,
+   "audit_cost_per_10k": 50.0,
+   "net_per_10k": -41.3,
+   "recovered_per_10k_audit_budget": 1737.0
+  },
+  {
+   "mode": "independent",
+   "strategy": "combined",
+   "cost_per_record": 50,
+   "audit_frac": 0.3,
+   "TPR": 0.4207,
+   "recovered_per_10k": 662.8,
+   "audit_cost_per_10k": 150.0,
+   "net_per_10k": 512.8,
+   "recovered_per_10k_audit_budget": 44185.0
+  },
+  {
+   "mode": "independent",
+   "strategy": "combined",
+   "cost_per_record": 200,
+   "audit_frac": 0.2,
+   "TPR": 0.3271,
+   "recovered_per_10k": 515.4,
+   "audit_cost_per_10k": 400.0,
+   "net_per_10k": 115.4,
+   "recovered_per_10k_audit_budget": 12884.0
+  },
+  {
+   "mode": "independent",
+   "strategy": "combined",
+   "cost_per_record": 500,
+   "audit_frac": 0.01,
+   "TPR": 0.0172,
+   "recovered_per_10k": 27.1,
+   "audit_cost_per_10k": 50.0,
+   "net_per_10k": -22.9,
+   "recovered_per_10k_audit_budget": 5428.0
+  },
+  {
+   "mode": "independent",
+   "strategy": "local_moran",
+   "cost_per_record": 50,
+   "audit_frac": 0.3,
+   "TPR": 0.2648,
+   "recovered_per_10k": 417.2,
+   "audit_cost_per_10k": 150.0,
+   "net_per_10k": 267.2,
+   "recovered_per_10k_audit_budget": 27816.0
+  },
+  {
+   "mode": "independent",
+   "strategy": "local_moran",
+   "cost_per_record": 200,
+   "audit_frac": 0.01,
+   "TPR": 0.0024,
+   "recovered_per_10k": 3.8,
+   "audit_cost_per_10k": 20.0,
+   "net_per_10k": -16.2,
+   "recovered_per_10k_audit_budget": 1901.0
+  },
+  {
+   "mode": "independent",
+   "strategy": "local_moran",
+   "cost_per_record": 500,
+   "audit_frac": 0.01,
+   "TPR": 0.0024,
+   "recovered_per_10k": 3.8,
+   "audit_cost_per_10k": 50.0,
+   "net_per_10k": -46.2,
+   "recovered_per_10k_audit_budget": 760.0
+  },
+  {
+   "mode": "independent",
+   "strategy": "random",
+   "cost_per_record": 50,
+   "audit_frac": 0.3,
+   "TPR": 0.2519,
+   "recovered_per_10k": 396.8,
+   "audit_cost_per_10k": 150.0,
+   "net_per_10k": 246.8,
+   "recovered_per_10k_audit_budget": 26453.0
+  },
+  {
+   "mode": "independent",
+   "strategy": "random",
+   "cost_per_record": 200,
+   "audit_frac": 0.01,
+   "TPR": 0.0073,
+   "recovered_per_10k": 11.6,
+   "audit_cost_per_10k": 20.0,
+   "net_per_10k": -8.4,
+   "recovered_per_10k_audit_budget": 5783.0
+  },
+  {
+   "mode": "independent",
+   "strategy": "random",
+   "cost_per_record": 500,
+   "audit_frac": 0.01,
+   "TPR": 0.0073,
+   "recovered_per_10k": 11.6,
+   "audit_cost_per_10k": 50.0,
+   "net_per_10k": -38.4,
+   "recovered_per_10k_audit_budget": 2313.0
+  },
+  {
+   "mode": "independent",
+   "strategy": "residual",
+   "cost_per_record": 50,
+   "audit_frac": 0.3,
+   "TPR": 0.6219,
+   "recovered_per_10k": 979.7,
+   "audit_cost_per_10k": 150.0,
+   "net_per_10k": 829.7,
+   "recovered_per_10k_audit_budget": 65313.0
+  },
+  {
+   "mode": "independent",
+   "strategy": "residual",
+   "cost_per_record": 200,
+   "audit_frac": 0.2,
+   "TPR": 0.5205,
+   "recovered_per_10k": 820.0,
+   "audit_cost_per_10k": 400.0,
+   "net_per_10k": 420.0,
+   "recovered_per_10k_audit_budget": 20499.0
+  },
+  {
+   "mode": "independent",
+   "strategy": "residual",
+   "cost_per_record": 500,
+   "audit_frac": 0.1,
+   "TPR": 0.3224,
+   "recovered_per_10k": 507.9,
+   "audit_cost_per_10k": 500.0,
+   "net_per_10k": 7.9,
+   "recovered_per_10k_audit_budget": 10158.0
+  },
+  {
+   "mode": "independent",
+   "strategy": "uncertainty",
+   "cost_per_record": 50,
+   "audit_frac": 0.3,
+   "TPR": 0.4266,
+   "recovered_per_10k": 672.1,
+   "audit_cost_per_10k": 150.0,
+   "net_per_10k": 522.1,
+   "recovered_per_10k_audit_budget": 44804.0
+  },
+  {
+   "mode": "independent",
+   "strategy": "uncertainty",
+   "cost_per_record": 200,
+   "audit_frac": 0.3,
+   "TPR": 0.4266,
+   "recovered_per_10k": 672.1,
+   "audit_cost_per_10k": 600.0,
+   "net_per_10k": 72.1,
+   "recovered_per_10k_audit_budget": 11201.0
+  },
+  {
+   "mode": "independent",
+   "strategy": "uncertainty",
+   "cost_per_record": 500,
+   "audit_frac": 0.01,
+   "TPR": 0.0057,
+   "recovered_per_10k": 9.0,
+   "audit_cost_per_10k": 50.0,
+   "net_per_10k": -41.0,
+   "recovered_per_10k_audit_budget": 1796.0
+  }
+ ],
+ "example_10pct_coverage_c200": [
+  {
+   "mode": "independent",
+   "strategy": "random",
+   "TPR": 0.1,
+   "recovered_per_10k": 132.0,
+   "audit_cost_per_10k": 200.0,
+   "net_per_10k": -68.0,
+   "recovered_per_10k_audit_budget": 6602.0
+  },
+  {
+   "mode": "independent",
+   "strategy": "residual",
+   "TPR": 0.3,
+   "recovered_per_10k": 507.9,
+   "audit_cost_per_10k": 200.0,
+   "net_per_10k": 307.9,
+   "recovered_per_10k_audit_budget": 25396.0
+  },
+  {
+   "mode": "independent",
+   "strategy": "combined",
+   "TPR": 0.2,
+   "recovered_per_10k": 311.7,
+   "audit_cost_per_10k": 200.0,
+   "net_per_10k": 111.7,
+   "recovered_per_10k_audit_budget": 15584.0
+  },
+  {
+   "mode": "clustered",
+   "strategy": "random",
+   "TPR": 0.1,
+   "recovered_per_10k": 148.1,
+   "audit_cost_per_10k": 200.0,
+   "net_per_10k": -51.9,
+   "recovered_per_10k_audit_budget": 7403.0
+  },
+  {
+   "mode": "clustered",
+   "strategy": "residual",
+   "TPR": 0.2,
+   "recovered_per_10k": 423.6,
+   "audit_cost_per_10k": 200.0,
+   "net_per_10k": 223.6,
+   "recovered_per_10k_audit_budget": 21178.0
+  },
+  {
+   "mode": "clustered",
+   "strategy": "combined",
+   "TPR": 0.2,
+   "recovered_per_10k": 394.6,
+   "audit_cost_per_10k": 200.0,
+   "net_per_10k": 194.6,
+   "recovered_per_10k_audit_budget": 19732.0
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+done 1/6 elapsed 87s
+done 2/6 elapsed 88s
+done 3/6 elapsed 139s
+done 4/6 elapsed 139s
+done 5/6 elapsed 157s
+done 6/6 elapsed 157s
+        arm    strategy  audit_frac  n_poisoned  detected  fp  n_audited   TPR  FPR_per_audit   PPV  audits_per_caught
+directional    combined        0.01       11130       191   0       1110 0.017          0.000 1.000              5.812
+directional    combined        0.05       11130      1196   3       5550 0.107          0.001 0.997              4.640
+directional    combined        0.10       11130      2268   8      11130 0.204          0.001 0.996              4.907
+directional    combined        0.20       11130      3637  26      22200 0.327          0.001 0.993              6.104
+directional    combined        0.30       11130      4703  42      33330 0.423          0.001 0.991              7.087
+directional local_moran        0.01       11130        29   0       1110 0.003          0.000 1.000             38.276
+directional local_moran        0.05       11130       456   4       5550 0.041          0.001 0.991             12.171
+directional local_moran        0.10       11130      1096  10      11130 0.098          0.001 0.991             10.155
+directional local_moran        0.20       11130      2120  14      22200 0.190          0.001 0.993             10.472
+directional local_moran        0.30       11130      2938  25      33330 0.264          0.001 0.992             11.344
+directional      random        0.01       11130        86   2       1110 0.008          0.002 0.977             12.907
+directional      random        0.05       11130       438   8       5550 0.039          0.001 0.982             12.671
+directional      random        0.10       11130       895  13      11130 0.080          0.001 0.986             12.436
+directional      random        0.20       11130      1889  34      22200 0.170          0.002 0.982             11.752
+directional      random        0.30       11130      2830  43      33330 0.254          0.001 0.985             11.777
+directional    residual        0.01       11130       227   1       1110 0.020          0.001 0.996              4.890
+directional    residual        0.05       11130      1834   3       5550 0.165          0.001 0.998              3.026
+directional    residual        0.10       11130      3659   7      11130 0.329          0.001 0.998              3.042
+directional    residual        0.20       11130      5813  25      22200 0.522          0.001 0.996              3.819
+directional    residual        0.30       11130      6989  39      33330 0.628          0.001 0.994              4.769
+directional uncertainty        0.01       11130        54   1       1110 0.005          0.001 0.982             20.556
+directional uncertainty        0.05       11130       420   9       5550 0.038          0.002 0.979             13.214
+directional uncertainty        0.10       11130      1341  16      11130 0.120          0.001 0.988              8.300
+directional uncertainty        0.20       11130      3247  25      22200 0.292          0.001 0.992              6.837
+directional uncertainty        0.30       11130      4899  38      33330 0.440          0.001 0.992              6.803

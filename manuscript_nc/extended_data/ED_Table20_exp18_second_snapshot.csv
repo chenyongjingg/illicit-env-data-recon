@@ -1,0 +1,16 @@
+query,n_baseline,n_second,top10_overlap,top10_n
+shapefile,3,3,3,3
+GIS data,100,100,8,10
+satellite imagery,100,100,10,10
+remote sensing,100,100,10,10
+location data,100,100,8,10
+phone location,100,100,9,10
+geolocation data,100,100,8,10
+NDVI,1,1,1,1
+land cover,100,100,10,10
+population data,100,100,8,10
+mobility data,100,100,8,10
+drone imagery,100,100,6,10
+LiDAR,49,49,10,10
+environmental data,100,100,8,10
+maps,100,100,10,10

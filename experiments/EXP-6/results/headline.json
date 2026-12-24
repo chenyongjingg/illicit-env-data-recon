@@ -1,0 +1,245 @@
+{
+ "moran": [
+  {
+   "city": "nanjing",
+   "n": 727,
+   "n_blocks_5km": 73,
+   "fold_sizes_spatial": [
+    173,
+    110,
+    169,
+    172,
+    103
+   ],
+   "moran_I_LST": 0.533,
+   "p_LST": 0.001,
+   "moran_I_resid_rf_randomcv": 0.203,
+   "p_resid_randomcv": 0.001,
+   "moran_I_resid_rf_spatialcv": 0.278,
+   "p_resid_spatialcv": 0.001
+  },
+  {
+   "city": "beijing",
+   "n": 1379,
+   "n_blocks_5km": 63,
+   "fold_sizes_spatial": [
+    200,
+    367,
+    235,
+    379,
+    198
+   ],
+   "moran_I_LST": 0.552,
+   "p_LST": 0.001,
+   "moran_I_resid_rf_randomcv": 0.274,
+   "p_resid_randomcv": 0.001,
+   "moran_I_resid_rf_spatialcv": 0.391,
+   "p_resid_spatialcv": 0.001
+  },
+  {
+   "city": "shanghai",
+   "n": 1596,
+   "n_blocks_5km": 76,
+   "fold_sizes_spatial": [
+    340,
+    384,
+    211,
+    363,
+    298
+   ],
+   "moran_I_LST": 0.423,
+   "p_LST": 0.001,
+   "moran_I_resid_rf_randomcv": 0.222,
+   "p_resid_randomcv": 0.001,
+   "moran_I_resid_rf_spatialcv": 0.299,
+   "p_resid_spatialcv": 0.001
+  }
+ ],
+ "spatialcv_models": [
+  {
+   "model": "gbm",
+   "city": "beijing",
+   "contrast": 44.667,
+   "bh_q": 0.0
+  },
+  {
+   "model": "gbm",
+   "city": "nanjing",
+   "contrast": 16.136,
+   "bh_q": 0.0
+  },
+  {
+   "model": "gbm",
+   "city": "shanghai",
+   "contrast": 56.744,
+   "bh_q": 0.0
+  },
+  {
+   "model": "gbm_nc",
+   "city": "beijing",
+   "contrast": 32.083,
+   "bh_q": 0.0
+  },
+  {
+   "model": "gbm_nc",
+   "city": "nanjing",
+   "contrast": 17.442,
+   "bh_q": 0.0
+  },
+  {
+   "model": "gbm_nc",
+   "city": "shanghai",
+   "contrast": 69.658,
+   "bh_q": 0.0
+  },
+  {
+   "model": "rf",
+   "city": "beijing",
+   "contrast": 29.333,
+   "bh_q": 0.0
+  },
+  {
+   "model": "rf",
+   "city": "nanjing",
+   "contrast": 19.111,
+   "bh_q": 0.0
+  },
+  {
+   "model": "rf",
+   "city": "shanghai",
+   "contrast": 61.548,
+   "bh_q": 0.0
+  },
+  {
+   "model": "rf_nc",
+   "city": "beijing",
+   "contrast": 55.555,
+   "bh_q": 0.0
+  },
+  {
+   "model": "rf_nc",
+   "city": "nanjing",
+   "contrast": 27.667,
+   "bh_q": 0.0
+  },
+  {
+   "model": "rf_nc",
+   "city": "shanghai",
+   "contrast": 61.461,
+   "bh_q": 0.0
+  },
+  {
+   "model": "ridge",
+   "city": "beijing",
+   "contrast": 50.0,
+   "bh_q": 0.0
+  },
+  {
+   "model": "ridge",
+   "city": "nanjing",
+   "contrast": 8.75,
+   "bh_q": 0.0
+  },
+  {
+   "model": "ridge",
+   "city": "shanghai",
+   "contrast": 20.915,
+   "bh_q": 0.0
+  },
+  {
+   "model": "ridge_nc",
+   "city": "beijing",
+   "contrast": 75.0,
+   "bh_q": 0.0
+  },
+  {
+   "model": "ridge_nc",
+   "city": "nanjing",
+   "contrast": 11.087,
+   "bh_q": 0.0
+  },
+  {
+   "model": "ridge_nc",
+   "city": "shanghai",
+   "contrast": 17.693,
+   "bh_q": 0.0
+  },
+  {
+   "model": "spatial",
+   "city": "beijing",
+   "contrast": 55.333,
+   "bh_q": 0.0
+  },
+  {
+   "model": "spatial",
+   "city": "nanjing",
+   "contrast": 9.38,
+   "bh_q": 0.0
+  },
+  {
+   "model": "spatial",
+   "city": "shanghai",
+   "contrast": 35.034,
+   "bh_q": 0.0
+  }
+ ],
+ "randomcv_models": [
+  {
+   "model": "gbm",
+   "city": "beijing",
+   "contrast": 40.606,
+   "bh_q": 0.0
+  },
+  {
+   "model": "gbm",
+   "city": "nanjing",
+   "contrast": 21.083,
+   "bh_q": 0.0
+  },
+  {
+   "model": "gbm",
+   "city": "shanghai",
+   "contrast": 62.067,
+   "bh_q": 0.0
+  },
+  {
+   "model": "rf",
+   "city": "beijing",
+   "contrast": 66.667,
+   "bh_q": 0.0
+  },
+  {
+   "model": "rf",
+   "city": "nanjing",
+   "contrast": 30.145,
+   "bh_q": 0.0
+  },
+  {
+   "model": "rf",
+   "city": "shanghai",
+   "contrast": 60.657,
+   "bh_q": 0.0
+  },
+  {
+   "model": "ridge",
+   "city": "beijing",
+   "contrast": 35.555,
+   "bh_q": 0.0
+  },
+  {
+   "model": "ridge",
+   "city": "nanjing",
+   "contrast": 11.489,
+   "bh_q": 0.0
+  },
+  {
+   "model": "ridge",
+   "city": "shanghai",
+   "contrast": 23.398,
+   "bh_q": 0.0
+  }
+ ],
+ "n_positive_contrasts_spatialcv": 21,
+ "n_spatialcv_tests": 21,
+ "n_sig_bh05_spatialcv": 21
+}

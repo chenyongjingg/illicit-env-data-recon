@@ -1,0 +1,13 @@
+{
+ "coders": [
+  "A",
+  "B",
+  "B2",
+  "D"
+ ],
+ "n_records": 40,
+ "model_family": "Claude (Anthropic), multiple prompt/codebook variants; cross-family replication not performed",
+ "mean_fleiss_kappa": 0.605,
+ "min_fleiss": 0.305,
+ "fields_fleiss_ge_075": 3
+}

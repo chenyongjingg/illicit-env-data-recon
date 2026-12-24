@@ -1,0 +1,29 @@
+{
+ "independent_directional_dir10": {
+  "dropout": 49.85,
+  "budget": 1784.2,
+  "popdrop": 5460.0
+ },
+ "independent_random_dir10": {
+  "dropout": 9.04,
+  "budget": -2.3,
+  "popdrop": 1160.6
+ },
+ "clustered_directional_dir10": {
+  "dropout": 51.77,
+  "budget": 1833.7,
+  "popdrop": 6798.4
+ },
+ "clustered_random_dir10": {
+  "dropout": 12.38,
+  "budget": -38.0,
+  "popdrop": 1544.2
+ },
+ "clustered_cluster_size_mean": 15.1,
+ "clustered_n_centers_mean": 8.7,
+ "dropout_dir_gt_rnd_counts": {
+  "clustered": 9,
+  "independent": 9
+ },
+ "dropout_contrasts_total": 9
+}
