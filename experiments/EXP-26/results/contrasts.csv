@@ -1,0 +1,7 @@
+control,metric,contrast,ci_lo,ci_hi,n_pos,n_configs
+nonvuln,dropout_pct,51.665,34.5,68.238,9,9
+nonvuln,budget_shift_per_10k,2274.452,1047.876,3638.484,9,9
+nonvuln,vuln_pop_dropped_per_100k,5622.218,2522.963,8778.35,9,9
+randsign,dropout_pct,35.51,23.892,46.851,9,9
+randsign,budget_shift_per_10k,2082.288,890.997,3401.669,9,9
+randsign,vuln_pop_dropped_per_100k,3657.838,1784.717,5588.88,9,9

@@ -323,4 +323,54 @@ try:
 except Exception as e:
     print("ED24 skipped:", repr(e))
 
+# ED25 EXP-26 out-of-fold dose-matched controls
+try:
+    _h26 = json.load(open(os.path.join(ROOT, "experiments", "EXP-26", "results", "headline.json"), encoding="utf-8"))["rate10"]
+    _c26 = pd.read_csv(os.path.join(ROOT, "experiments", "EXP-26", "results", "contrasts.csv"))
+    _g26 = pd.read_csv(os.path.join(ROOT, "experiments", "EXP-26", "results", "by_config.csv"))
+    _t26 = pd.DataFrame([dict(arm=a, dropout_mean=_h26[a]["dropout"], budget_per_10k=_h26[a]["budget"], popdrop_per_100k=_h26[a]["popdrop"]) for a in ("directional", "nonvuln", "randsign", "random")])
+    L = ["# Extended Data Table 25 | EXP-26: dose-matched controls under the out-of-fold protocol (EXP-21), 10% contamination, delta = 2 C, 30 draws, 200 trees", "",
+         "Arms at the same target count m as the directional arm: nonvuln = m non-vulnerable cells lowered by delta; randsign = m vulnerable cells shifted +delta/-delta at random. Out-of-fold 5-fold random CV (training-fold labels only), contamination index sets identical to EXP-22; directional and random arms from EXP-21 (identical folds and seed key).", "",
+         "## A. Arm means (mean over the nine city-model configurations)", "", _md(_t26, ["arm", "dropout_mean", "budget_per_10k", "popdrop_per_100k"], "%.2f"), "",
+         "## B. Paired contrasts (directional minus control; mean over nine city-model configurations, percentile bootstrap CI over configurations)", "", _md(_c26, ["control", "metric", "contrast", "ci_lo", "ci_hi", "n_pos", "n_configs"], "%.2f"), "",
+         "## C. By configuration", "", _md(_g26, ["arm", "city", "model", "dropout_mean", "budget_mean"], "%.2f"), ""]
+    open(os.path.join(ED, "ED_Table25_exp26_oof_dose.md"), "w", encoding="utf-8").write("\n".join(L))
+    shutil.copy(os.path.join(ROOT, "experiments", "EXP-26", "results", "contrasts.csv"), os.path.join(ED, "ED_Table25_exp26_oof_dose_contrasts.csv"))
+    print("ED25 written")
+except Exception as e:
+    print("ED25 skipped:", repr(e))
+# ED26 EXP-25 large blocks + buffers
+try:
+    _h25 = json.load(open(os.path.join(ROOT, "experiments", "EXP-25", "results", "headline.json"), encoding="utf-8"))
+    _s25 = pd.read_csv(os.path.join(ROOT, "experiments", "EXP-25", "results", "summary.csv"))
+    _d25 = _s25[_s25.metric == "dropout_pct"][["variant", "block_km", "buffer_km", "dir_mean", "rnd_mean", "contrast", "ci_lo", "ci_hi", "n_pos", "n_configs"]]
+    _v25 = pd.DataFrame([dict(variant=k, block_km=v["block_km"], buffer_km=v["buffer_km"], n_blocks_mean=round(v["n_blocks_mean"], 1), n_train_mean=round(v["n_train_mean"], 0), n_vuln_top_mean=round(v["n_vuln_clean_mean"], 1)) for k, v in _h25["variants"].items()])
+    L = ["# Extended Data Table 26 | EXP-25: larger spatial blocks (10, 20 km) and training-test buffers (2.5-5 km); 10% contamination, delta = 2 C, 30 draws, 200-300 trees, 3 cities x 3 models", "",
+         "Spatial-block folds are assigned to blocks by the EXP-6 hash rule; the buffer excludes training cells whose centroid lies within buffer_km of any test-fold cell. Contrast = directional minus random dropout, mean over the nine city-model configurations; CI = percentile bootstrap over configurations. b5 (5 km, no buffer) reproduces the EXP-6 spatial-block arm: %s." % json.dumps(_h25.get("b5_vs_exp6", {})), "",
+         "## A. Directional vs random dropout by variant", "", _md(_d25, ["variant", "block_km", "buffer_km", "dir_mean", "rnd_mean", "contrast", "ci_lo", "ci_hi", "n_pos", "n_configs"], "%.2f"), "",
+         "## B. Fold geometry by variant", "", _md(_v25, ["variant", "block_km", "buffer_km", "n_blocks_mean", "n_train_mean", "n_vuln_top_mean"], "%.1f"), "",
+         "## C. All metrics", "", _md(_s25, ["variant", "block_km", "buffer_km", "metric", "dir_mean", "rnd_mean", "contrast", "ci_lo", "ci_hi", "n_pos", "n_configs"], "%.2f"), ""]
+    open(os.path.join(ED, "ED_Table26_exp25_blocks.md"), "w", encoding="utf-8").write("\n".join(L))
+    shutil.copy(os.path.join(ROOT, "experiments", "EXP-25", "results", "summary.csv"), os.path.join(ED, "ED_Table26_exp25_blocks_summary.csv"))
+    print("ED26 written")
+except Exception as e:
+    print("ED26 skipped:", repr(e))
+# ED27 EXP-27 validation-fold contamination
+try:
+    _h27 = json.load(open(os.path.join(ROOT, "experiments", "EXP-27", "results", "headline.json"), encoding="utf-8"))
+    _s27 = pd.read_csv(os.path.join(ROOT, "experiments", "EXP-27", "results", "summary.csv"))
+    _t27 = pd.DataFrame([dict(arm=a, **{k: v for k, v in _h27["rate10"][a].items() if k not in ("dropout_label_ci", "dropout_full_ci", "budget_label_ci", "budget_full_ci")}) for a in ("directional", "random")])
+    L = ["# Extended Data Table 27 | EXP-27: validation-fold label contamination (exploratory; 5-fold random CV, 200 trees, 10% rate, delta = 2 C, 30 draws)", "",
+         "Contamination acts on the labels of the validation fold only (training folds and clean reference predictions unchanged). delta_rmse = mean over models of (RMSE on contaminated validation labels - RMSE on clean validation labels); sel_changed_frac = share of city-draw units in which the model selected by validation RMSE changes; regret = clean-RMSE increase of the contaminated-selected model; dropout_label = top-decile dropout after refitting the clean-selected model on corrupted labels; dropout_full = after also switching to the contaminated-selected model. Bootstrap CIs over city-draw units (90).", "",
+         "## A. Summary by arm", "", _md(_t27, list(_t27.columns), "%.3f"), ""]
+    for a in ("directional", "random"):
+        _t27b = pd.DataFrame([dict(arm=a, dropout_label_ci=str(_h27["rate10"][a]["dropout_label_ci"]), dropout_full_ci=str(_h27["rate10"][a]["dropout_full_ci"]), budget_label_ci=str(_h27["rate10"][a]["budget_label_ci"]), budget_full_ci=str(_h27["rate10"][a]["budget_full_ci"]))])
+        L += ["## B%d. Interval detail (%s)" % (1 if a == "directional" else 2, a), "", _md(_t27b), ""]
+    L += ["## C. By city", "", _md(_s27, ["arm", "city", "n", "sel_changed_frac", "regret_clean_rmse", "delta_rmse_mean", "dropout_label_pct", "dropout_full_pct", "budget_full_per_10k"], "%.3f"), ""]
+    open(os.path.join(ED, "ED_Table27_exp27_valcontam.md"), "w", encoding="utf-8").write("\n".join(L))
+    shutil.copy(os.path.join(ROOT, "experiments", "EXP-27", "results", "summary.csv"), os.path.join(ED, "ED_Table27_exp27_summary.csv"))
+    print("ED27 written")
+except Exception as e:
+    print("ED27 skipped:", repr(e))
+
 print("ED tables written:", len(os.listdir(ED)), "files")

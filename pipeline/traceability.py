@@ -80,22 +80,19 @@ def _part():
     press = [r for r in R if r["record_id"] in ("RED-ECM-001", "RED-ECM-002")]
     chinese_documented = [r for r in R if r not in other and r not in press]
     n_new = int(s4.get("expansion_new_cases", 13))
-    tot = len(R) + n_new; docd = len(chinese_documented) + n_new
+    base = len(R); base_cn = len(chinese_documented)
+    tot = base + n_new; chinese_total = base_cn + n_new
     yrs = sorted(set(int(r["prosecution_year"]) for r in R if r.get("prosecution_year")))
-    return dict(other=len(other), press=len(press), docd=docd, tot=tot, y0=yrs[0], y1=yrs[-1])
+    return dict(other=len(other), press=len(press), base=base, base_cn=base_cn, new=n_new, docd=chinese_total, tot=tot, y0=yrs[0], y1=yrs[-1])
 PRT = _part()
-for cid, sec, ms in (("AB-03", "Abstract", "From 53 coded public records we document fees and illegal gains for falsified compliance records"),
-                     ("IN-01", "Introduction", "We code 53 public records: 40 documented Chinese cases, two Chinese press investigations, and 11 market-index, Telegram, academic or non-China enforcement records (coded years 2011–2026)")):
-    add(id=cid, section=sec, ms=ms, value="53 = 40 + 2 + 11; 2011–2026", record="(all)",
-        dfile="data/records_final.jsonl + data/expansion_records.csv", dfield="record counts by source category; prosecution_year",
-        calc=lambda: ("%d=%d+%d+%d; %d-%d" % (PRT["tot"], PRT["docd"], PRT["press"], PRT["other"], PRT["y0"], PRT["y1"]),
-                      PRT["tot"] == 53 and PRT["docd"] == 40 and PRT["press"] == 2 and PRT["other"] == 11 and PRT["y0"] == 2011 and PRT["y1"] == 2026),
+for cid, sec, ms in (("AB-03", "Abstract", "from 53 coded public records."),
+                     ("IN-01", "Introduction", "We code 53 records: 40 base records (27 Chinese enforcement or judicial cases, two Chinese press investigations, 11 market-index, Telegram, academic or non-China records) and 13 new expansion cases; Chinese cases total 40 (coded years 2011–2026)")):
+    add(id=cid, section=sec, ms=ms, value="53 = 40 base (27+2+11) + 13 new; Chinese cases 40; 2011–2026", record="(all)",
+        dfile="data/records_final.jsonl + data/expansion_records.csv", dfield="record counts by source category; expansion_new_cases; prosecution_year",
+        calc=lambda: ("%d=%d base(%d+%d+%d)+%d new; Chinese=%d; %d-%d" % (PRT["tot"], PRT["base"], PRT["base_cn"], PRT["press"], PRT["other"], PRT["new"], PRT["docd"], PRT["y0"], PRT["y1"]),
+                      PRT["tot"] == 53 and PRT["base"] == 40 and PRT["base_cn"] == 27 and PRT["press"] == 2 and PRT["other"] == 11 and PRT["new"] == 13 and PRT["docd"] == 40 and PRT["y0"] == 2011 and PRT["y1"] == 2026),
         doc=None, quotes=[])
 
-add(id="AB-04", section="Abstract", ms="nearly 2,000 reports", value="~2,000 reports (abstract)", record="RED-REG-004",
-    dfile="data/price_layers_unit.csv", dfield="denominator (~2,000 reports)",
-    calc=lambda: (str(unit.loc["RED-REG-004"].denominator), "2,000" in str(unit.loc["RED-REG-004"].denominator)),
-    doc="regulator__gd_2026_batch3", quotes=["近两千份不同品牌、型号机动车OBD控制单元CALID代码相同"])
 # --- Price-layer cases ---
 Q_GD_AMT = ["近两千份不同品牌、型号机动车OBD控制单元CALID代码相同", "近两千份检验（测）报告收费金额为34万余元"]
 add(id="PL-01", section="Results: price", ms="about ¥170 per report", value="¥170/report", record="RED-REG-004",

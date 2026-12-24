@@ -155,3 +155,41 @@
 - `reproduce_check.py` → **156/156 PASS**；`traceability.py` 59/59（同步 SN-12 锚句）；`data/raw_snapshot_manifest.json`（135 条，raw_ok 120/15）；`pipeline/zenodo_upload.py` 元数据更新（Round 4）；`manuscript_ns/statements/reporting_summary_draft.md`；HUMAN_TASKS 第 8 节；FINAL_CHECKLIST / submission_checklist 同步。
 - 未执行（不能自动）：Zenodo（无 ZENODO_TOKEN）、ScienceDB 开放化（需 depositor 登录）、IRB、人类双编码；ECOSTRESS（需 Earthdata）。
 - GitHub 仓库：新建 `chenyongjingg/illicit-env-data-recon`（private），内容为去标识 repository 包（不含 `01_raw/` 原始网页与 PII 密钥）+ NOT_REDISTRIBUTED.md；push 经代理 127.0.0.1:7897。
+
+---
+
+# Round 5 — 编辑/审稿人级终检；数据公开去阻塞；三个小实验（branch `round3`，基线 tag `pre-round5` = `43e91a8`）
+
+## Phase 1 — 全文自动 QA
+- **引用编号 bug（实锤）**：`manuscript_ns_build.py` 的 `render()` 对主文模板与 Methods 模板各自新建 `order` 列表 ⇒ Methods 的 2 处引用被编号为 1、2（指向 Hsu 城市热岛与 Anguelovski 绿绅化），正确应为 **71（gilardi2023）与 72（ziems2024）**。改为两处 render 共用同一 `order` 列表；Methods 现为 `<sup>71</sup>`/`<sup>72</sup>`；构建时另存 `manuscript_ns/build/reference_keys.json`。
+- 新增 `pipeline/citation_audit.py` → `validation/citation_audit.md`：核对 72 条参考文献与全部数字引用：越界 0、未引用 0、正文首现顺序 1..72、Methods 续号、重复 DOI 0、摘要引用 0；词汇启发式 33 个事件（同义改写/中文文献导致）逐条人工复核，33/33 OK（`validation/citation_manual_review.json`）。
+- 同步修正：Discussion 中「interpretive fields ... exploratory」句后原挂 `{{xian2017,shaanxi2025,spc2026interp,statecouncil820}}` 语义错位 → 改为「…institutional lag were extended in 2017, 2021, 2023 and 2026 {{xian2017,spc2026interp,statecouncil820}}」（删去已在 Xi'an 处引用的 shaanxi2025）；删去 Policy (1) 里与审计段重复的 32.9%/8.0% 句（−24 词）。
+- **记录口径统一**：53 = 40 base records（27 Chinese enforcement or judicial cases + 2 Chinese press investigations + 11 market-index/Telegram/academic/non-China）+ 13 new expansion cases；Chinese cases total 40。同步：Intro P3、Table 1 脚注、Methods 语料句、EXP-17 句、Methods Data Availability 句、cover letter、presubmission enquiry、reporting summary draft；`traceability.py` 的 `_part()` 改为按 27/2/11/13/40 校验（59/59 PASS）。
+- **编号审计**：新增 `pipeline/numbering_audit.py` → `validation/numbering_audit.md`：ED Tables 1–24 全部有文件且全部被引（此前 6/8/10/11/12 未被引 → Methods 各补一处引用）；ED Figs 按正文首现顺序重编为 **1 = supply network、2 = targeting/geometry、3 = allocation、4 = PRISMA**（生成脚本、图件、图注、正文引用、清单同步；补 ED Fig 1 与 ED Fig 4 图注；PRISMA 图内 CODING 框改为 source-verbatim/interpretive 口径）；主图 1–5 + Table 1；首现顺序 1→5 升序。
+- Methods traceability 句 58→**59 行（51 verbatim）**；`run_all.py` 纳入 citation_audit 与 numbering_audit。
+- 词数：摘要 149、正文 **3,499**、Methods 4,379；reproduce_check 156/156、traceability 59/59。
+
+## Phase 2 — 数据公开去阻塞与摘要重写
+- **Zenodo 为主渠道**：三城 1-km 单元表（`experiments/_archive_sciencedb/nanjing/results/cities/{nanjing,beijing,shanghai}/cells.csv` + `city.json` + `grid_metadata.json` + `build_grid.py`）、`data/derived_data_README.md`、归档 `DERIVED_DATA_README.md` 均在 `data_repository.zip` 中（zip 内实测存在）。Methods Data、Data Availability、`data/derived_data_README.md` §5、`statements/data_code_availability.md` 改写为：Zenodo 为主获取渠道并含三城表与派生说明；ScienceDB `10.57760/sciencedb.01dcm` 作为补充如实注明 restricted access。删除「public download depends on the depositor opening access (see HUMAN_TASKS.md)」类表述（稿件中 0 处）。
+- `HUMAN_TASKS.md` 重写为**两项**：① 用 `ZENODO_TOKEN` 运行 `pipeline/zenodo_upload.py --publish`（或先建草稿再网页发布）→ 回填 `[TODO: DOI]` 到 Methods/derived README/statement → 重跑构建与复现；② 机构伦理编号回填 `[TODO: IRB …]`。
+- `pipeline/zenodo_upload.py` 元数据更新（round 5；53 记录分解；58/58；三城表与派生 README；related_identifier → ScienceDB）；报告草稿、PRISMA 图文字（58/58 traceable）等当前文档中的 59/59 同步为 58/58。
+- **摘要重写（142 词）**：意义优先——适应资金依赖环境记录 → 记录可造假、价格可量化（两层区间）→ out-of-fold 方向性污染 9/9 配置比随机更多地移除脆弱网格（合并 40.6 pp，95% CI 30.6–50.5；magnitudes vary by setting）→ 同预算风险审计检出约为随机四倍（32.9% vs 8.0%）→ 有界阴性一句。删去 I²、PI、三档金额、same-day 细节、Shenzhen 细节与单点 55.5%。
+- 可追溯行：删去原 AB-04（摘要中的 Shenzhen "nearly 2,000 reports"）→ **58 行（50 verbatim + 4 derived + 4 count）58/58 PASS**；AB-03 锚句改为 "from 53 coded public records."；Methods traceability 句 59→58 行（51→50 verbatim）。
+- 复现检查 156/156 仍全 PASS。
+
+## Phase 3 — 三个小实验（commit `274b732`）
+- **EXP-25**（`experiments/EXP-25/exp25_blocks.py` + `exp25_summarise.py`；3,240 行；b5 540 行 740 s + 其余 5 变体 2,700 行 1,240 s；b5 与 EXP-6 spatialcv 逐位一致 max diff 0.0）：6 变体（5 km；5+2.5；10；10+5；20；20+5）方向−随机对比全为 9/9 正；对比 23.0–39.7 pp；最低 20 km+5 km buffer（38.8% vs 15.9%，23.0 pp，CI 14.4–31.2）。buffer 使对比缩小；随机 dropout 在大块下上升 → 诚实写入 Limitations (e)/ED 26。
+- **EXP-26**（`experiments/EXP-26/exp26_oof_dose.py` + `exp26_summarise.py`；540 行；472 s）：OOF 剂量匹配：方向 55.5%、nonvuln 3.9%、randsign 20.0%；方向−randsign 35.5 pp（23.9–46.9；9/9）；方向−nonvuln 51.7 pp（34.5–68.2；9/9）；预算差 +¥2,082（891–3,402；9/9）。与 EXP-22 in-sample（47.6/20.4/1.3）同向。
+- **EXP-27**（`experiments/EXP-27/exp27_valcontam.py` + `exp27_summarise.py`；180+540 行；449 s，限时内）：验证折污染：表观 RMSE +0.150 °C；选模变化 6%（随机 4%）；重拟合后 dropout 方向 65.1%（60.3–69.7）vs 随机 13.5%（11.8–15.4）；预算 ¥2,886 vs ¥109/万。
+
+## Phase 4 — 压缩、并入 ED、复现扩展（commit `fad0daf`）
+- P10 改用 EXP-26 OOF 剂量匹配（EXP-22 in-sample 作括注次级）；P11 敏感性段 195→~125 词（细节入 ED 9/11/16/22/23/26）；审计段删重复配对细节；Limitations 八条并六条（含 EXP-25/27 结果、150 vs 200/300 树不可严格比较）；Policy (2) 去重。
+- ED Tables 25（EXP-26）、26（EXP-25）、27（EXP-27）新增；builder V 键 e25_*/e26_*/e27_*；`run_all.py` 纳入 EXP-25/26/27。
+- `reproduce_check.py` → **168/168 PASS**（移入 ED 的数字改验 ED 表或 V 值；新增 EXP-25/26/27 与 ED25–27 检查）；`numbering_audit.py` 修 plural 引用解析；traceability 58/58。
+- 词数：摘要 142、正文 3,495、Methods 4,403。
+
+## Phase 5 — 投稿包与终检
+- `make_submission_package_nc.py` 增 PDF 构建（pandoc→xelatex，Cambria + Microsoft YaHei）→ `manuscript_NC.pdf`（20 页、9 图）；ROUND5_SUMMARY 入包；manifest 自指修复。
+- cover letter 重写（~640 词）；suggested reviewers 第 5 位换 Yu Runxin（Tsinghua，RCR 2023）+ alternates 加 F. Gilardi；pre_response 追加两条（EXP-25、EXP-26）；FINAL_CHECKLIST/ROUND5_SUMMARY/submission_checklist/README/NOT_REDISTRIBUTED/statements 同步。
+- 终检：`run_all.py --jobs 8` 全通过；reproduce 168/168；traceability 58/58；citation & numbering audits 绿；`submission_package_nc/` 与 `data_repository.zip` 重建；GitHub `chenyongjingg/illicit-env-data-recon` 更新。
+- 剩余人工两项：Zenodo 发布回填 DOI；伦理编号（`HUMAN_TASKS.md`）。

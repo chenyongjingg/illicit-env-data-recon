@@ -8,11 +8,11 @@ Selection rule: drawn from the verified reference list; no shared institution wi
 | 2 | Esther Duflo | Massachusetts Institute of Technology, USA | via publisher | Duflo, E., Greenstone, M., Pande, R. & Ryan, N. *Q. J. Econ.* **128**, 1499–1545 (2013) | Experimental evidence on third-party auditors; verification institution design |
 | 3 | Thomas J. Holt | Michigan State University, USA | via publisher | Holt, T. J. & Lampke, E. *Crim. Justice Stud.* **23**, 33–50 (2010); Hutchings & Holt *Br. J. Criminol.* **55**, 596–614 (2015) | Organisation and economics of illicit data markets; crime scripts |
 | 4 | Alice Hutchings | University of Cambridge, UK | via publisher | Hutchings, A. & Holt, T. J. *Br. J. Criminol.* **55**, 596–614 (2015) | Online illicit markets, disruption and displacement |
-| 5 | Fabio Roli | University of Cagliari, Italy | via publisher | Biggio, B. & Roli, F. *Pattern Recognit.* **84**, 317–331 (2018) | Adversarial machine learning, poisoning, attack–defence cycle |
+| 5 | Runxin Yu | Tsinghua University, China (as published) | via publisher | Yu, R., Zhang, D., Zhang, X. & Huang, X. Machine learning for data verification in emissions trading system. *Resour. Conserv. Recycl.* **199**, 107239 (2023) | Machine-learning verification of emissions-trading data (nearest-neighbour work) |
 | 6 | Isabelle Anguelovski | ICTA-UAB, Universitat Autònoma de Barcelona, Spain | via publisher | Anguelovski, I. et al. *Prog. Hum. Geogr.* **43**, 1064–1086 (2019) | Green gentrification, equity and adaptation investment |
 | 7 | Siri Eriksen | Norwegian University of Life Sciences, Norway | via publisher | Eriksen, S. et al. *World Dev.* **141**, 105383 (2021) | Whether adaptation interventions reduce or reproduce vulnerability |
 | 8 | X. Niu | as published | via publisher | Niu, X., Wang, X., Gao, J. & Wang, X. *J. Environ. Manage.* **253**, 109698 (2020) | Third-party monitoring and environmental data quality in China |
 
-**Alternates.** M. Crain (data brokers); N. South (green criminology); M. De Boeck and V. Naessens (privacy of purchased location data); L. Zhao (third-party water monitoring).
+**Alternates.** M. Crain (data brokers); N. South (green criminology); F. Gilardi (large-language-model text annotation reliability; University of Zurich); L. Zhao (third-party water monitoring).
 
 **Exclusion list.** All authors and their institutions; any official, company or counsel named in the coded cases; co-authors of any author in 2023–2026; the handling editor and guest editors of special issues to which an earlier version was submitted.

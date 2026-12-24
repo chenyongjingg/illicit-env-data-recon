@@ -1,0 +1,28 @@
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Python314\Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-25\exp25_blocks.py", line 68, in task
+    rng = np.random.default_rng(det_seed(seed, city, draw, arm, model))
+                                ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-1\exp1_poisoning.py", line 23, in det_seed
+    key = "%d|%s|%.4f|%d|%s" % (seed, city, rate, draw, arm)
+          ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: %d format: a real number is required, not str
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-25\exp25_blocks.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-25\exp25_blocks.py", line 96, in main
+    for i, r in enumerate(p.imap_unordered(task, tasks), 1):
+                ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\multiprocessing\pool.py", line 873, in next
+    raise value
+TypeError: %d format: a real number is required, not str
+EXIT 1

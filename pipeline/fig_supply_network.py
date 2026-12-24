@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""ED Fig. 2: supply-chain network from coded fields only (base records + expansion cases).
+"""ED Fig. 1: supply-chain network from coded fields only (base records + expansion cases).
 Nodes: actor type x chain tier (base) and asset type; edges: co-occurrence within a record. No new facts introduced."""
 import os, json, csv
 import numpy as np
@@ -46,5 +46,5 @@ for i, t in enumerate(tiers): ax.text(i * 1.0, 2.25, t, ha="center", fontsize=7,
 ax.text(3.2, 2.25, "asset type", ha="center", fontsize=7, fontweight="bold")
 ax.set_xlim(-0.7, 4.6); ax.set_ylim(-2.1, 2.5); ax.axis("off")
 ax.set_title("Supply-chain co-occurrence from coded fields (n = 53 records; edge width = co-occurrence)", loc="left", fontsize=7.4)
-fig.savefig(os.path.join(OUT, "ED_Fig2_supply_network.png"), dpi=600); fig.savefig(os.path.join(OUT, "ED_Fig2_supply_network.pdf")); plt.close(fig)
+fig.savefig(os.path.join(OUT, "ED_Fig1_supply_network.png"), dpi=600); fig.savefig(os.path.join(OUT, "ED_Fig1_supply_network.pdf")); plt.close(fig)
 print("ED Fig2 written")

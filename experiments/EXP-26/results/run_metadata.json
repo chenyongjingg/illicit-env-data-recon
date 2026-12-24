@@ -1,0 +1,27 @@
+{
+ "cities": [
+  "nanjing",
+  "beijing",
+  "shanghai"
+ ],
+ "models": [
+  "rf",
+  "gbm",
+  "ridge"
+ ],
+ "arms_new": [
+  "nonvuln",
+  "randsign"
+ ],
+ "rate_pct": 10.0,
+ "draws": 30,
+ "trees": 200,
+ "folds": 5,
+ "delta": 2.0,
+ "seed": 7,
+ "elapsed_s": 471.8,
+ "protocol": "out-of-fold 5-fold random CV (KFold shuffle, random_state=draw); 200 trees; contamination on training-fold labels only",
+ "seed_key": "EXP-22 key '%d|city|%.4f|draw|arm|exp22' -> contamination index sets identical to EXP-22",
+ "directional_source": "experiments/EXP-21/results/draws.csv (rate 10%, identical folds and seed key)",
+ "created_at": "2026-12-24T20:11:36+0800"
+}

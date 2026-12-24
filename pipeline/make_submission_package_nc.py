@@ -20,12 +20,19 @@ def md2docx(md, out, cwd):
     subprocess.run([pandoc, md, "-f", "markdown-tex_math_dollars", "-t", "docx", "-o", out, "--resource-path=."], cwd=cwd, check=True)
 md2docx(os.path.join(SRC, "manuscript_ns.md"), os.path.join(NC, "manuscript_NC.docx"), SRC)
 shutil.copy(os.path.join(NC, "manuscript_NC.docx"), os.path.join(PKG, "manuscript_NC.docx"))
+# PDF via pandoc + xelatex (Cambria for Latin/symbols, Microsoft YaHei for the few CJK characters in the reference list)
+def md2pdf(md, out, cwd):
+    subprocess.run([pandoc, md, "-f", "markdown-tex_math_dollars", "-t", "pdf", "-o", out, "--pdf-engine=xelatex",
+                    "-V", "geometry:margin=2cm", "-V", "fontsize=10pt", "-V", "mainfont=Cambria", "-V", "CJKmainfont=Microsoft YaHei",
+                    "--resource-path=."], cwd=cwd, check=True)
+md2pdf(os.path.join(SRC, "manuscript_ns.md"), os.path.join(NC, "manuscript_NC.pdf"), SRC)
+shutil.copy(os.path.join(NC, "manuscript_NC.pdf"), os.path.join(PKG, "manuscript_NC.pdf"))
 # cover letter & other text files
 for f in ["cover_letter_nc.md", "presubmission_enquiry_nc.md", "suggested_reviewers_nc.md", "submission_checklist_nc.md", "highlights_nc.md", "title_options.md", "references_verified.csv"]:
     s = os.path.join(SRC, f)
     if os.path.exists(s):
         shutil.copy(s, os.path.join(PKG, f)); shutil.copy(s, os.path.join(NC, f))
-for f in ["pre_response_to_reviewers.md", "redteam_review.md", "ROUND3_SUMMARY.md", "ROUND4_SUMMARY.md", "FINAL_CHECKLIST.md"]:
+for f in ["pre_response_to_reviewers.md", "redteam_review.md", "ROUND3_SUMMARY.md", "ROUND4_SUMMARY.md", "ROUND5_SUMMARY.md", "FINAL_CHECKLIST.md"]:
     if os.path.exists(os.path.join(ROOT, f)):
         shutil.copy(os.path.join(ROOT, f), os.path.join(PKG, f))
 if os.path.exists(os.path.join(ROOT, "submission_package", "data_repository.zip")):
@@ -36,7 +43,9 @@ if os.path.exists(os.path.join(SRC, "cover_letter_nc.md")):
 man = {}
 for dp, _, fns in os.walk(PKG):
     for fn in fns:
-        p = os.path.join(dp, fn); man[os.path.relpath(p, PKG).replace("\\", "/")] = hashlib.sha256(open(p, "rb").read()).hexdigest()
+        p = os.path.join(dp, fn); rel = os.path.relpath(p, PKG).replace("\\", "/")
+        if rel == "MANIFEST_SHA256.json": continue
+        man[rel] = hashlib.sha256(open(p, "rb").read()).hexdigest()
 json.dump(man, open(os.path.join(PKG, "MANIFEST_SHA256.json"), "w"), indent=1)
 print("NC package assembled:", len(man), "files in", PKG)
 

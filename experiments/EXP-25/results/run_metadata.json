@@ -1,0 +1,59 @@
+{
+ "cities": [
+  "nanjing",
+  "beijing",
+  "shanghai"
+ ],
+ "models": [
+  "rf",
+  "gbm",
+  "ridge"
+ ],
+ "arms": [
+  "directional",
+  "random"
+ ],
+ "variants": [
+  {
+   "name": "b5",
+   "block_km": 5.0,
+   "buffer_km": 0.0
+  },
+  {
+   "name": "b5_buf2.5",
+   "block_km": 5.0,
+   "buffer_km": 2.5
+  },
+  {
+   "name": "b10",
+   "block_km": 10.0,
+   "buffer_km": 0.0
+  },
+  {
+   "name": "b10_buf5",
+   "block_km": 10.0,
+   "buffer_km": 5.0
+  },
+  {
+   "name": "b20",
+   "block_km": 20.0,
+   "buffer_km": 0.0
+  },
+  {
+   "name": "b20_buf5",
+   "block_km": 20.0,
+   "buffer_km": 5.0
+  }
+ ],
+ "rate_pct": 10.0,
+ "delta": 2.0,
+ "draws": 30,
+ "trees": 300,
+ "folds": 5,
+ "seed": 7,
+ "elapsed_s": 1239.6,
+ "created_at": "2026-12-24T20:46:29+0800",
+ "protocol": "spatial-block folds as in EXP-6 (hash of block id mod 5); buffer excludes training cells within buffer_km of any test-fold cell; contamination index sets keyed like EXP-6 (det_seed(..., model))",
+ "elapsed_s_total": 1979.8,
+ "note": "b5 run separately (740 s) and merged; part2 run optimised (clean OOF computed once per task; identical results)"
+}

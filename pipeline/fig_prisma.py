@@ -22,9 +22,9 @@ box(9.8, 5.8, 3.8, 0.9, "Expansion pass\n14 entries → 13 new cases\n+ 1 duplic
 arrow(3.6, 7.45, 3.6, 6.25)
 arrow(11.75, 9.4, 11.75, 6.25, ls="--"); 
 arrow(9.5, 5.35, 6.8, 5.35)
-box(6.0, 3.8, 10.6, 0.95, "CODING\n10 fields per record; dual LLM coding (Coder A vs B2) + blind arbitration (C1/C2)\nHuman double-coding protocol ready, not yet executed (exploratory)", bold=True)
+box(6.0, 3.8, 10.6, 0.95, "CODING\nSource-verbatim fields anchored to snapshot quotes (58/58 traceable)  |  interpretive labels LLM-coded (exploratory)\nTraceability registry: validation/claim_traceability.csv", bold=True)
 arrow(4.0, 5.35, 4.0, 4.3)
 box(6.0, 1.5, 10.6, 0.9, "ACCESS-BLOCKED (not screened, reported as coverage limits)\nwenshu judgment texts (0 retrieved)  |  12309 indictment texts  |  Taobao/Xianyu listings  |  creditchina systematic search", fc="#F3F3F3", ec="#666666")
 arrow(4.0, 3.3, 4.0, 1.95)
-fig.savefig(os.path.join(OUT, "ED_Fig1_PRISMA.png"), dpi=300); fig.savefig(os.path.join(OUT, "ED_Fig1_PRISMA.pdf")); plt.close(fig)
+fig.savefig(os.path.join(OUT, "ED_Fig4_PRISMA.png"), dpi=300); fig.savefig(os.path.join(OUT, "ED_Fig4_PRISMA.pdf")); plt.close(fig)
 print("prisma written")

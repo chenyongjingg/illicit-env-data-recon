@@ -13,10 +13,10 @@ This repository (and the matching Zenodo package `data_repository.zip`) is the d
 ## What is here instead
 
 - **Coded records and prices**: `data/records_final.jsonl` (40 base records), `data/expansion_records.csv` (14 entries: 13 new cases and one duplicate), `data/price_layers.csv`, `data/price_layers_unit.csv`, `data/records_meta.json`, `data/records_src/RED-*.txt` (verbatim evidence packets assembled from the stored snapshots).
-- **Traceability**: `data/field_tiers.md` (source-verbatim vs interpretive fields), `validation/claim_traceability.csv` (59 rows), `validation/traceability_report.md` (59/59), `validation/reference_verification_round4.md`.
+- **Traceability**: `data/field_tiers.md` (source-verbatim vs interpretive fields), `validation/claim_traceability.csv` (58 rows), `validation/traceability_report.md` (58/58), `validation/reference_verification_round4.md`.
 - **Experiments**: `experiments/EXP-1 … EXP-24` (code, result CSVs/JSON, `run_metadata.json` where applicable), `experiments/_archive_sciencedb/` (archived cell tables, checksums, build code), `data/derived_data_README.md`.
-- **Pipeline and checks**: `pipeline/`, `run_all.py`, `reproduce_report.md` (156/156), `requirements.txt`.
-- **Manuscript and submission materials**: `manuscript_ns/`, `manuscript_nc/`, `statements/` (incl. `reporting_summary_draft.md`), figures (5 main + 4 Extended Data), Extended Data Tables 1–24.
+- **Pipeline and checks**: `pipeline/`, `run_all.py`, `reproduce_report.md` (168/168), `requirements.txt`.
+- **Manuscript and submission materials**: `manuscript_ns/`, `manuscript_nc/`, `statements/` (incl. `reporting_summary_draft.md`), figures (5 main + 4 Extended Data), Extended Data Tables 1–27.
 
 ## Known provenance caveat
 

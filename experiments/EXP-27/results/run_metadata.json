@@ -1,0 +1,26 @@
+{
+ "cities": [
+  "nanjing",
+  "beijing",
+  "shanghai"
+ ],
+ "models": [
+  "rf",
+  "gbm",
+  "ridge"
+ ],
+ "arms": [
+  "directional",
+  "random"
+ ],
+ "rate_pct": 10.0,
+ "delta": 2.0,
+ "draws": 30,
+ "trees": 200,
+ "folds": 5,
+ "seed": 7,
+ "contamination": "validation-fold labels only (training folds and clean reference predictions unchanged)",
+ "seed_scheme": "crc32('%d|city|%.4f|draw|arm_val')",
+ "elapsed_s": 448.8,
+ "created_at": "2026-12-24T20:33:21+0800"
+}

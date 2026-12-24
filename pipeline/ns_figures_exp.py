@@ -134,7 +134,7 @@ d2.axhline(0, color="#333333", lw=0.5); d2.set_xticks(range(len(bud))); d2.set_x
 d2.set_ylabel("Budget shifted from vulnerable cells\nper ¥10,000 (population-weighted)")
 d2.set_title("b  Allocation shift by arm", loc="left", fontsize=6.8, fontweight="bold")
 fig.text(0.01, -0.10, "Simulation-based. Random (all cells), non-vulnerable targets, vulnerable random-sign and directional arms use the EXP-1/EXP-22 in-sample protocol (300 trees, δ = 2 °C, 10% of cells). *Clustered directional: 150-tree EXP-7/EXP-14 protocol (same colour as directional; not directly comparable in level).", fontsize=4.8, color="#555555")
-save(fig, "ED_Fig4_targeting_geometry")
+save(fig, "ED_Fig2_targeting_geometry")
 
 # ---- Fig 7: audit cost - recovery closed loop (EXP-15) ----
 cb = pd.read_csv(os.path.join(ROOT, "experiments/EXP-15/results/cost_benefit_summary.csv"))

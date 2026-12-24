@@ -1,8 +1,8 @@
 # reproduce_report.md — reproduction audit (NC revision, Round 3)
 
-Date: 2026-12-24. Manuscript checked: `manuscript_ns/manuscript_ns.md` (rebuilt from `pipeline/manuscript_ns_build.py`, 72 references, abstract 149 words, main text 3498 words, Methods 4289 words).
+Date: 2026-12-24. Manuscript checked: `manuscript_ns/manuscript_ns.md` (rebuilt from `pipeline/manuscript_ns_build.py`, 72 references, abstract 142 words, main text 3495 words, Methods 4403 words).
 
-- Checks: **156 PASS / 0 FAIL** of 156.
+- Checks: **168 PASS / 0 FAIL** of 168.
 
 | Check | Expected (from result files) | Found in manuscript | Status | Note |
 |---|---|---|---|---|
@@ -16,12 +16,12 @@ Date: 2026-12-24. Manuscript checked: `manuscript_ns/manuscript_ns.md` (rebuilt 
 | EXP-1 popdrop rnd 10% | 1,186 | yes | PASS | text (V[rpopdrop10]=1,186) |
 | EXP-1 popdrop thr 10% | 7,824 | yes | PASS | text (V[tpopdrop10]=7,824) |
 | EXP-1 contrast dir-rnd 10% | 38.7 | yes | PASS | text (V[drdiff]=38.7) |
-| EXP-6 rf_dir (spatial-block) | 52.4 | yes | PASS |  |
-| EXP-6 rf_rnd (spatial-block) | 15.8 | yes | PASS |  |
-| EXP-6 nc_dir (spatial-block) | 67.4 | yes | PASS |  |
-| EXP-6 nc_rnd (spatial-block) | 19.2 | yes | PASS |  |
-| EXP-6 sp_dir (spatial-block) | 47.1 | yes | PASS |  |
-| EXP-6 sp_rnd (spatial-block) | 13.8 | yes | PASS |  |
+| EXP-6 rf_dir (spatial-block; ED Table 9) | 52.4 | yes | PASS |  |
+| EXP-6 rf_rnd (spatial-block; ED Table 9) | 15.8 | yes | PASS |  |
+| EXP-6 nc_dir (spatial-block; ED Table 9) | 67.4 | yes | PASS |  |
+| EXP-6 nc_rnd (spatial-block; ED Table 9) | 19.2 | yes | PASS |  |
+| EXP-6 sp_dir (spatial-block; ED Table 9) | 47.1 | yes | PASS |  |
+| EXP-6 sp_rnd (spatial-block; ED Table 9) | 13.8 | yes | PASS |  |
 | Moran I LST nanjing | 0.53 | yes | PASS |  |
 | Moran I LST beijing | 0.55 | yes | PASS |  |
 | Moran I LST shanghai | 0.42 | yes | PASS |  |
@@ -75,7 +75,7 @@ Date: 2026-12-24. Manuscript checked: `manuscript_ns/manuscript_ns.md` (rebuilt 
 | EXP-15 residual net c=50 (+¥458, three-tier) | +¥458 | yes | PASS |  |
 | EXP-15 residual net c=500 (+¥8, three-tier) | +¥8 | yes | PASS |  |
 | EXP-15 random recovered (132) | ¥132 for random audit | yes | PASS |  |
-| EXP-15 random net tiers (+82/−68/−368) | +¥82, −¥68 or −¥368 | yes | PASS |  |
+| EXP-15 random net tiers (+82/−68/−368; ED Table 15C) | +¥82, −¥68 or −¥368 | yes | PASS |  |
 | EXP-15 linearity R2 | 0.997 | yes | PASS |  |
 | EXP-15 MISALLOCATION baseline 1,575 | 1,575 | yes | PASS |  |
 | EXP-16 pooled | 40.6 | yes | PASS | text (V[e16_pool]=40.6) |
@@ -85,13 +85,13 @@ Date: 2026-12-24. Manuscript checked: `manuscript_ns/manuscript_ns.md` (rebuilt 
 | EXP-16 PI hi | 77.4 | yes | PASS | text (V[e16_pi_hi]=77.4) |
 | EXP-16 tau2 (V-check; ED Table 16) | 230 | yes | PASS |  |
 | EXP-16 I2 | 99.9 | yes | PASS | text (V[e16_I2]=99.9) |
-| EXP-16 R2 0.82 | 0.82 | yes | PASS |  |
-| EXP-16 eta2 rate 46% | 46% | yes | PASS |  |
-| EXP-16 eta2 model 14% | 14% | yes | PASS |  |
-| EXP-16 eta2 shift 13% | 13% | yes | PASS |  |
-| EXP-16 eta2 city 10% | 10% | yes | PASS |  |
-| EXP-16 eta2 residual 18% | 18% | yes | PASS |  |
-| EXP-16 within-config draw variance 3% | 3% | yes | PASS |  |
+| EXP-16 R2 0.82 (ED Table 16) | 0.82 | yes | PASS |  |
+| EXP-16 eta2 rate 46% (ED Table 16) | 46% | yes | PASS |  |
+| EXP-16 eta2 model 14% (ED Table 16) | 14% | yes | PASS |  |
+| EXP-16 eta2 shift 13% (ED Table 16) | 13% | yes | PASS |  |
+| EXP-16 eta2 city 10% (ED Table 16) | 10% | yes | PASS |  |
+| EXP-16 eta2 residual 18% (ED Table 16) | 18% | yes | PASS |  |
+| EXP-16 within-config draw variance 3% (text or ED) | 3% | yes | PASS |  |
 | EXP-16 ties 15 all ridge | 15 | yes | PASS |  |
 | EXP-18 mean top-10 overlap | 7.8 | yes | PASS | text (V[e18_overlap]=7.8) |
 | EXP-18 match counts identical 15/15 | 15 | yes | PASS |  |
@@ -106,8 +106,8 @@ Date: 2026-12-24. Manuscript checked: `manuscript_ns/manuscript_ns.md` (rebuilt 
 | EXP-22 directional 10% | 47.6 | yes | PASS | text (V[e22_dir]=47.6) |
 | EXP-22 nonvuln 10% | 1.3 | yes | PASS | text (V[e22_nonvuln]=1.3) |
 | EXP-22 randsign 10% | 20.4 | yes | PASS | text (V[e22_randsign]=20.4) |
-| EXP-22 contrast dir-randsign | 27.2 | yes | PASS | text (V[e22_diff_rs]=27.2) |
-| EXP-22 directional > randsign 9/9 | 9 | yes | PASS |  |
+| EXP-22 contrast dir-randsign (V-check; ED Table 18) | 27.2 | yes | PASS |  |
+| EXP-22 directional > randsign 9/9 (data) | 9 | yes | PASS |  |
 | EXP-23 e23_uniform10 (uniform top 0.10) | 1,277 | yes | PASS | text (V[e23_uniform10]=1,277) |
 | EXP-23 e23_vuln10 (vulnerability top 0.10) | 1,408 | yes | PASS | text (V[e23_vuln10]=1,408) |
 | EXP-23 e23_pop10 (population top 0.10) | 1,575 | yes | PASS | text (V[e23_pop10]=1,575) |
@@ -117,10 +117,10 @@ Date: 2026-12-24. Manuscript checked: `manuscript_ns/manuscript_ns.md` (rebuilt 
 | EXP-23 residual-random diff | 23.9 | yes | PASS | text (V[e23_diff_res]=23.9) |
 | EXP-23 paired CI lo | 22.8 | yes | PASS | text (V[e23_diff_res_lo]=22.8) |
 | EXP-23 paired CI hi | 24.7 | yes | PASS | text (V[e23_diff_res_hi]=24.7) |
-| EXP-23 90/90 units positive, q<0.001 | 90 | yes | PASS |  |
+| EXP-23 90/90 units positive, q<0.001 (data) | 90 | yes | PASS |  |
 | ScienceDB checksums (md5) | 107 ok / 0 bad | yes | PASS |  |
-| abstract <=150 words | 149 | yes | PASS |  |
-| main text <=3500 words | 3498 | yes | PASS |  |
+| abstract <=150 words | 142 | yes | PASS |  |
+| main text <=3500 words | 3495 | yes | PASS |  |
 | no unresolved template placeholders | 0 | yes | PASS |  |
 | TODO placeholders = 2 (DOI, IRB) | 2 | yes | PASS | [TODO: DOI]; [TODO: IRB exemption number / institutional approval] |
 | Fig1 pdf+png exist | 2 | yes | PASS |  |
@@ -136,13 +136,25 @@ Date: 2026-12-24. Manuscript checked: `manuscript_ns/manuscript_ns.md` (rebuilt 
 | ED Table 22 present | 22 | yes | PASS |  |
 | ED Table 23 present | 23 | yes | PASS |  |
 | ED Table 24 present | 24 | yes | PASS |  |
+| ED Table 25 present | 25 | yes | PASS |  |
+| ED Table 26 present | 26 | yes | PASS |  |
+| ED Table 27 present | 27 | yes | PASS |  |
+| EXP-25 contrast range across six block/buffer variants | 23.0–39.7 | yes | PASS |  |
+| EXP-25 lowest variant (20 km + 5 km buffer) | 38.8 vs 15.9 | yes | PASS |  |
+| EXP-25 b5 reproduces EXP-6 spatialcv exactly | 0.0 | yes | PASS |  |
+| EXP-26 OOF nonvuln dropout | 3.9% | yes | PASS |  |
+| EXP-26 OOF randsign dropout | 20.0% | yes | PASS |  |
+| EXP-26 contrast dir-randsign + CI | 35.5 pp (23.9–46.9) | yes | PASS |  |
+| EXP-27 apparent validation RMSE rise | 0.150 °C | yes | PASS |  |
+| EXP-27 selection change (directional) | 6% | yes | PASS |  |
+| EXP-27 top-decile dropout directional / random | 65.1 / 13.5 | yes | PASS |  |
 | EXP-19 ensemble directional | 62.4% | yes | PASS |  |
 | EXP-19 ensemble random | 12.1% | yes | PASS |  |
 | EXP-19 ensemble contrast + CI | 50.3 pp (46.0–54.3) | yes | PASS |  |
 | EXP-19 ensemble 90/90 units positive | 90 | yes | PASS |  |
-| EXP-24 Landsat 9 LST r range | 0.88–0.89 | yes | PASS |  |
-| EXP-24 Landsat 9 NDVI r | 0.92 | yes | PASS |  |
-| EXP-24 Landsat 9 level offsets | +3.7 and +9.2 | yes | PASS |  |
+| EXP-24 Landsat 9 LST r range (ED Table 23) | 0.88-0.89 | yes | PASS |  |
+| EXP-24 Landsat 9 NDVI r (ED Table 23) | 0.92 | yes | PASS |  |
+| EXP-24 Landsat 9 level offsets (ED Table 23) | +3.7 and +9.2 | yes | PASS |  |
 | EXP-24 alignment exact (0 m) | 0 | yes | PASS |  |
 | ED Table 14 present | 14 | yes | PASS |  |
 | ED Table 15 present | 15 | yes | PASS |  |
@@ -151,10 +163,10 @@ Date: 2026-12-24. Manuscript checked: `manuscript_ns/manuscript_ns.md` (rebuilt 
 | ED Table 18 present | 18 | yes | PASS |  |
 | ED Table 19 present | 19 | yes | PASS |  |
 | ED Table 20 present | 20 | yes | PASS |  |
-| ED Table 22 archived date sensitivity | 31.2-49.1 vs 8.7-14.5 | yes | PASS |  |
+| ED Table 22 archived date sensitivity (ED check) | 31.2-49.1 vs 8.7-14.5 | yes | PASS |  |
 | ED Table 15C three-tier block | present | yes | PASS |  |
 | derived-data README (scene IDs, GHS epoch) | present | yes | PASS |  |
-| traceability report 100% (all 59 rows PASS) | 59 / 59 | yes | PASS | rows anchored to quotes / derived / count; CSV overall=PASS for all: True |
+| traceability report 100% (all 58 rows PASS) | 58 / 58 | yes | PASS | rows anchored to quotes / derived / count; CSV overall=PASS for all: True |
 | no [UNVERIFIED] in manuscript; verification record present | 0 | yes | PASS |  |
 | stale string absent: '51 coded public records' | absent | yes | PASS |  |
 | stale string absent: '51 records' | absent | yes | PASS |  |

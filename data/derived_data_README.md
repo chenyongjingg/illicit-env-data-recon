@@ -41,6 +41,6 @@ R2023A also distributes 2025 and 2030 epochs; those values are **projections** a
 | `…/_archive_sciencedb/nanjing/scene_metadata.json` | STAC query record for the Nanjing scene |
 | `…/_archive_sciencedb/nanjing/results/CHECKSUMS.txt` | MD5 checksums of the committed archive tables (107/107 verified) |
 
-## 5. Access status of the Science Data Bank record
+## 5. Access route and Science Data Bank status
 
-`10.57760/sciencedb.01dcm` resolves (HTTP 200) and is registered as findable in DataCite (publisher: Science Data Bank; creators: Yongjin Chen, Ziying Xue, Songze Zhu; version V1; one file, 1.8 MB). DataCite records the rights as **restricted access** and the landing-page payload carries no licence string. The deposit is therefore not described as open access in the manuscript; opening the record and adding a licence (e.g. CC BY 4.0) is listed in `HUMAN_TASKS.md`.
+The three-city cell tables, the build code and this derivation note are included in the Zenodo archive (primary access route; DOI `[TODO: DOI]` in the manuscript). The same tables are additionally deposited in Science Data Bank, DOI `10.57760/sciencedb.01dcm` (registered findable in DataCite on 9 December 2026; publisher Science Data Bank; creators Yongjin Chen, Ziying Xue and Songze Zhu; version V1, one file, 1.8 MB). DataCite records the rights of that record as restricted access and the landing page carries no licence string, so the manuscript cites it as a supplementary deposit recorded as restricted, while the Zenodo archive holds an identical copy of the tables and this README.

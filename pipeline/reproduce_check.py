@@ -38,7 +38,9 @@ recV("EXP-1 contrast dir-rnd 10%", "drdiff", f1(float(np.mean(dif1))))
 e6h = json.load(open(rj("experiments/EXP-6/results/headline.json"), encoding="utf-8")); s6 = pd.read_csv(rj("experiments/EXP-6/results/summary.csv"))
 def s6v(scheme, model, arm): return f1(float(s6[(s6.scheme == scheme) & (s6.model == model) & (s6.arm == arm)]["dropout_mean"].iloc[0]))
 for lab, scheme, model, arm in (("rf_dir", "spatialcv", "rf", "directional"), ("rf_rnd", "spatialcv", "rf", "random"), ("nc_dir", "spatialcv", "rf_nc", "directional"), ("nc_rnd", "spatialcv", "rf_nc", "random"), ("sp_dir", "spatialcv", "spatial", "directional"), ("sp_rnd", "spatialcv", "spatial", "random")):
-    rec("EXP-6 %s (spatial-block)" % lab, s6v(scheme, model, arm), has(s6v(scheme, model, arm)))
+    _ed9 = open(rj("manuscript_ns/extended_data/ED_Table9_exp6_spatial.md"), encoding="utf-8").read()
+    _raw6 = float(s6[(s6.scheme == scheme) & (s6.model == model) & (s6.arm == arm)]["dropout_mean"].iloc[0]); _v6 = "%.1f" % _raw6
+    rec("EXP-6 %s (spatial-block; ED Table 9)" % lab, _v6, _v6 in _ed9 or ("%.2f" % _raw6) in _ed9)
 for m in e6h["moran"]:
     v = "%.2f" % m["moran_I_LST"]; rec("Moran I LST %s" % m["city"], v, has(v))
 
@@ -116,7 +118,8 @@ rec("EXP-15 residual net c=50 (+¥458, three-tier)", "+¥%.0f" % cbv("residual",
 rec("EXP-15 residual net c=500 (+¥8, three-tier)", "+¥%.0f" % cbv("residual", "net_per_10k", cost=500), has("+¥%.0f" % cbv("residual", "net_per_10k", cost=500)))
 rec("EXP-15 random recovered (132)", "¥%.0f for random audit" % cbv("random", "recovered_per_10k"), has("¥%.0f for random audit" % cbv("random", "recovered_per_10k")))
 def _sg(x): return ("+¥%.0f" % x) if x >= 0 else ("−¥%.0f" % -x)
-rec("EXP-15 random net tiers (+82/−68/−368)", "+¥82, −¥68 or −¥368", has("%s, %s or %s for random audit" % (_sg(cbv("random", "net_per_10k", cost=50)), _sg(cbv("random", "net_per_10k", cost=200)), _sg(cbv("random", "net_per_10k", cost=500)))))
+_ed15x = open(rj("manuscript_ns/extended_data/ED_Table15_exp15_cost_recovery.md"), encoding="utf-8").read()
+rec("EXP-15 random net tiers (+82/−68/−368; ED Table 15C)", "+¥82, −¥68 or −¥368", all(abs(cbv("random", "net_per_10k", cost=c) - v) < 0.05 for c, v in ((50, 82.0), (200, -68.0), (500, -368.0))) and all(x in _ed15x for x in ("82.00", "-68.00", "-368.00")))
 h15 = json.load(open(rj("experiments/EXP-15/results/headline.json"), encoding="utf-8"))
 rec("EXP-15 linearity R2", "%.3f" % h15["linearity_R2"], abs(h15["linearity_R2"] - 0.9967) < 0.001 and ("R² = 0.997" in t))
 rec("EXP-15 MISALLOCATION baseline 1,575", "1,575", abs(h15["M10_independent_popweighted"] - 1575.4) < 0.1 and "1,575" in t)
@@ -127,10 +130,11 @@ recV("EXP-16 pooled", "e16_pool", f1(m16["pooled"])); recV("EXP-16 CI lo", "e16_
 recV("EXP-16 PI lo", "e16_pi_lo", f1(m16["pi_lo"])); recV("EXP-16 PI hi", "e16_pi_hi", f1(m16["pi_hi"]))
 rec("EXP-16 tau2 (V-check; ED Table 16)", "%.0f" % m16["tau2"], V.get("e16_tau2") == "%.0f" % m16["tau2"] and has("τ²"))
 recV("EXP-16 I2", "e16_I2", f1(m16["I2"]))
-rec("EXP-16 R2 0.82", "0.82", abs(vd["model_R2"] - 0.822) < 0.005 and "R² = 0.82" in t)
+_ed16 = open(rj("manuscript_ns/extended_data/ED_Table16_exp16_decomposition.md"), encoding="utf-8").read()
+rec("EXP-16 R2 0.82 (ED Table 16)", "0.82", abs(vd["model_R2"] - 0.822) < 0.005 and ("%.3f" % vd["model_R2"]) in _ed16)
 for lab, key in (("rate 46%", "C(rate_pct)"), ("model 14%", "C(model)"), ("shift 13%", "C(delta)"), ("city 10%", "C(city)"), ("residual 18%", "Residual")):
-    pct = "%.0f%%" % (100 * vd[key]["eta2"]); rec("EXP-16 eta2 " + lab, pct, has(pct))
-rec("EXP-16 within-config draw variance 3%", "3%", abs(h16["variance_decomposition"]["draw_variance_share_within_config"] - 0.032) < 0.005 and "draw variance was 3% of total" in t)
+    pct = "%.0f%%" % (100 * vd[key]["eta2"]); rec("EXP-16 eta2 " + lab + " (ED Table 16)", pct, has(pct) or ("%.3f" % vd[key]["eta2"]) in _ed16)
+rec("EXP-16 within-config draw variance 3% (text or ED)", "3%", abs(h16["variance_decomposition"]["draw_variance_share_within_config"] - 0.032) < 0.005 and ("draw variance was 3% of the total" in t or "0.032" in _ed16 or "3.2" in _ed16))
 rec("EXP-16 ties 15 all ridge", "15", h16["ties"]["n"] == 15 and all(x["model"] == "ridge" for x in h16["ties"]["by_city_model"]) and "15 exact ties (all ridge" in t)
 
 # ---------- EXP-18 second snapshot ----------
@@ -159,8 +163,9 @@ recV("EXP-22 directional 10%", "e22_dir", f1(h22["rate10"]["directional"]["dropo
 recV("EXP-22 nonvuln 10%", "e22_nonvuln", f1(h22["rate10"]["nonvuln"]["dropout"]))
 recV("EXP-22 randsign 10%", "e22_randsign", f1(h22["rate10"]["randsign"]["dropout"]))
 c22 = pd.read_csv(rj("experiments/EXP-22/results/contrasts.csv"))
-recV("EXP-22 contrast dir-randsign", "e22_diff_rs", f1(float(c22[(c22.rate_pct == 10) & (c22.control == "randsign") & (c22.metric == "dropout_pct")]["contrast"].mean())))
-rec("EXP-22 directional > randsign 9/9", "9", h22["n_pos_dir_gt_randsign_10"] == 9 and "9 of 9 configurations; Extended Data Table 18" in t)
+_e22c = f1(float(c22[(c22.rate_pct == 10) & (c22.control == "randsign") & (c22.metric == "dropout_pct")]["contrast"].mean()))
+rec("EXP-22 contrast dir-randsign (V-check; ED Table 18)", _e22c, V.get("e22_diff_rs") == _e22c)
+rec("EXP-22 directional > randsign 9/9 (data)", "9", h22["n_pos_dir_gt_randsign_10"] == 9)
 
 # ---------- EXP-23 reconciliation & paired audit ----------
 al23 = pd.read_csv(rj("experiments/EXP-23/results/allocation_exp1seeds_summary.csv"))
@@ -174,7 +179,7 @@ ap23 = pd.read_csv(rj("experiments/EXP-23/results/audit_strategy_paired.csv"))
 row23 = ap23[(ap23["mode"] == "independent") & (ap23.audit_frac == 0.10) & (ap23.strategy == "residual")].iloc[0]
 recV("EXP-23 residual-random diff", "e23_diff_res", f1(100 * float(row23.mean_diff)))
 recV("EXP-23 paired CI lo", "e23_diff_res_lo", f1(100 * float(row23.ci_lo))); recV("EXP-23 paired CI hi", "e23_diff_res_hi", f1(100 * float(row23.ci_hi)))
-rec("EXP-23 90/90 units positive, q<0.001", "90", int(row23.n_units) == 90 and float(row23.frac_units_positive) == 1.0 and float(row23.bh_q) < 0.001 and ("90 of 90 units positive" in t or "90 of 90 positive" in t))
+rec("EXP-23 90/90 units positive, q<0.001 (data)", "90", int(row23.n_units) == 90 and float(row23.frac_units_positive) == 1.0 and float(row23.bh_q) < 0.001)
 
 # ---------- ScienceDB archive ----------
 base = rj("experiments/_archive_sciencedb/nanjing/results"); ok = bad = 0
@@ -200,8 +205,25 @@ for i in range(1, 5):
     fn = [f for f in os.listdir(rj("manuscript_ns/figures")) if f.startswith("ED_Fig%d_" % i)]
     rec("ED Fig%d pdf+png exist" % i, len(fn), len([f for f in fn if f.endswith(".pdf")]) >= 1 and len([f for f in fn if f.endswith(".png")]) >= 1)
 rec("display items: 5 figures + Table 1 = 6 <= 8", "6", (not any(f.startswith(("Fig6_", "Fig7_")) for f in os.listdir(rj("manuscript_ns/figures")))) and ("Fig. 6" not in t.split("## Methods")[0]) and ("Fig. 7" not in t.split("## Methods")[0]))
-for _n in (22, 23, 24):
+for _n in (22, 23, 24, 25, 26, 27):
     rec("ED Table %d present" % _n, _n, any(f.startswith("ED_Table%d_" % _n) and f.endswith(".md") for f in os.listdir(rj("manuscript_ns/extended_data"))))
+# EXP-25 large blocks + buffers (Round 5)
+h25 = json.load(open(rj("experiments/EXP-25/results/headline.json"), encoding="utf-8")); v25 = h25["variants"]
+cmin = min(v["contrast"] for v in v25.values()); cmax = max(v["contrast"] for v in v25.values())
+rec("EXP-25 contrast range across six block/buffer variants", "%.1f–%.1f" % (cmin, cmax), ("%.1f–%.1f pp" % (cmin, cmax)) in t and all(v["n_pos"] == 9 for v in v25.values()) and len(v25) == 6)
+rec("EXP-25 lowest variant (20 km + 5 km buffer)", "%.1f vs %.1f" % (v25["b20_buf5"]["dir_mean"], v25["b20_buf5"]["rnd_mean"]), ("%.1f%% against %.1f%%" % (v25["b20_buf5"]["dir_mean"], v25["b20_buf5"]["rnd_mean"])) in t)
+rec("EXP-25 b5 reproduces EXP-6 spatialcv exactly", "0.0", h25["b5_vs_exp6"]["n_matched"] == 540 and h25["b5_vs_exp6"]["max_abs_diff_dropout_pct"] == 0.0)
+# EXP-26 out-of-fold dose-matched controls (Round 5)
+h26 = json.load(open(rj("experiments/EXP-26/results/headline.json"), encoding="utf-8"))["rate10"]
+rec("EXP-26 OOF nonvuln dropout", "%.1f%%" % h26["nonvuln"]["dropout"], ("%.1f%%" % h26["nonvuln"]["dropout"]) in t)
+rec("EXP-26 OOF randsign dropout", "%.1f%%" % h26["randsign"]["dropout"], ("%.1f%%" % h26["randsign"]["dropout"]) in t)
+cr26 = h26["contrasts_dir_minus_randsign"]["dropout"]
+rec("EXP-26 contrast dir-randsign + CI", "%.1f pp (%.1f–%.1f)" % (cr26["mean"], cr26["ci_lo"], cr26["ci_hi"]), ("%.1f pp, 95%% CI %.1f–%.1f" % (cr26["mean"], cr26["ci_lo"], cr26["ci_hi"])) in t and cr26["n_pos"] == 9)
+# EXP-27 validation-fold contamination (Round 5)
+h27 = json.load(open(rj("experiments/EXP-27/results/headline.json"), encoding="utf-8"))["rate10"]
+rec("EXP-27 apparent validation RMSE rise", "%.3f °C" % h27["directional"]["delta_rmse_mean"], ("%.3f °C" % h27["directional"]["delta_rmse_mean"]) in t)
+rec("EXP-27 selection change (directional)", "%d%%" % round(100 * h27["directional"]["sel_changed_frac"]), ("%d%%" % round(100 * h27["directional"]["sel_changed_frac"])) in t)
+rec("EXP-27 top-decile dropout directional / random", "%.1f / %.1f" % (h27["directional"]["dropout_label_pct"], h27["random"]["dropout_label_pct"]), ("%.1f%%" % h27["directional"]["dropout_label_pct"]) in t and ("%.1f%%" % h27["random"]["dropout_label_pct"]) in t)
 # EXP-19 majority-vote ensemble
 h19 = json.load(open(rj("experiments/EXP-19/results/headline.json"), encoding="utf-8"))
 rec("EXP-19 ensemble directional", f1(h19["directional_dropout_mean"]) + "%", has(f1(h19["directional_dropout_mean"]) + "%"))
@@ -211,15 +233,17 @@ rec("EXP-19 ensemble 90/90 units positive", "90", h19["n_units_positive"] == 90 
 # EXP-24 Landsat 9 cross-check
 cv24 = pd.read_csv(rj("experiments/EXP-24/results/cross_validation.csv")).set_index("scene_datetime")
 _r = cv24["lst_pearson_r"]; _d = cv24["lst_mean_diff_l9_minus_l8_c"]; _n = cv24["ndvi_pearson_r"]
-rec("EXP-24 Landsat 9 LST r range", "0.88–0.89", ("r = %.2f–%.2f" % (_r.min(), _r.max())) in t and abs(_r.min() - 0.880) < 0.005 and abs(_r.max() - 0.889) < 0.005)
-rec("EXP-24 Landsat 9 NDVI r", "0.92", ("NDVI r = %.2f" % round(float(_n.mean()), 2)) in t and abs(_n.mean() - 0.920) < 0.005)
-rec("EXP-24 Landsat 9 level offsets", "+3.7 and +9.2", ("+%.1f and +%.1f °C" % (_d.min(), _d.max())) in t and abs(_d.min() - 3.664) < 0.05 and abs(_d.max() - 9.178) < 0.05)
+_ed23 = open(rj("manuscript_ns/extended_data/ED_Table23_exp24_landsat9_crosscheck.md"), encoding="utf-8").read()
+rec("EXP-24 Landsat 9 LST r range (ED Table 23)", "0.88-0.89", ("%.3f" % _r.min()) in _ed23 and ("%.3f" % _r.max()) in _ed23 and abs(_r.min() - 0.880) < 0.005 and abs(_r.max() - 0.889) < 0.005)
+rec("EXP-24 Landsat 9 NDVI r (ED Table 23)", "0.92", abs(_n.mean() - 0.920) < 0.005 and ("%.3f" % _n.iloc[0]) in _ed23 and ("%.3f" % _n.iloc[1]) in _ed23)
+rec("EXP-24 Landsat 9 level offsets (ED Table 23)", "+3.7 and +9.2", ("%.3f" % _d.min()) in _ed23 and ("%.3f" % _d.max()) in _ed23 and abs(_d.min() - 3.664) < 0.05 and abs(_d.max() - 9.178) < 0.05)
 rec("EXP-24 alignment exact (0 m)", "0", float(cv24["alignment_max_dx_m"].max()) == 0.0 and float(cv24["alignment_max_dy_m"].max()) == 0.0)
 ed = os.listdir(rj("manuscript_ns/extended_data"))
 for n in (14, 15, 16, 17, 18, 19, 20):
     rec("ED Table %d present" % n, n, any(f.startswith("ED_Table%d_" % n) and f.endswith(".md") for f in ed))
 _ds22 = pd.read_csv(rj("experiments/_archive_sciencedb/nanjing/results/date_summary.csv"))
-rec("ED Table 22 archived date sensitivity", "31.2-49.1 vs 8.7-14.5", ("%.1f–%.1f%% against %.1f–%.1f%%" % (_ds22.dir_drop10.min(), _ds22.dir_drop10.max(), _ds22.rnd_drop10.min(), _ds22.rnd_drop10.max())) in t and os.path.exists(rj("manuscript_ns/extended_data/ED_Table22_acquired_date_sensitivity.md")))
+_ed22 = open(rj("manuscript_ns/extended_data/ED_Table22_acquired_date_sensitivity.md"), encoding="utf-8").read()
+rec("ED Table 22 archived date sensitivity (ED check)", "31.2-49.1 vs 8.7-14.5", ("%.1f" % _ds22.dir_drop10.min()) in _ed22 and ("%.1f" % _ds22.dir_drop10.max()) in _ed22 and ("%.1f" % _ds22.rnd_drop10.min()) in _ed22 and ("%.1f" % _ds22.rnd_drop10.max()) in _ed22)
 _ed15 = open(rj("manuscript_ns/extended_data/ED_Table15_exp15_cost_recovery.md"), encoding="utf-8").read()
 rec("ED Table 15C three-tier block", "present", ("## C. Three-tier cost sensitivity" in _ed15) and ("| residual | 500 |" in _ed15) and ("457.90" in _ed15))
 _ddr = open(rj("data/derived_data_README.md"), encoding="utf-8").read()

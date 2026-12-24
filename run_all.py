@@ -69,7 +69,13 @@ run("experiments/EXP-22/exp22_summarise.py", [])
 run("experiments/EXP-23/exp23_reconcile.py", ["--jobs", JOBS])
 heavy("experiments/EXP-19/exp19_ensemble.py", [], "experiments/EXP-19/results/draws.csv")
 heavy("experiments/EXP-24/exp24_landsat9.py", [], "experiments/EXP-24/results/cross_validation.csv")
+heavy("experiments/EXP-25/exp25_blocks.py", ["--jobs", JOBS], "experiments/EXP-25/results/draws.csv")
+run("experiments/EXP-25/exp25_summarise.py", [])
+heavy("experiments/EXP-26/exp26_oof_dose.py", [], "experiments/EXP-26/results/draws.csv")
+run("experiments/EXP-26/exp26_summarise.py", [])
+heavy("experiments/EXP-27/exp27_valcontam.py", [], "experiments/EXP-27/results/selection_and_list.csv")
+run("experiments/EXP-27/exp27_summarise.py", [])
 for rel, args in [("pipeline/ns_figures.py", []), ("pipeline/ns_figures_exp.py", []), ("pipeline/fig_supply_network.py", []), ("pipeline/fig_prisma.py", []), ("pipeline/ns_extended_data.py", []),
-                  ("pipeline/manuscript_ns_build.py", []), ("pipeline/reproduce_check.py", []), ("pipeline/traceability.py", []), ("pipeline/make_submission_package_nc.py", [])]:
+                  ("pipeline/manuscript_ns_build.py", []), ("pipeline/reproduce_check.py", []), ("pipeline/traceability.py", []), ("pipeline/citation_audit.py", []), ("pipeline/numbering_audit.py", []), ("pipeline/make_submission_package_nc.py", [])]:
     run(rel, args)
 print("\nALL DONE")

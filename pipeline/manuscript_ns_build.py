@@ -198,6 +198,33 @@ h22 = json.load(open(os.path.join(ROOT, "experiments/EXP-22/results/headline.jso
 V["e22_dir"] = "%.1f" % h22["rate10"]["directional"]["dropout"]; V["e22_nonvuln"] = "%.1f" % h22["rate10"]["nonvuln"]["dropout"]; V["e22_randsign"] = "%.1f" % h22["rate10"]["randsign"]["dropout"]
 c22 = pd.read_csv(os.path.join(ROOT, "experiments/EXP-22/results/contrasts.csv"))
 V["e22_diff_rs"] = "%.1f" % float(c22[(c22.rate_pct == 10) & (c22.control == "randsign") & (c22.metric == "dropout_pct")]["contrast"].mean())
+# EXP-26 (out-of-fold dose-matched controls)
+h26 = json.load(open(os.path.join(ROOT, "experiments/EXP-26/results/headline.json"), encoding="utf-8"))
+r26 = h26["rate10"]
+V["e26_dir"] = "%.1f" % r26["directional"]["dropout"]; V["e26_nonvuln"] = "%.1f" % r26["nonvuln"]["dropout"]; V["e26_randsign"] = "%.1f" % r26["randsign"]["dropout"]
+V["e26_diff_rs"] = "%.1f" % r26["contrasts_dir_minus_randsign"]["dropout"]["mean"]
+V["e26_diff_rs_lo"] = "%.1f" % r26["contrasts_dir_minus_randsign"]["dropout"]["ci_lo"]; V["e26_diff_rs_hi"] = "%.1f" % r26["contrasts_dir_minus_randsign"]["dropout"]["ci_hi"]
+V["e26_diff_nv"] = "%.1f" % r26["contrasts_dir_minus_nonvuln"]["dropout"]["mean"]
+V["e26_bud_rs"] = "{:,.0f}".format(r26["contrasts_dir_minus_randsign"]["budget"]["mean"]); V["e26_bud_nv"] = "{:,.0f}".format(r26["contrasts_dir_minus_nonvuln"]["budget"]["mean"])
+# EXP-25 (large blocks + buffers): contrast per variant loaded in block 25 below (file guard)
+p25 = os.path.join(ROOT, "experiments/EXP-25/results/headline.json")
+if os.path.exists(p25):
+    h25 = json.load(open(p25, encoding="utf-8"))["variants"]
+    for vk, tag in (("b10", "e25_b10"), ("b10_buf5", "e25_b10b5"), ("b20", "e25_b20"), ("b20_buf5", "e25_b20b5"), ("b5_buf2.5", "e25_b5b25")):
+        if vk in h25:
+            V[tag + "_dir"] = "%.1f" % h25[vk]["dir_mean"]; V[tag + "_rnd"] = "%.1f" % h25[vk]["rnd_mean"]; V[tag + "_diff"] = "%.1f" % h25[vk]["contrast"]
+            V[tag + "_npos"] = str(int(h25[vk]["n_pos"]))
+    V["e25_min_npos"] = str(int(min(v["n_pos"] for v in h25.values()))); V["e25_n_variants"] = str(len(h25))
+    V["e25_contrast_min"] = "%.1f" % min(v["contrast"] for v in h25.values()); V["e25_contrast_max"] = "%.1f" % max(v["contrast"] for v in h25.values())
+    V["e25_b20b5_dir"] = "%.1f" % h25["b20_buf5"]["dir_mean"]; V["e25_b5_dir"] = "%.1f" % h25["b5"]["dir_mean"]
+# EXP-27 (validation-fold contamination): loaded if present
+p27 = os.path.join(ROOT, "experiments/EXP-27/results/headline.json")
+if os.path.exists(p27):
+    h27 = json.load(open(p27, encoding="utf-8"))["rate10"]
+    for arm in ("directional", "random"):
+        V["e27_%s_dlabel" % arm] = "%.1f" % h27[arm]["dropout_label_pct"]; V["e27_%s_dfull" % arm] = "%.1f" % h27[arm]["dropout_full_pct"]
+        V["e27_%s_sel" % arm] = "%.0f" % (100 * h27[arm]["sel_changed_frac"]); V["e27_%s_drmse" % arm] = "%.3f" % h27[arm]["delta_rmse_mean"]
+        V["e27_%s_regret" % arm] = "%.3f" % h27[arm]["regret_clean_rmse"]
 # EXP-23
 al23 = pd.read_csv(os.path.join(ROOT, "experiments/EXP-23/results/allocation_exp1seeds_summary.csv"))
 def a23(top, rule): return "{:,.0f}".format(float(al23[(al23.top_frac == top) & (al23.rule == rule)]["budget_mean"].iloc[0]))
@@ -207,9 +234,9 @@ ap23 = pd.read_csv(os.path.join(ROOT, "experiments/EXP-23/results/audit_strategy
 row23 = ap23[(ap23["mode"] == "independent") & (ap23.audit_frac == 0.10) & (ap23.strategy == "residual")].iloc[0]
 V["e23_diff_res"] = "%.1f" % (100 * float(row23.mean_diff)); V["e23_diff_res_lo"] = "%.1f" % (100 * float(row23.ci_lo)); V["e23_diff_res_hi"] = "%.1f" % (100 * float(row23.ci_hi))
 
-def render(template_path):
+def render(template_path, order=None):
     text = open(template_path, encoding="utf-8").read()
-    order = []
+    order = [] if order is None else order   # Round 5: shared numbering sequence across main text and Methods
     def cite(keys):
         nums = []
         for k in keys:
@@ -229,14 +256,13 @@ def render(template_path):
     text = re.sub(r"\{\{([^{}]+)\}\}", repl, text)
     return text, order
 
-main_txt, order = render(os.path.join(NS, "manuscript_ns_template.md"))
-meth_txt, order_m = render(os.path.join(NS, "methods_template.md"))
-for k in order_m:
-    if k not in order: order.append(k)
+main_txt, order = render(os.path.join(NS, "manuscript_ns_template.md"), [])
+meth_txt, order_m = render(os.path.join(NS, "methods_template.md"), order)   # same list: Methods numbers continue the main sequence
+assert order_m is order
 refs = "\n".join("%d. %s" % (i, BIB[k]) for i, k in enumerate(order, 1))
 main_txt = main_txt.replace("{{REFS}}", refs)
 body = main_txt + "\n\n" + meth_txt
-body += "\n\n## Extended Data\n\nExtended Data Figs. 1–4 and Extended Data Tables 1–24 are provided as separate files in `manuscript_ns/extended_data/` and `submission_package_nc/`.\n"
+body += "\n\n## Extended Data\n\nExtended Data Figs. 1–4 and Extended Data Tables 1–27 are provided as separate files in `manuscript_ns/extended_data/` and `submission_package_nc/`.\n"
 open(os.path.join(NS, "manuscript_ns.md"), "w", encoding="utf-8").write(body)
 # word counts
 def wc(s):
@@ -249,3 +275,4 @@ methods = body.split("## Methods")[1]
 print("refs cited:", len(order), "| abstract words:", wc(abstract), "| main words (Intro-Limitations):", wc(main), "| methods words:", wc(methods))
 json.dump({"refs": len(order), "abstract_words": wc(abstract), "main_words": wc(main), "methods_words": wc(methods), "values": V},
           open(os.path.join(NS, "build", "build_report.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+json.dump(order, open(os.path.join(NS, "build", "reference_keys.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

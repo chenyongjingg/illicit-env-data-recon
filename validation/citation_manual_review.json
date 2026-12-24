@@ -1,0 +1,137 @@
+{
+ "main:1": {
+  "verdict": "ok",
+  "note": "urban heat island exposure data (heat-exposure grids): OK",
+  "key": "hsu2021"
+ },
+ "main:2": {
+  "verdict": "ok",
+  "note": "green gentrification (greening displacing residents): OK",
+  "key": "anguelovski2019"
+ },
+ "main:8": {
+  "verdict": "ok",
+  "note": "environmental justice: OK",
+  "key": "schlosberg2007"
+ },
+ "main:10": {
+  "verdict": "ok",
+  "note": "greenspace distribution equity: OK",
+  "key": "mears2019"
+ },
+ "main:13": {
+  "verdict": "ok",
+  "note": "ML+remote sensing urban heat island modelling (priority mapping): OK",
+  "key": "mutani2024"
+ },
+ "main:19": {
+  "verdict": "ok",
+  "note": "cyber-attack business survey (rented cyber-attack services): OK",
+  "key": "huang2018"
+ },
+ "main:21": {
+  "verdict": "ok",
+  "note": "surveillance and big data (data brokers/surveillance): OK",
+  "key": "lyon2014"
+ },
+ "main:24": {
+  "verdict": "ok",
+  "note": "BadNets backdoor/poisoning: OK (label contamination)",
+  "key": "gu2019"
+ },
+ "main:25": {
+  "verdict": "ok",
+  "note": "clean-label poisoning: OK (label contamination)",
+  "key": "shafahi2018"
+ },
+ "main:26": {
+  "verdict": "ok",
+  "note": "label-consistent backdoor: OK (label contamination)",
+  "key": "turner2019"
+ },
+ "main:33": {
+  "verdict": "ok",
+  "note": "MRV professionalism: OK (MRV literature / manipulation incentives)",
+  "key": "chung2024"
+ },
+ "main:35": {
+  "verdict": "ok",
+  "note": "common-agency third-party testing: OK (monitoring manipulation)",
+  "key": "zhang2022"
+ },
+ "main:39": {
+  "verdict": "ok",
+  "note": "third-party auditor experiment: OK (audit studies)",
+  "key": "duflo2013"
+ },
+ "main:40": {
+  "verdict": "ok",
+  "note": "principal-agent air pollution monitoring: OK (audit/verification)",
+  "key": "greenstone2022"
+ },
+ "main:44": {
+  "verdict": "ok",
+  "note": "NBS Statistical Communiqué: OK (source of ¥7.1429 exchange rate)",
+  "key": "nbs2025"
+ },
+ "main:45": {
+  "verdict": "ok",
+  "note": "Guangdong 2026 third batch: OK (Shenzhen and Zhongshan case)",
+  "key": "gd2026b3"
+ },
+ "main:46": {
+  "verdict": "ok",
+  "note": "MEE 18th batch: OK (Xiamen case; Hebei Congrui case)",
+  "key": "mee2024b18"
+ },
+ "main:47": {
+  "verdict": "ok",
+  "note": "Xinhua Daily/Jiangsu news on Nanjing case: OK",
+  "key": "jschina2025"
+ },
+ "main:48": {
+  "verdict": "ok",
+  "note": "Modern Express on Nanjing case: OK",
+  "key": "njxdkb2025"
+ },
+ "main:49": {
+  "verdict": "ok",
+  "note": "MEE 13th batch: OK (Guohuan case)",
+  "key": "mee2023batch13"
+ },
+ "main:50": {
+  "verdict": "ok",
+  "note": "MEE 20th batch: OK (Zhangzhou, Bengbu, Deyang, Kaifeng cases)",
+  "key": "mee2024batch20"
+ },
+ "main:55": {
+  "verdict": "ok",
+  "note": "MEE article on Fangchuang/Kena: OK (Xi'an refinement; Shanxi Fangchuang)",
+  "key": "mee2024fangchuang"
+ },
+ "main:58": {
+  "verdict": "ok",
+  "note": "Procuratorate Daily Shanghai Jiading: OK (survey of penalty documents)",
+  "key": "jcrb2026"
+ },
+ "main:60": {
+  "verdict": "ok",
+  "note": "ZeroZone dark-web intelligence: OK (claimed Chinese satellite database listing)",
+  "key": "zerozone2025"
+ },
+ "main:61": {
+  "verdict": "ok",
+  "note": "Shushi/ZeroZone monthly report: OK (Korean geospatial listing)",
+  "key": "dwcon2026"
+ },
+ "main:63": {
+  "verdict": "ok",
+  "note": "MEE 2017 notice (monitoring data falsification): OK (legal categories)",
+  "key": "xian2017"
+ },
+ "main:65": {
+  "verdict": "ok",
+  "note": "State Council regulation 820 (ecological and environmental monitoring): OK (legal categories)",
+  "key": "statecouncil820"
+ }
+}

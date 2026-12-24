@@ -1,0 +1,11 @@
+task 1/9 elapsed 7s
+task 2/9 elapsed 7s
+task 3/9 elapsed 9s
+task 4/9 elapsed 196s
+task 5/9 elapsed 301s
+task 6/9 elapsed 340s
+task 7/9 elapsed 431s
+task 8/9 elapsed 667s
+task 9/9 elapsed 740s
+wrote 540 rows; elapsed 740.2
+EXIT 0

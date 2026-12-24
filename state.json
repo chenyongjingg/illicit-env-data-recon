@@ -1,7 +1,7 @@
 {
  "project": "illicit-environmental-data-market",
  "root": "D:\\Foresets\\illicit_env_data_recon_2026-12-24",
- "updated": "2026-12-24T19:49:34+08:00",
+ "updated": "2026-12-24T20:50:06+08:00",
  "phase_status": {
   "reconnaissance": "done",
   "A_collection": "done",
@@ -172,5 +172,40 @@
   "zenodo": "no ZENODO_TOKEN in this environment -> human step (metadata refreshed)",
   "reporting_summary": "draft manuscript_ns/statements/reporting_summary_draft.md",
   "github_repo": "chenyongjingg/illicit-env-data-recon (private)"
+ },
+ "round5": {
+  "branch": "round3",
+  "baseline_tag": "pre-round5 (43e91a8)",
+  "abstract_words": 142,
+  "main_words": 3495,
+  "methods_words": 4403,
+  "main_figures": 5,
+  "ed_figs": 4,
+  "ed_tables": 27,
+  "references": 72,
+  "fixes": [
+   "Methods citation numbering 1-2 -> 71-72 (shared order across templates)",
+   "record-count wording unified: 53 = 40 base (27+2+11) + 13 new; Chinese cases 40",
+   "ED Figs renumbered by first citation (1 network,2 targeting,3 allocation,4 PRISMA); ED Tables 1-27 all cited",
+   "abstract rewritten (142 w); main compressed; Limitations merged 8 -> 6",
+   "Zenodo primary data route incl. three-city cells + derived README; ScienceDB supplementary (restricted); HUMAN_TASKS -> 2 items"
+  ],
+  "experiments": {
+   "EXP-25": "6 block/buffer variants; contrast positive 9/9 each; 23.0-39.7 pp; lowest 20km+5km buffer 38.8 vs 15.9; b5 == EXP-6 (0.0 diff)",
+   "EXP-26": "OOF dose-matched: directional 55.5, nonvuln 3.9, randsign 20.0; dir-randsign 35.5 pp (23.9-46.9; 9/9)",
+   "EXP-27": "validation-fold contamination: RMSE +0.150 C; selection change 6%; dropout_label 65.1 vs 13.5"
+  },
+  "audits": {
+   "reproduce": "168/168 PASS",
+   "traceability": "58/58 PASS (50 verbatim + 4 derived + 4 count)",
+   "citation": "72 refs; 0 uncited/out-of-range; 33/33 flags reviewed OK",
+   "numbering": "ED tables 27/27 cited; ED figs 1-4 ascending; PASS"
+  },
+  "package": "submission_package_nc/ with manuscript_NC.docx + manuscript_NC.pdf + md; ED 1-27; data_repository.zip",
+  "human_items": [
+   "Zenodo publish + backfill [TODO: DOI]",
+   "IRB number [TODO: IRB ...]"
+  ],
+  "github_repo": "chenyongjingg/illicit-env-data-recon (private; updated)"
  }
 }

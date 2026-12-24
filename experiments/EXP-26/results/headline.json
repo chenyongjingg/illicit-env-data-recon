@@ -1,0 +1,72 @@
+{
+ "protocol": "out-of-fold 5-fold random CV, 200 trees, rate 10%, delta 2 C, 30 draws; directional arm = EXP-21 (identical folds/seed); controls = EXP-26 (EXP-22 seed key)",
+ "rate10": {
+  "nonvuln": {
+   "dropout": 3.89,
+   "budget": -445.08,
+   "popdrop": 356.81
+  },
+  "randsign": {
+   "dropout": 20.04,
+   "budget": -252.92,
+   "popdrop": 2321.19
+  },
+  "directional": {
+   "dropout": 55.55,
+   "budget": 1829.37,
+   "popdrop": 5979.03
+  },
+  "random": {
+   "dropout": 12.42,
+   "budget": -25.49,
+   "popdrop": 1373.46
+  },
+  "contrasts_dir_minus_nonvuln": {
+   "dropout": {
+    "mean": 51.665,
+    "ci_lo": 34.5,
+    "ci_hi": 68.238,
+    "n_pos": 9,
+    "n_configs": 9
+   },
+   "budget": {
+    "mean": 2274.452,
+    "ci_lo": 1047.876,
+    "ci_hi": 3638.484,
+    "n_pos": 9,
+    "n_configs": 9
+   },
+   "popdrop": {
+    "mean": 5622.218,
+    "ci_lo": 2522.963,
+    "ci_hi": 8778.35,
+    "n_pos": 9,
+    "n_configs": 9
+   }
+  },
+  "contrasts_dir_minus_randsign": {
+   "dropout": {
+    "mean": 35.51,
+    "ci_lo": 23.892,
+    "ci_hi": 46.851,
+    "n_pos": 9,
+    "n_configs": 9
+   },
+   "budget": {
+    "mean": 2082.288,
+    "ci_lo": 890.997,
+    "ci_hi": 3401.669,
+    "n_pos": 9,
+    "n_configs": 9
+   },
+   "popdrop": {
+    "mean": 3657.838,
+    "ci_lo": 1784.717,
+    "ci_hi": 5588.88,
+    "n_pos": 9,
+    "n_configs": 9
+   }
+  }
+ },
+ "created_at": "2026-12-24T20:53:00+08:00"
+}
