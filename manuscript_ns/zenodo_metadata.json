@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "Pricing environmental compliance: data fraud and the integrity of climate-adaptation investment — de-identified data, code and experiment outputs (v1.0)",
+    "upload_type": "dataset",
+    "description": "<p>Public reproducibility archive for the manuscript <em>Pricing environmental compliance: data fraud and the integrity of climate-adaptation investment</em>, bound to GitHub repository chenyongjingg/illicit-env-data-recon at tag v1.0.</p><p>Contents: de-identified coded records (53 records: 40 base records, namely 27 Chinese enforcement or judicial cases, two Chinese press investigations and 11 market-index, Telegram, academic or non-China records, plus 13 new expansion cases; 14 de-duplicated expansion entries), codebooks, dual-coder arbitration decisions, layered price tables, claim-traceability registry (58/58 claims), field-tier classification, the frozen human double-coding protocol for interpretive fields, three-city 1-km cell tables with scene IDs, GHSL R2023A epoch-2020 layers and build code, archived cell-level inputs, experiments EXP-1 to EXP-27 (synthetic-city, allocation and perturbation simulations, sensitivity designs, out-of-fold dose-matched controls and validation-fold contamination), figures (5 main, 4 Extended Data), Extended Data Tables 1-27, and the one-command reproducible pipeline (reproduce_check 170/170 checks, traceability 58/58).</p><p>Raw third-party source documents are not redistributed (see NOT_REDISTRIBUTED.md); the de-identified records and all derived data are included. A supplementary copy of the three-city tables and related material is archived in the Science Data Bank under DOI 10.57760/sciencedb.01dcm (restricted access). Licence: CC BY 4.0 for data and documentation; MIT for code.</p>",
+    "creators": [
+      {"name": "Chen, Yongjin"},
+      {"name": "Xue, Ziying"},
+      {"name": "Zhu, Songze"}
+    ],
+    "keywords": [
+      "environmental data",
+      "compliance fraud",
+      "climate adaptation",
+      "adaptation finance",
+      "data integrity",
+      "adversarial poisoning",
+      "environmental governance",
+      "China"
+    ],
+    "license": "cc-by-4.0",
+    "version": "v1.0",
+    "language": "eng",
+    "related_identifiers": [
+      {"identifier": "10.57760/sciencedb.01dcm", "relation": "isSupplementedBy", "resource_type": "dataset"},
+      {"identifier": "https://github.com/chenyongjingg/illicit-env-data-recon", "relation": "isSupplementedBy", "resource_type": "software"}
+    ],
+    "notes": "Bound to GitHub release tag v1.0 of chenyongjingg/illicit-env-data-recon; the attached file illicit-env-data-recon_v1.0_zenodo.zip is byte-identical to the repository archive data_repository.zip. For a GitHub-Zenodo webhook deposit, the GitHub release itself is archived with the same metadata fields (title, creators, description, keywords, licence)."
+  }
+}

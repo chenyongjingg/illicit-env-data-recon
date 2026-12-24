@@ -1,6 +1,6 @@
 # reproduce_report.md — reproduction audit (NC revision, Round 3)
 
-Date: 2026-12-24. Manuscript checked: `manuscript_ns/manuscript_ns.md` (rebuilt from `pipeline/manuscript_ns_build.py`, 72 references, abstract 142 words, main text 3495 words, Methods 4415 words).
+Date: 2026-12-24. Manuscript checked: `manuscript_ns/manuscript_ns.md` (rebuilt from `pipeline/manuscript_ns_build.py`, 72 references, abstract 147 words, main text 3124 words, Methods 4459 words).
 
 - Checks: **170 PASS / 0 FAIL** of 170.
 
@@ -119,10 +119,10 @@ Date: 2026-12-24. Manuscript checked: `manuscript_ns/manuscript_ns.md` (rebuilt 
 | EXP-23 paired CI hi | 24.7 | yes | PASS | text (V[e23_diff_res_hi]=24.7) |
 | EXP-23 90/90 units positive, q<0.001 (data) | 90 | yes | PASS |  |
 | ScienceDB checksums (md5) | 107 ok / 0 bad | yes | PASS |  |
-| abstract <=150 words | 142 | yes | PASS |  |
-| main text <=3500 words | 3495 | yes | PASS |  |
+| abstract <=150 words | 147 | yes | PASS |  |
+| main text <=3500 words | 3124 | yes | PASS |  |
 | no unresolved template placeholders | 0 | yes | PASS |  |
-| no unresolved [TODO] placeholders | 0 | yes | PASS |  |
+| exactly one reserved [TODO: DOI] (or one backfilled Zenodo DOI), placed after the GitHub URL | [TODO: DOI] or zenodo doi | yes | PASS | [TODO: DOI] |
 | data/code availability cites the public GitHub repository (tag v1.0) | github.com/chenyongjingg/illicit-env-data-recon | yes | PASS |  |
 | ethics statement: institutional review not required (no placeholder) | Institutional review was not required | yes | PASS |  |
 | Fig1 pdf+png exist | 2 | yes | PASS |  |

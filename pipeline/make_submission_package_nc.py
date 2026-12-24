@@ -32,11 +32,16 @@ for f in ["cover_letter_nc.md", "presubmission_enquiry_nc.md", "suggested_review
     s = os.path.join(SRC, f)
     if os.path.exists(s):
         shutil.copy(s, os.path.join(PKG, f)); shutil.copy(s, os.path.join(NC, f))
-for f in ["pre_response_to_reviewers.md", "redteam_review.md", "ROUND3_SUMMARY.md", "ROUND4_SUMMARY.md", "ROUND5_SUMMARY.md", "FINAL_CHECKLIST.md"]:
+for f in ["pre_response_to_reviewers.md", "redteam_review.md", "ROUND3_SUMMARY.md", "ROUND4_SUMMARY.md", "ROUND5_SUMMARY.md", "ROUND6_SUMMARY.md", "FINAL_CHECKLIST.md", "HUMAN_TASKS.md"]:
     if os.path.exists(os.path.join(ROOT, f)):
         shutil.copy(os.path.join(ROOT, f), os.path.join(PKG, f))
 if os.path.exists(os.path.join(ROOT, "submission_package", "data_repository.zip")):
     shutil.copy(os.path.join(ROOT, "submission_package", "data_repository.zip"), os.path.join(PKG, "data_repository.zip"))
+    shutil.copy(os.path.join(ROOT, "submission_package", "data_repository.zip"), os.path.join(PKG, "illicit-env-data-recon_v1.0_zenodo.zip"))
+for f in ["ZENODO_GITHUB_RELEASE_STEPS.md", "zenodo_metadata.json", "title_options.md"]:
+    s0 = os.path.join(SRC, f)
+    if os.path.exists(s0):
+        shutil.copy(s0, os.path.join(PKG, f))
 if os.path.exists(os.path.join(SRC, "cover_letter_nc.md")):
     md2docx(os.path.join(SRC, "cover_letter_nc.md"), os.path.join(PKG, "cover_letter_nc.docx"), SRC); shutil.copy(os.path.join(PKG, "cover_letter_nc.docx"), os.path.join(NC, "cover_letter_nc.docx"))
 # manifest

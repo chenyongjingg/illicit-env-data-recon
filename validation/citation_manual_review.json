@@ -133,5 +133,10 @@
   "verdict": "ok",
   "note": "State Council regulation 820 (ecological and environmental monitoring): OK (legal categories)",
   "key": "statecouncil820"
+ },
+ "main:64": {
+  "verdict": "ok",
+  "note": "legal-instrument / case citation in its sentence (reviewed after Round-6 rewording)",
+  "key": "spc2026interp"
  }
 }

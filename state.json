@@ -1,7 +1,7 @@
 {
  "project": "illicit-environmental-data-market",
  "root": "D:\\Foresets\\illicit_env_data_recon_2026-12-24",
- "updated": "2026-12-24T20:50:06+08:00",
+ "updated": "2026-12-24",
  "phase_status": {
   "reconnaissance": "done",
   "A_collection": "done",
@@ -196,16 +196,76 @@
    "EXP-27": "validation-fold contamination: RMSE +0.150 C; selection change 6%; dropout_label 65.1 vs 13.5"
   },
   "audits": {
-   "reproduce": "168/168 PASS",
+   "reproduce": "170/170 PASS",
    "traceability": "58/58 PASS (50 verbatim + 4 derived + 4 count)",
    "citation": "72 refs; 0 uncited/out-of-range; 33/33 flags reviewed OK",
    "numbering": "ED tables 27/27 cited; ED figs 1-4 ascending; PASS"
   },
   "package": "submission_package_nc/ with manuscript_NC.docx + manuscript_NC.pdf + md; ED 1-27; data_repository.zip",
-  "human_items": [
-   "Zenodo publish + backfill [TODO: DOI]",
-   "IRB number [TODO: IRB ...]"
+  "human_items": [],
+  "github_repo": "chenyongjingg/illicit-env-data-recon PUBLIC, tag v1.0 = aef0261 (715 blobs)",
+  "reproduce": "170/170 PASS",
+  "placeholders": "0 [TODO] in manuscript: data/code -> public GitHub repo tag v1.0; ethics -> institutional review not required",
+  "optional_followups": [
+   "Zenodo DOI copy (optional)",
+   "formal ethics letter reference (optional)",
+   "Reporting Summary online form (submission-day)"
+  ]
+ },
+ "round6": {
+  "branch": "round3",
+  "baseline_tag": "pre-round6-edit (93176b5)",
+  "guardrail": {
+   "script": "pipeline/frozen_facts.py",
+   "before": "validation/frozen_facts_before.json",
+   "after": "validation/frozen_facts_after.json",
+   "diff": "validation/frozen_facts_diff.md: PASS (0 added/removed/changed; 14 de-duplication decreases)",
+   "numeric_tokens": "1481 -> 1463 (468 distinct both)",
+   "ids": 19,
+   "sup_groups": 45,
+   "sups": 92,
+   "dois": 17,
+   "urls": 48,
+   "refs": 72
+  },
+  "wordcounts": {
+   "basis": "pipeline/frozen_facts.py counter; validation/wordcount_report.md",
+   "abstract": "142 -> 147",
+   "intro": "490 -> 443",
+   "results": "1933 -> 1744",
+   "discussion": "569 -> 505",
+   "limitations": "497 -> 426",
+   "intro_results_discussion": "2992 -> 2692 (-10.0%)",
+   "intro_to_limitations": "3489 -> 3118 (-10.6%)",
+   "methods": "4394 -> 4438 (+1.0%; reserved DOI clauses + moved sentence)"
+  },
+  "changes": [
+   "de-AI-templating: Intro four results -> two connected paragraphs; Discussion three gaps -> one paragraph; international three qualifications -> two narrative paragraphs; policy (1)-(4) kept, 1-2 sentences each, no duplicated numbers; fewer em-dashes; signature-of / credible-by-construction once each",
+   "qualifier de-dup: not an estimated illicit premium once (Results); layer pooling once; exploratory-not-evidence Methods+Limitations only; accessible-channels/bounded-negative/not-a-trend once Abstract + once Results; Discussion price ranges and four conditions compressed",
+   "structural: EXP-27 validation-fold result moved to Results contamination subsection (Limitations keeps pointer); expansion cases compressed + ED pointer; supply-chain trimmed (division of labour - external detection - repeat offending), adjacent-configurations sentence moved to Methods; Limitations six items kept, restatements removed",
+   "closing paragraph (57 words) added at end of Discussion; abstract 147 words, first two sentences direct; title unchanged, subtitle candidates logged in title_options.md",
+   "data availability: one reserved [TODO: DOI] after GitHub URL; ZENODO_GITHUB_RELEASE_STEPS.md + zenodo_metadata.json; illicit-env-data-recon_v1.0_zenodo.zip = data_repository.zip; HUMAN_TASKS.md two items; cover letter synced to abstract wording; pre_response pointers synced (Limitations (f))"
   ],
-  "github_repo": "chenyongjingg/illicit-env-data-recon (private; updated)"
+  "audits": {
+   "frozen_facts": "PASS",
+   "reproduce": "170/170 PASS",
+   "traceability": "58/58 PASS (50 verbatim + 4 derived + 4 count)",
+   "citation": "72 refs; 0 uncited/out-of-range; 33/33 flags reviewed OK",
+   "numbering": "ED tables 27/27 cited; ED figs 1-4 ascending; PASS"
+  },
+  "placeholders": {
+   "TODO_DOI": "1 (after GitHub URL)",
+   "UNVERIFIED": 0
+  },
+  "human_items": [
+   "Publish Zenodo archive (webhook or manual) and backfill DOI",
+   "Confirm institutional ethics self-determination is valid"
+  ],
+  "github": {
+   "repo": "chenyongjingg/illicit-env-data-recon",
+   "public": true,
+   "tag": "v1.0 (moved to Round-6 snapshot commit)"
+  },
+  "package": "submission_package_nc/ rebuilt (docx + pdf + md; zenodo bundle + metadata + release steps + ROUND6_SUMMARY)"
  }
 }

@@ -218,12 +218,12 @@ add(id="PL-29", section="Results: price", ms="¥30.0 per vehicle in Kaifeng (7,3
     dfile="data/expansion_records.csv", dfield="amount_rmb / volume (EXP-R06)",
     calc=lambda: ("%.2f" % (exp.loc["EXP-R06"].amount_rmb / 7382), approx(exp.loc["EXP-R06"].amount_rmb / 7382, 30.0, 0.05) and "7,382" in str(exp.loc["EXP-R06"].volume)),
     doc="regulator__mee_2024_batch20", quotes=["将OBD存在故障的7382辆车代码进行替换", "没收违法所得22.146万元"])
-add(id="PL-30", section="Results: price", ms="price-layer median ¥3,000 (base three: ¥2,585)", value="¥3,000; base ¥2,585", record=None,
+add(id="PL-30", section="Results: price", ms="Medians are ¥3,000 in the price layer (base three: ¥2,585)", value="¥3,000; base ¥2,585", record=None,
     dfile="experiments/EXP-4/results/exp4_summary.json", dfield="median_price_layer; median of base price-layer unit points",
     calc=lambda: ("%.0f;%.0f" % (s4["median_price_layer"], sorted(pts[(pts.layer == "price") & (pts.source == "main")].unit_price_rmb.round(0))[1]),
                   approx(s4["median_price_layer"], 3000, 0.5) and approx(sorted(pts[(pts.layer == "price") & (pts.source == "main")].unit_price_rmb)[1], 2585, 1)),
     doc=None, quotes=[], derived_from="PL-01, PL-09, PL-14")
-add(id="PL-31", section="Results: price", ms="proceeds-layer median ¥108.5 (base: ¥3,432)", value="¥108.5; base ¥3,432", record=None,
+add(id="PL-31", section="Results: price", ms="¥108.5 in the proceeds layer (base: ¥3,432)", value="¥108.5; base ¥3,432", record=None,
     dfile="experiments/EXP-4/results/exp4_summary.json", dfield="median_proceeds_layer; base proceeds point",
     calc=lambda: ("%.1f;%.0f" % (s4["median_proceeds_layer"], float(pts[(pts.layer == "proceeds") & (pts.source == "main")].unit_price_rmb.iloc[0])),
                   approx(s4["median_proceeds_layer"], 108.5, 0.1) and approx(float(pts[(pts.layer == "proceeds") & (pts.source == "main")].unit_price_rmb.iloc[0]), 3432, 1)),

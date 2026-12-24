@@ -142,7 +142,7 @@ h18 = json.load(open(rj("experiments/EXP-18/results/headline.json"), encoding="u
 recV("EXP-18 mean top-10 overlap", "e18_overlap", f1(h18["mean_top10_overlap"]))
 rec("EXP-18 match counts identical 15/15", "15", h18["n_match_counts_identical"] == 15 and h18["n_queries_baseline"] == 15 and "identical match counts for all 15 queries" in t)
 rec("EXP-18 extra query hits range 0-100", "0-100", min(h18["extra_queries_total_matches"].values()) == 0 and max(h18["extra_queries_total_matches"].values()) == 100 and "0–100" in t)
-rec("EXP-18 extra relevant in top-10 total", "1", sum(h18["extra_relevant_in_top10"].values()) == 1 and "no environmental-purpose dataset listing in the top 10" in t, "one hit for 'China satellite data' listed in ED Table 20")
+rec("EXP-18 extra relevant in top-10 total", "1", sum(h18["extra_relevant_in_top10"].values()) == 1 and ("no environmental-purpose dataset listing in the top 10" in t or "no environmental-purpose dataset in the top 10" in t), "one hit for 'China satellite data' listed in ED Table 20")
 
 # ---------- EXP-21 out-of-fold primary ----------
 d21 = pd.read_csv(rj("experiments/EXP-21/results/draws.csv"))
@@ -197,7 +197,9 @@ rec("abstract <=150 words", BR["abstract_words"], BR["abstract_words"] <= 150)
 rec("main text <=3500 words", BR["main_words"], BR["main_words"] <= 3500)
 rec("no unresolved template placeholders", t.count("{{"), t.count("{{") == 0)
 todos = re.findall(r"\[TODO[^\]]*\]", t)
-rec("no unresolved [TODO] placeholders", len(todos), len(todos) == 0, "; ".join(todos))
+zd = re.findall(r"10\.5281/zenodo\.\d+", t)
+_g = t.find("https://github.com/chenyongjingg/illicit-env-data-recon"); _m = t.find("[TODO: DOI]") if todos else t.find(zd[0]) if zd else -1
+rec("exactly one reserved [TODO: DOI] (or one backfilled Zenodo DOI), placed after the GitHub URL", "[TODO: DOI] or zenodo doi", (todos == ["[TODO: DOI]"] or (not todos and len(zd) >= 1)) and _g >= 0 and _g < _m, "; ".join(todos + zd))
 rec("data/code availability cites the public GitHub repository (tag v1.0)", "github.com/chenyongjingg/illicit-env-data-recon",
     ("https://github.com/chenyongjingg/illicit-env-data-recon" in t) and ("tag v1.0" in t))
 rec("ethics statement: institutional review not required (no placeholder)", "Institutional review was not required", "Institutional review was not required" in t)

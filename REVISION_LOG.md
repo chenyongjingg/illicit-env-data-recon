@@ -193,3 +193,64 @@
 - cover letter 重写（~640 词）；suggested reviewers 第 5 位换 Yu Runxin（Tsinghua，RCR 2023）+ alternates 加 F. Gilardi；pre_response 追加两条（EXP-25、EXP-26）；FINAL_CHECKLIST/ROUND5_SUMMARY/submission_checklist/README/NOT_REDISTRIBUTED/statements 同步。
 - 终检：`run_all.py --jobs 8` 全通过；reproduce 168/168；traceability 58/58；citation & numbering audits 绿；`submission_package_nc/` 与 `data_repository.zip` 重建；GitHub `chenyongjingg/illicit-env-data-recon` 更新。
 - 剩余人工两项：Zenodo 发布回填 DOI；伦理编号（`HUMAN_TASKS.md`）。
+
+---
+
+# Round 6 — 投稿前最后一遍语言与结构精修（branch `round3`，基线 tag `pre-round6-edit` = `93176b5`）
+
+科学内容冻结：数字、价格、样本量、CI、p 值、实验设计、引用编号、声明一律不变；只改写句子、去重、移段、压缩。先建数字指纹后改。
+
+## Phase 0 — 护栏：数字指纹
+- 新增 `pipeline/frozen_facts.py`（before/after/diff）：从 `manuscript_ns.md` 抽取数字 token（去 `<sup>` 标签后；上标组单列）、记录 ID（RED-*/EXP-R*/CASE-*）、引用上标组与编号、DOI、URL、参考文献数与连续性、各节词数。
+- `validation/frozen_facts_before.json`（1,481 数字 token / 468 distinct、28 ID、45 上标组、92 上标、17 DOI、48 URL、72 refs）；`validation/frozen_facts_after.json`（1,463 / 468 / 28 / 45 / 92 / 17 / 48 / 72）。
+- `validation/frozen_facts_diff.md`：**PASS**——distinct 集合完全相同；无新增、删除或改动；14 个 token 的计数下降全部是去重（该 token 仍在文中别处出现）。凡会新增数字 token 的改写都被替换措辞（如 `EXP-1 (a sensitivity)`、只保留一处 `Extended Data Table 27`），而不是放宽断言。
+
+## Phase 1 — 去 AI 模板
+- Introduction：「Four results follow. First…Fourth…」清单删除，改为两段相连的叙述（"Here we quantify…" + "A multi-city, multi-model simulation then shows… Finally, we evaluate…"），至多一处显式枚举。
+- Discussion：「Three gaps… First/Second/Third」改为一段（4–6 句），三个 gap 各自与贡献配对（"Our contribution answers three gaps. …"）。
+- 国际段：「Three qualifications follow… First/Second/Third」删除，改为两段无编号叙述。
+- 政策 (1)–(4) 保留编号，每条 1–2 句；删去与 Results 重复的数字（23.6%、回收金额）。
+- 破折号插入语减少（改括号/冒号/逗号）；"the signature of" 与 "credible by construction" 各 1 次。
+
+## Phase 2 — 限定语去重
+- "not an estimated illicit premium"：仅 Results 一处。
+- "never pool the layers / layers are not pooled"：仅一处。
+- "interpretive fields are exploratory and not used as evidence in the main results"：仅 Methods 与 Limitations；Discussion 与 Results 供应链小节删除。
+- "channels accessible to our protocol / bounded negative result / not a trend"：摘要 1 次 + Results 1 次；Limitations 不重复细节（小节标题改为 "No evidence of a training-data market in accessible channels"）。
+- Discussion 价格区间与四条 scope conditions 压缩：四条保留、各一句、不重复价格数字。
+
+## Phase 3 — 结构调整
+- EXP-27 验证折结果从 Limitations (d) 移到 Results 污染小节末尾两句话；Limitations (d) 只留一句指针 `(EXP-27)`。
+- Results 价格段中的扩张案例（EXP-R11/R12/R13/R14 等）压缩为一句 + ED 指针。
+- 供应链小节（上海/临汾/西安/山西）删无关细节，保留"分工—外部检出—再犯"线索；相邻配置句（location and geospatial data；未授权获取或出口环境与气象数据；Extended Data Table 4）移入 Methods，未删除。
+- Limitations 保持六条合并项；删去对 Results 的复述（细节指回 Results）。
+
+## Phase 4 — 收尾段与摘要
+- Discussion 末尾新增收尾段（57 词）：合规记录是适应投资的供应链；环境数据完整性是适应基础设施的一部分；可迁移到碳核算、其他环境配额与跨境供应链核验。无新事实、无数字。
+- 摘要 147 词（≤150）；前两句改为更直接的问题陈述（问题 → 可证伪、可定价）；数字不变；保留 9/9、pooled 40.6 pp、四次审计检出、bounded negative。
+- 标题不变；两个副标题候选记入 `manuscript_ns/title_options.md`「Subtitle candidates (Round 6)」，仅供作者决定，未应用。
+
+## 词数（`validation/wordcount_report.md`，`pipeline/wordcount_report.py`）
+| 节 | 前 | 后 | 变化 |
+|---|---:|---:|---:|
+| Abstract (≤150) | 142 | 147 | +3.5% |
+| Introduction | 490 | 443 | −9.6% |
+| Results | 1,933 | 1,744 | −9.8% |
+| Discussion | 569 | 505 | −11.2% |
+| Limitations | 497 | 426 | −14.3% |
+| **Introduction + Results + Discussion** | **2,992** | **2,692** | **−10.0%** |
+| Introduction 至 Limitations 末 | 3,489 | 3,118 | −10.6% |
+| Methods（不计入正文） | 4,394 | 4,438 | +1.0% |
+
+## Phase 5 — 定稿与合规收尾
+- Data availability：GitHub 地址（tag v1.0）之后预留一处 `[TODO: DOI]`；同步到 `manuscript_ns/statements/data_code_availability.md`、`data/derived_data_README.md`（并重拷 `experiments/_archive_sciencedb/DERIVED_DATA_README.md`）。
+- 新增 `manuscript_ns/ZENODO_GITHUB_RELEASE_STEPS.md`（A：GitHub–Zenodo webhook + GitHub Release 附 `illicit-env-data-recon_v1.0_zenodo.zip`；B：手动上传；回填 DOI 与重跑命令）与 `manuscript_ns/zenodo_metadata.json`；`pipeline/zenodo_upload.py` 改为读取该 JSON。
+- `make_submission_package_nc.py` 拷贝 release 步骤、元数据与 `illicit-env-data-recon_v1.0_zenodo.zip`（= `data_repository.zip` 逐字节副本）；`make_repository_package.py` 纳入 `ROUND6_SUMMARY.md`。
+- `reproduce_check.py` 占位符规则：恰一处 `[TODO: DOI]` 且在 GitHub URL 之后；回填后可接受 `10.5281/zenodo.*` DOI。`citation_audit.py`/`numbering_audit.py` 报告头更新为 Round 6、ED Tables 1–27。
+- `HUMAN_TASKS.md` 最终两项：① 发布 Zenodo 归档并回填 DOI；② 确认机构伦理自判有效（无需审查；公开文件与公开数据；无人类被试；不报告个人数据）。
+- cover letter 同步新摘要措辞（数字冻结）；`pre_response_to_reviewers.md` 内容不变，只同步段落指针（国际段引文；Limitations (f)）。
+
+## 终检
+- frozen_facts diff PASS（0 增删改；14 处去重）；reproduce_check **170/170 PASS**；traceability **58/58 PASS**；citation_audit 33/33 flags reviewed OK（新增 `main:64` `spc2026interp`）；numbering_audit PASS；正文无 `[UNVERIFIED]`；`[TODO: DOI]` 恰 1 处。
+- 投稿包重建（docx + pdf + md）；`submission_package_nc/` 含 `ROUND6_SUMMARY.md`、`illicit-env-data-recon_v1.0_zenodo.zip`、`zenodo_metadata.json`、`ZENODO_GITHUB_RELEASE_STEPS.md`。
+- GitHub `chenyongjingg/illicit-env-data-recon`（public）：主分支更新到 Round-6 快照，annotated tag `v1.0` 移到新提交（投稿前；该 tag 即将由 Zenodo 归档）。

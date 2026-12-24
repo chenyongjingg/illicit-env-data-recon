@@ -40,7 +40,7 @@ Date: 2026-12-24. Companion to `redteam_review.md` (three independent reviewer c
 
 **Action.** Root cause found: EXP-1's `budget_shift_per_10k` is a **population-weighted** budget share, while EXP-10's "uniform" was a count share. EXP-23 reran EXP-10 with EXP-1 contamination draws: at 10% contamination, population-weighted ¥1,575 (matching EXP-1), uniform per-cell ¥1,277, vulnerability-weighted ¥1,408; top-5%/20% uniform ¥1,424/¥1,143. The text now reports the rule-specific numbers together and never gives a single "uniform" figure equal to ¥1,575. The Abstract says "simulation-based experiments"; Discussion says "simulation-based sensitivity analysis, not an observation" and "the compliance layer is a plausible, not an observed, entry point".
 
-**Status.** Resolved in text. The construct gap (certificates vs 1-km LST cells) is stated as an assumed mapping in Limitations (g).
+**Status.** Resolved in text. The construct gap (certificates vs 1-km LST cells) is stated as an assumed mapping in Limitations (f).
 
 ## Issue 6 — Failed-gate fields, disputed role, 21 vs 18 compliance records [R2-M1]
 
@@ -62,13 +62,13 @@ Date: 2026-12-24. Companion to `redteam_review.md` (three independent reviewer c
 
 ## Issue 9 — Detection conditions and certificate-to-cell mapping [R1-minor, R3-minor]
 
-**Action.** EXP-14b evaluates all five audit strategies and residual AUC under clustered contamination; under clustering the residual score remains the best strategy (23.6% vs 8.0% random) but yields less than under independent contamination (32.9%), while local Moran improves slightly (11.5% vs 10.0%); AUC 0.71 vs 0.81. EXP-15 converts the audit yield into net benefit with explicit cost assumptions (¥50/200/500 per record; ¥200 → net +¥308 per ¥10,000 budget at 10% coverage for residual-score audit vs −¥68 for random; at ¥500 near zero). Limitations (g) states the assumed mapping and audit parameters.
+**Action.** EXP-14b evaluates all five audit strategies and residual AUC under clustered contamination; under clustering the residual score remains the best strategy (23.6% vs 8.0% random) but yields less than under independent contamination (32.9%), while local Moran improves slightly (11.5% vs 10.0%); AUC 0.71 vs 0.81. EXP-15 converts the audit yield into net benefit with explicit cost assumptions (¥50/200/500 per record; ¥200 → net +¥308 per ¥10,000 budget at 10% coverage for residual-score audit vs −¥68 for random; at ¥500 near zero). Limitations (f) states the assumed mapping and audit parameters.
 
 **Status.** Resolved as a conditional analysis; real audit-cost data and the mapping remain to be validated.
 
 ## Issue 10 — Modular chain / four conditions / international generalisation [R2-minor]
 
-**Action.** International paragraph softened to "the direction is the same in each documented case … the five cases differ mechanistically … illustrative, not a sample"; conditions tied to the framework and cited literature; mechanism scores marked exploratory; Cummins added to the comparison (alleged violations, proposed settlement).
+**Action.** International comparison rewritten in two narrative paragraphs: "shows the same direction outside China (towards pass or under-reporting) though mechanisms differ … illustrative, not a sample"; conditions tied to the framework and cited literature; mechanism scores marked exploratory; Cummins added to the comparison (alleged violations, proposed settlement).
 
 **Status.** Resolved in wording.
 
