@@ -197,7 +197,10 @@ rec("abstract <=150 words", BR["abstract_words"], BR["abstract_words"] <= 150)
 rec("main text <=3500 words", BR["main_words"], BR["main_words"] <= 3500)
 rec("no unresolved template placeholders", t.count("{{"), t.count("{{") == 0)
 todos = re.findall(r"\[TODO[^\]]*\]", t)
-rec("TODO placeholders = 2 (DOI, IRB)", len(todos), len(todos) == 2 and any("DOI" in x for x in todos) and any("IRB" in x for x in todos), "; ".join(todos))
+rec("no unresolved [TODO] placeholders", len(todos), len(todos) == 0, "; ".join(todos))
+rec("data/code availability cites the public GitHub repository (tag v1.0)", "github.com/chenyongjingg/illicit-env-data-recon",
+    ("https://github.com/chenyongjingg/illicit-env-data-recon" in t) and ("tag v1.0" in t))
+rec("ethics statement: institutional review not required (no placeholder)", "Institutional review was not required", "Institutional review was not required" in t)
 for i in range(1, 6):
     fn = [f for f in os.listdir(rj("manuscript_ns/figures")) if f.startswith("Fig%d_" % i)]
     rec("Fig%d pdf+png exist" % i, len(fn), len([f for f in fn if f.endswith(".pdf")]) >= 1 and len([f for f in fn if f.endswith(".png")]) >= 1)

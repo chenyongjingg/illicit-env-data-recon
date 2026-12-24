@@ -6,7 +6,7 @@ Date: 2026-12-24. Manuscript: `submission_package_nc/manuscript_NC.docx` + `manu
 
 | Check | Result |
 |---|---|
-| `python pipeline/reproduce_check.py` | **168 PASS / 0 FAIL of 168** |
+| `python pipeline/reproduce_check.py` | **170 PASS / 0 FAIL of 170** |
 | `python pipeline/traceability.py` | **58 / 58 PASS (100%)** — 50 verbatim-anchored + 4 derived + 4 count rows |
 | `python pipeline/citation_audit.py` | 72 references; 0 out-of-range, 0 uncited, main first-appearance 1..72, Methods continues at 71–72, 0 duplicate DOIs, 0 abstract citations; 33 lexical flags reviewed (33/33 OK, `validation/citation_manual_review.json`) |
 | `python pipeline/numbering_audit.py` | ED Tables 1–27 exist and all 27 cited; ED Figs 1–4 exist and are cited in ascending first-appearance order; main Fig. 1–5 + Table 1; **PASS** |
@@ -22,15 +22,12 @@ Date: 2026-12-24. Manuscript: `submission_package_nc/manuscript_NC.docx` + `manu
 - **EXP-27** (exploratory validation-fold contamination): apparent validation RMSE rises by 0.150 °C; validation-selected model changes in 6% of city–draw units; refit on corrupted labels removes 65.1% (directional) vs 13.5% (random) of vulnerable cells from the top decile; ED Table 27; Limitations (d).
 - **Abstract rewritten (142 words)**: meaning first; no I², no prediction interval, no cost-tier amounts, no same-day snapshot detail, no Shenzhen detail, no single-point 55.5% claim; one heterogeneity hint ("magnitudes vary by setting").
 - **Main text compressed**: sensitivity paragraph 195 → ~125 words (details in ED 9, 11, 16, 22, 23, 26); audit paragraph trimmed (paired-test detail to ED Table 19); Limitations merged from eight to six items; policy item (2) duplicate numbers removed.
-- **Data availability**: Zenodo (`[TODO: DOI]`) is the primary route and includes the three-city 1-km cell tables, build code and `data/derived_data_README.md`; Science Data Bank `10.57760/sciencedb.01dcm` is a supplementary deposit recorded there as restricted; no sentence says public access depends on another party opening access. `HUMAN_TASKS.md` reduced to two items.
+- **Data availability**: the public GitHub repository https://github.com/chenyongjingg/illicit-env-data-recon (tag v1.0) is the primary route and includes the three-city 1-km cell tables, build code and `data/derived_data_README.md`; Science Data Bank `10.57760/sciencedb.01dcm` is cited as a supplementary deposit recorded there as restricted; no sentence says public access depends on another party opening access.
 - **Display items**: 5 main figures + Table 1 = 6; ED Figs 1–4 renumbered by first citation (1 supply network, 2 targeting/geometry, 3 allocation, 4 PRISMA; legends added for 1 and 4); ED Tables 1–27.
 
-## 3. Human items (only two; `HUMAN_TASKS.md`)
+## 3. Human items
 
-| Item | Action |
-|---|---|
-| Publish Zenodo deposit, backfill `[TODO: DOI]` | `ZENODO_TOKEN=... python pipeline/zenodo_upload.py --publish`, then replace DOI in methods_template, derived_data_README, data_code_availability; rebuild |
-| Ethics number `[TODO: IRB exemption number / institutional approval]` | institutional confirmation, replace in methods_template, rebuild |
+None blocking (`HUMAN_TASKS.md`). The two former placeholders are resolved: data/code availability cites the public GitHub repository (tag `v1.0`) and the Methods Ethics statement says institutional review was not required (publicly available documents and data; no human participants; no personal data reported). Optional follow-ups only: a Zenodo DOI copy, a formal ethics letter reference, and pasting the drafted Reporting Summary into the online form at submission.
 
 ## 4. Deliverables
 

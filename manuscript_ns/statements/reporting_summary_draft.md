@@ -18,9 +18,9 @@ Songze Zhu, People's Public Security University of China, Beijing 100038, China;
 - **Uncertainty and hypothesis tests.** Paired contrasts are reported with percentile bootstrap 95% CIs (2,000 resamples; cluster bootstrap over the nine city–model configurations for EXP-21); Wilcoxon signed-rank tests and Kruskal–Wallis tests are descriptive only; Benjamini–Hochberg q-values for multiple contrasts (EXPs 7, 8, 22, 23); DerSimonian–Laird random-effects pooling with τ², I² and 95% prediction interval (EXP-16). No P value is used to claim a main result; the main result is stated as direction consistency (9 of 9 configurations) plus the pooled estimate and its prediction interval.
 - **Blinding / randomisation.** Simulation draws use seeded pseudo-random selection; document coding used blind arbitration for interpretive fields only; no human participants were randomised or blinded.
 - **Software.** Python 3.14; scikit-learn, statsmodels, scipy, pandas, numpy, matplotlib, networkx, rasterio, pystac-client, planetary_computer. Versions and run metadata are in `requirements.txt` and `experiments/EXP-*/results/run_metadata.json` (or `results/run_metadata.json`).
-- **Data availability.** De-identified dataset, code, traceability registry (`validation/claim_traceability.csv`, 58/58) and experiment outputs: Zenodo `[TODO: DOI]`; archived cell-level inputs: Science Data Bank `10.57760/sciencedb.01dcm` (registered 2026-12-09, currently restricted access — opening is listed in `HUMAN_TASKS.md`).
-- **Code availability.** `run_all.py` rebuilds every table and figure; `pipeline/reproduce_check.py` (168/168) and `pipeline/traceability.py` (58/58) re-check reported numbers against result files and snapshot quotes.
-- **Pre-registration.** The scoping protocol is recorded in `00_protocol/protocol.md` (2026-12-24); no third-party timestamp `[TODO: OSF/Zenodo timestamp]`.
+- **Data availability.** De-identified dataset, code, traceability registry (`validation/claim_traceability.csv`, 58/58) and experiment outputs: GitHub repository https://github.com/chenyongjingg/illicit-env-data-recon (tag v1.0); archived cell-level inputs: Science Data Bank `10.57760/sciencedb.01dcm` (registered 2026-12-09, currently restricted access — opening is listed in `HUMAN_TASKS.md`).
+- **Code availability.** `run_all.py` rebuilds every table and figure; `pipeline/reproduce_check.py` (170/170) and `pipeline/traceability.py` (58/58) re-check reported numbers against result files and snapshot quotes.
+- **Pre-registration.** The scoping protocol is recorded in `00_protocol/protocol.md` (2026-12-24); no third-party timestamp is claimed.
 
 ## Use of AI
 
@@ -28,6 +28,6 @@ Claude Code (Anthropic) was used as an automated research assistant for retrieva
 
 ## Items to confirm at submission (human)
 
-- `[TODO: IRB exemption number / institutional approval]` — the study analyses public documents and public environmental data; no human participants.
+- Institutional review: not required — the study analyses publicly available documents and publicly available environmental data; no human participants; no personal data are reported.
 - Funding: National Social Science Fund of China, Youth Program (25CSH113).
 - Competing interests: none declared.

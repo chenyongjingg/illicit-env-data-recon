@@ -1,8 +1,8 @@
 # reproduce_report.md — reproduction audit (NC revision, Round 3)
 
-Date: 2026-12-24. Manuscript checked: `manuscript_ns/manuscript_ns.md` (rebuilt from `pipeline/manuscript_ns_build.py`, 72 references, abstract 142 words, main text 3495 words, Methods 4403 words).
+Date: 2026-12-24. Manuscript checked: `manuscript_ns/manuscript_ns.md` (rebuilt from `pipeline/manuscript_ns_build.py`, 72 references, abstract 142 words, main text 3495 words, Methods 4415 words).
 
-- Checks: **168 PASS / 0 FAIL** of 168.
+- Checks: **170 PASS / 0 FAIL** of 170.
 
 | Check | Expected (from result files) | Found in manuscript | Status | Note |
 |---|---|---|---|---|
@@ -122,7 +122,9 @@ Date: 2026-12-24. Manuscript checked: `manuscript_ns/manuscript_ns.md` (rebuilt 
 | abstract <=150 words | 142 | yes | PASS |  |
 | main text <=3500 words | 3495 | yes | PASS |  |
 | no unresolved template placeholders | 0 | yes | PASS |  |
-| TODO placeholders = 2 (DOI, IRB) | 2 | yes | PASS | [TODO: DOI]; [TODO: IRB exemption number / institutional approval] |
+| no unresolved [TODO] placeholders | 0 | yes | PASS |  |
+| data/code availability cites the public GitHub repository (tag v1.0) | github.com/chenyongjingg/illicit-env-data-recon | yes | PASS |  |
+| ethics statement: institutional review not required (no placeholder) | Institutional review was not required | yes | PASS |  |
 | Fig1 pdf+png exist | 2 | yes | PASS |  |
 | Fig2 pdf+png exist | 2 | yes | PASS |  |
 | Fig3 pdf+png exist | 2 | yes | PASS |  |

@@ -1,6 +1,6 @@
 # ROUND5_SUMMARY — 编辑/审稿人级终检；数据公开去阻塞；EXP-25/26/27
 
-日期：2026-12-24。分支 `round3`，基线 tag `pre-round5` = `43e91a8`。开工复现检查 156/156、可追溯 59/59 全 PASS 后修改。收尾：**reproduce_check 168/168 PASS**、**traceability 58/58（100%）**、citation audit 绿、numbering audit 绿、`run_all.py` 可一键重建。
+日期：2026-12-24。分支 `round3`，基线 tag `pre-round5` = `43e91a8`。开工复现检查 156/156、可追溯 59/59 全 PASS 后修改。收尾：**reproduce_check 170/170 PASS**、**traceability 58/58（100%）**、citation audit 绿、numbering audit 绿、`run_all.py` 可一键重建。
 
 ## 1. 修复清单（Phase 1–2）
 
@@ -31,7 +31,7 @@
 
 - 新增 `manuscript_NC.pdf`（pandoc → xelatex，Cambria + Microsoft YaHei，20 页，9 图）；`make_submission_package_nc.py` 含 PDF 构建、ROUND5_SUMMARY、manifest 自指修复。
 - cover letter 重写（~640 词，三贡献各对一个文献空位 + 为何适合 NC 跨学科读者 + 数据公开）；`suggested_reviewers_nc.md`（8 + alternates + 回避名单；第 5 位换为 Yu Runxin（Tsinghua，RCR 2023 机器学习核验）；alternates 加入 F. Gilardi）；`pre_response_to_reviewers.md` 追加两条（EXP-25 大块/buffer；EXP-26 OOF 剂量匹配）；`submission_checklist_nc.md`、`FINAL_CHECKLIST.md`、`HUMAN_TASKS.md`、`README.md`、`NOT_REDISTRIBUTED.md` 同步。
-- 终检：reproduce_check **168/168**；traceability **58/58**；citation audit 绿；numbering audit 绿；`run_all.py` 全通过（含 EXP-25/26/27）；`submission_package_nc/` 与 `data_repository.zip` 重建；GitHub `chenyongjingg/illicit-env-data-recon` 更新推送。
+- 终检：reproduce_check **170/170**；traceability **58/58**；citation audit 绿；numbering audit 绿；`run_all.py` 全通过（含 EXP-25/26/27）；`submission_package_nc/` 与 `data_repository.zip` 重建；GitHub `chenyongjingg/illicit-env-data-recon` 更新推送。
 
 ## 5. 剩余人工事项（仅两项，`HUMAN_TASKS.md`）
 
@@ -42,3 +42,9 @@
 
 - ECOSTRESS 未用（需 Earthdata 认证）；Landsat 9 交叉验证已在 Round 4 完成（ED Table 23）。EXP-19、EXP-20、EXP-24 在 Round 4 已处理（EXP-20 由归档四日期敏感性部分覆盖，ED Table 22）。
 - 人类双编码仅针对 interpretive 字段（可选，不阻塞主结果）；跨模型家族 LLM 复现无外部 API。
+
+## 7. 占位符清零（投前决定）
+
+- **DOI → GitHub 仓库**：`chenyongjingg/illicit-env-data-recon` 转为 **public** 并打 tag **`v1.0`**（Round 5 快照，含记录/代码/三城 1 km 表/派生说明/审计与复现报告）；Methods Data & Code availability、derived_data_README §5、statements、cover letter 改引 `https://github.com/chenyongjingg/illicit-env-data-recon`（tag v1.0）；Science Data Bank `10.57760/sciencedb.01dcm` 保留为补充（restricted）。
+- **IRB 占位符 → 如实声明**：Methods Ethics 改为 "Institutional review was not required: the study analyses publicly available documents and publicly available environmental data, involves no human participants and reports no personal data."（不编造任何批号）。
+- 全文 `[TODO …]` 0 处（reproduce_check 新增检查：0 TODO、GitHub URL + tag v1.0 在正文、Ethics 声明在正文）；`HUMAN_TASKS.md` 改为"无阻塞人工事项 + 可选后续"；FINAL_CHECKLIST、submission_checklist、reporting summary draft、README、NOT_REDISTRIBUTED 同步。

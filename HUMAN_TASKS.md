@@ -1,16 +1,12 @@
-# HUMAN_TASKS — two items that require a human
+# HUMAN_TASKS — status
 
-Date: 2026-12-24 (Round 5). Everything else that previously needed a human is resolved or no longer blocks the submission: the de-identified data, code, three-city derived tables and derivation notes are in the Zenodo-ready package (`submission_package_nc/data_repository.zip`, `submission_package_nc/MANIFEST_SHA256.json`), so public access no longer depends on opening the Science Data Bank record (it is cited as a supplementary deposit recorded as restricted); the Reporting Summary is drafted in `manuscript_ns/statements/reporting_summary_draft.md`; interpretive-field coding is exploratory and not needed for the main results.
+Date: 2026-12-24 (Round 5 follow-up). **No blocking human items remain.** Both former placeholders were resolved without fabricating anything:
 
-## 1. Publish the Zenodo deposit and backfill the DOI
+- **Data and code access.** The de-identified records, codebooks, layered price tables, traceability registry, three-city 1-km derived cell tables, derivation notes, all experiment code and the one-command rebuild script are openly available in the public GitHub repository https://github.com/chenyongjingg/illicit-env-data-recon (tag `v1.0`), which the manuscript now cites (Methods Data and Code availability, derived_data_README, statements). The Science Data Bank record `10.57760/sciencedb.01dcm` is cited as a supplementary deposit recorded there as restricted.
+- **Ethics.** The Methods Ethics statement now reads that institutional review was not required because the study analyses publicly available documents and publicly available environmental data, involves no human participants and reports no personal data. No approval number is claimed.
 
-1. Create a Zenodo access token with scopes `deposit:write` and `deposit:actions` (zenodo.org → Account → Applications).
-2. From the workspace root run (this creates the deposition, uploads the zip, sets the metadata and publishes):
-   `ZENODO_TOKEN=<token> python pipeline/zenodo_upload.py --publish`
-   (Without `--publish` it creates a draft and prints the record URL; review it, then publish on the Zenodo page.)
-3. The script prints the DOI and writes `submission_package_nc/zenodo_deposition.json`. Replace `[TODO: DOI]` in `manuscript_ns/methods_template.md` (Data and Code availability), `data/derived_data_README.md` (§5), and `manuscript_ns/statements/data_code_availability.md`; then rerun `python pipeline/manuscript_ns_build.py`, `python pipeline/reproduce_check.py`, `python pipeline/make_submission_package_nc.py` (the DOCX/PDF must carry the DOI).
+## Optional follow-ups (not blocking)
 
-## 2. Institutional ethics confirmation number
-
-1. Submit the ethics exemption/approval request to the institutional committee: the study analyses public documents and public satellite/population data; no human participants; no hidden-service host visited; no seller contacted (`manuscript_ns/statements/ethics_statement.md`).
-2. Replace `[TODO: IRB exemption number / institutional approval]` in `manuscript_ns/methods_template.md` (Ethics) with the number, then rerun `python pipeline/manuscript_ns_build.py`, `python pipeline/reproduce_check.py` and `python pipeline/make_submission_package_nc.py`.
+1. **Zenodo DOI (optional).** If a DOI-bearing copy is wanted later: `ZENODO_TOKEN=<token> python pipeline/zenodo_upload.py --publish`, then add the DOI as an additional sentence in the Data availability text and rebuild (`python pipeline/manuscript_ns_build.py && python pipeline/reproduce_check.py && python pipeline/make_submission_package_nc.py`).
+2. **Formal ethics letter (optional).** If the institution issues an exemption letter, its reference can be added to the Ethics sentence; nothing in the manuscript depends on it.
+3. **Reporting Summary.** The corresponding author pastes `manuscript_ns/statements/reporting_summary_draft.md` into the online Nature Communications form at submission (no data needed).
