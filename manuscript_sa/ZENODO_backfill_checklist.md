@@ -4,8 +4,8 @@ Date: 25 December 2026. State: **the Zenodo DOI does not exist yet**; the manusc
 
 ## What is ready (verified 25 December 2026)
 
-- **GitHub** `chenyongjingg/illicit-env-data-recon`, public, annotated tag **`v1.0` → commit `fb1b6fb`** (release snapshot, 25 December 2026). Tree = 993 blobs = repository manifest (991 files) + `.gitattributes` + `MANIFEST_SHA256.json`; `MANIFEST_SHA256.json` matches the git blobs 991/991 (byte-exact storage, `.gitattributes` `* -text`).
-- **Zenodo bundle** `submission_package_sa/illicit-env-data-recon_v1.0_zenodo.zip` = byte-identical copy of `submission_package/data_repository.zip` (991 files + manifest; 33.0 MB; SHA-256 in `submission_package_sa/MANIFEST_SHA256.json`). Its file list equals the GitHub tag `v1.0` tree (the only difference is the repository-side `.gitattributes`).
+- **GitHub** `chenyongjingg/illicit-env-data-recon`, public, annotated tag **`v1.0`** (annotated) (release snapshot, 25 December 2026). Tree = 998 blobs = repository manifest (996 files) + `.gitattributes` + `MANIFEST_SHA256.json`; `MANIFEST_SHA256.json` matches the git blobs 996/996 (byte-exact storage, `.gitattributes` `* -text`).
+- **Zenodo bundle** `submission_package_sa/illicit-env-data-recon_v1.0_zenodo.zip` = byte-identical copy of `submission_package/data_repository.zip` (996 files + manifest; 33.0 MB; SHA-256 in `submission_package_sa/MANIFEST_SHA256.json`). Its file list equals the GitHub tag `v1.0` tree (the only difference is the repository-side `.gitattributes`).
 - **Metadata** `submission_package_sa/zenodo_metadata_sa.json` (title, description, creators, keywords, licence CC BY 4.0, related identifiers: Science Data Bank `10.57760/sciencedb.01dcm`, GitHub repository; version v1.0).
 
 ## Steps for the human (one-off)

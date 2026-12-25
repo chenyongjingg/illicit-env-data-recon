@@ -10,7 +10,7 @@
 | Materials and Methods | after main text | present (sections: records & evidence audit; prices & comparator; city grids; contamination protocol; mapping; multi-objective/scale/equity; detection/repair/budget; robustness & software; compliance/ethics/AI) |
 | Supplementary Materials | single PDF ≤25 MB; Supplementary Text, Figs. S1–S8, Tables S1–S38, Data list | `supplementary_materials.pdf` (2.6 MB), `.docx`, `.md`; no "Extended Data" wording; Table S1–S38 headings complete |
 | Data availability | statement with repository + reserved DOI | in Acknowledgments block; GitHub tag v1.0 + `[TODO: DOI]`; ScienceDB restricted stated as secondary |
-| Acknowledgments / funding / author contributions / competing interests | present | **Funding:** National Social Science Fund of China, Youth Program (25CSH113); Author contributions; Competing interests: none; Data and materials availability (GitHub tag v1.0 updated to the release snapshot, commit fb1b6fb; `[TODO: DOI]`) |
+| Acknowledgments / funding / author contributions / competing interests | present | **Funding:** National Social Science Fund of China, Youth Program (25CSH113); Author contributions; Competing interests: none; Data and materials availability (GitHub tag v1.0 → final release snapshot; `[TODO: DOI]`) |
 | Plain-language summary | included for broad readership | `plain_language_summary.md` (+ .docx in package) |
 | Cover letter | one page | `cover_letter_sa.md` (+ .docx) |
 | Suggested reviewers | fields: environmental criminology, public governance, urban/environmental ML, data science | `suggested_reviewers_sa.md` (11 + alternates) |
