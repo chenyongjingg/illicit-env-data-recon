@@ -401,5 +401,53 @@
    "Publish Zenodo archive and backfill [TODO: DOI] (also in SA build)",
    "Confirm institutional ethics self-determination"
   ]
+ },
+ "round9": {
+  "branch": "sa-revision",
+  "guardrail_tag": "pre-sa-final-fix (73898f9)",
+  "freeze_tag": "sa-submission-v1",
+  "funding": {
+   "restored": "National Social Science Fund of China, Youth Program (25CSH113)",
+   "evidence": "30 files in earlier builds list the grant; SA Round-8 'no specific grant' was an error",
+   "updated": [
+    "SA Acknowledgments",
+    "cover letter",
+    "HUMAN_TASKS",
+    "submission_checklist_sa",
+    "SA_SUMMARY"
+   ]
+  },
+  "ai_statement": {
+   "venue": "Methods, Compliance ethics and AI use",
+   "model_identifier": "deepseek-v4-flash (session records)",
+   "version": "[TODO: model version] (HUMAN_TASKS item 3)",
+   "llm_not_authors": true
+  },
+  "ethics": "institutional review not required (institutional self-determination); public documents/data; no human participants; no personal data; no seller contacted; no .onion visited; no exemption number claimed",
+  "terms": "proceeds layer = recorded illegal gains attributed in the enforcement documents; abstract last sentence softened; (Table S37) pointer added",
+  "abstract_words": 142,
+  "main_words": 4666,
+  "methods_words": 2110,
+  "refs": 74,
+  "diff": "validation/sa_final_diff.md PASS (1270=1270 numeric tokens outside authorised text; sup groups 40=40)",
+  "checks": {
+   "sa_check": "57/57",
+   "sa_final_check": "45/45",
+   "reproduce": "170/170",
+   "traceability": "58/58",
+   "ncities": "47/47"
+  },
+  "github": {
+   "repo": "chenyongjingg/illicit-env-data-recon",
+   "tag": "v1.0 -> final release snapshot (annotated; tree 998 blobs = manifest 996 files + MANIFEST + .gitattributes)"
+  },
+  "zenodo": "no DOI yet; [TODO: DOI] kept; bundle illicit-env-data-recon_v1.0_zenodo.zip == data_repository.zip (sha ba7ce571...); remote manifest == zip manifest",
+  "package": "submission_package_sa 62 files (manifest 62 entries, 0 bad)",
+  "checklist": "SA_FINAL_CHECKLIST.md",
+  "human_items": [
+   "Zenodo publish + backfill [TODO: DOI]",
+   "Confirm institutional ethics self-determination",
+   "Confirm AI model version -> [TODO: model version]"
+  ]
  }
 }

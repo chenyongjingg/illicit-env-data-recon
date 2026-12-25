@@ -343,3 +343,37 @@
 - `pipeline/sa_check.py`：**57/57 PASS**（`validation/sa_check_report.md`、`validation/sa_claims.csv`）：新旧数字均从结果文件复算并断言在稿；引用 1..74 首现递增、74/74 被引、摘要无引用；`[TODO: DOI]` 恰 1 处且在 GitHub URL 之后；无 `{{`、无 `[UNVERIFIED]`、无「Extended Data」。
 - 冻结轨复核仍过：reproduce 170/170；traceability 58/58；ncities 47/47。`run_all.py` 追加 Round 8 段（threshold/EXP-38/39/40 + sa build/figures/supplementary/check/package）。
 - 偏差/未做：参考文献保留「et al.」作者缩写的已核验字符串（SA 全作者格式留制作阶段）；SM 表未严格按首现顺序（沿用 S1–S33 编号）；无跨法域跨领域编码样本；δ 无实测锚点；对手被动；审计成本为假设；脆弱性与模型特征（人口、NDVI）共线沿用原分析。
+
+---
+
+# Round 9 — Science Advances 定稿小修（branch `sa-revision`，护栏 tag `pre-sa-final-fix` = `73898f9`，冻结 tag `sa-submission-v1`）
+
+科学内容冻结：不新增/删除实验，不改价格、样本量、效应量、CI、p 值、城市数、案例数、图表数据与引文事实。`validation/sa_final_diff.md`：除去授权文字后，数字 token 1,270=1,270、引用上标组 40=40、DOI 19=19、URL 49=49、参考文献顺序不变；唯一新增数字 token 是授权加入的 Supplementary 指针「(Table S37)」的「37」。
+
+## 1. 基金与利益冲突（最优先）
+- 检索全部文档：**30 个文件**（`manuscript_ns/statements/funding.md`、`manuscript_ns/methods_template.md`、`manuscript_ns/manuscript_ns.md`、`manuscript_cities/statements/funding.md`、`reporting_summary_draft.md`、两份 supplementary methods、各投稿包）记录 **National Social Science Fund of China, Youth Program (国家社会科学基金青年项目), grant number 25CSH113**；只有 SA Round-8 的 Acknowledgments 误写成「no specific grant」。判定：项目属于本研究；SA §Acknowledgments 恢复 **"**Funding.** This research was supported by the National Social Science Fund of China, Youth Program (25CSH113)."**；删除错误句；cover letter Declarations 同步同一句；`HUMAN_TASKS.md`、`SA_SUMMARY.md`、`submission_checklist_sa.md` 同步。Competing interests 不变（none）。
+
+## 2. AI 使用与伦理声明
+- **Ethics**（Methods）：本研究的现有有效表述——机构自判「Institutional review was not required (institutional self-determination)：仅用公开文件与公开环境数据，无人类受试者，不报告个人数据」；补回：未创建账号、未联系卖家、未访问 .onion；仅公开索引/预览；只有监管、检察或法院认定才称 falsified，行政认定与刑事判决区分；**不虚构豁免/批准编号**。
+- **AI use**（Methods，AAAS 口径）：经 Claude Code CLI（Anthropic）的 AI 助手用于检索/筛选辅助、解释字段首轮编码（两轮+独立上下文仲裁）、文本起草/编辑、分析脚本、实验执行与结果复算；模型标识按会话记录写 `deepseek-v4-flash`，确切版本无法独立确认 ⇒ **`[TODO: model version]`**（不编造；写入 HUMAN_TASKS 第 3 项）；LLM 不是作者、作者审阅全部输出并负责；语言润色与文献检索不单列；所有图为代码生成（Fig.1 为 matplotlib 示意图，非生成式图像）。
+- 版位（SA 指南）：Acknowledgments（致谢 + **Funding** + **Author contributions** + **Competing interests** + **Data and materials availability**）在 References 之后 → Figure captions → Table 1 → Supplementary 列表；Ethics 与 AI use 在 Materials and Methods。
+
+## 3. 价格层主体表述统一
+- Introduction：「the illegal gain a beneficiary earns」→「recorded illegal gains attributed in the enforcement documents」。
+- Results：「the proceeds layer (illegal gains accruing to the beneficiary)」→「the proceeds layer (recorded illegal gains attributed in the enforcement documents)」；Methods、Fig. 2 caption 同步「recorded illegal gains」；无残留 beneficiary-earn 措辞；两层不合并；Table 1 冻结行标签保留。
+
+## 4. 小幅语言修正（仅两处）
+- 摘要末句：「can govern this supply chain only when they draw on independent data streams」→「depend on independent data streams for effective governance」（摘要 142 词 ≤150）。
+- 保留「A market unmetered is a market unpoliced」等收束句，无全篇再润色。
+- 另按任务 5 加一处 Supplementary 指针「(Table S37)」（EXP-38 合法费用对照表），使新表有正文指针。
+
+## 5. 数据、图表与 Supplementary 终检
+- **GitHub 与 Zenodo**：GitHub public `chenyongjingg/illicit-env-data-recon` tag **`v1.0`**（annotated，指向最终 release snapshot；tree 998 blobs = manifest 996 文件 + MANIFEST + `.gitattributes`；manifest 对 git blob 996/996 一致）。**此前 tag v1.0 是 Round-6 快照，不含 13 城表/OSM/EXP-28..40，与 SA Data availability 所述不符** ⇒ 重建 repository 包（含 13 城 1-km 表与 provenance、500 m 格网、OSM 设施、EXP-28..40、两版稿件；继续排除 raw 栅格/01_raw/PII/第三方收费 PDF），同步 tag v1.0 并推送。Zenodo 包 `submission_package_sa/illicit-env-data-recon_v1.0_zenodo.zip` 与 `data_repository.zip` 逐字节相同，文件集合 = GitHub tag tree（仅差 `.gitattributes`）；remote manifest == zip manifest（996 条，0 坏）。**无 Zenodo DOI**（不编造）⇒ `[TODO: DOI]` 保留在 GitHub 地址之后；回填清单 `manuscript_sa/ZENODO_backfill_checklist.md`，元数据 `manuscript_sa/zenodo_metadata_sa.json`；ScienceDB `10.57760/sciencedb.01dcm` 仅作 restricted 补充。
+- **PDF/docx 渲染**：`submission_package_sa/manuscript_sa.docx` + `.pdf`(18 页)、`supplementary_materials.pdf`(72 页)/.docx/.md 重建。`sa_final_check.py` 45/45 PASS（`validation/sa_final_check_report.md`）：¥ 66=66、°C 22=22、δ 14=14、I²、10⁻⁴、25CSH113、deepseek-v4-flash、`[TODO: DOI]`、`[TODO: model version]` 均渲染；无 `??`/U+FFFD；docx 嵌 6 图；14 PNG ≥300 dpi + 14 矢量 PDF；主文与 SM 无「Extended Data」；κ 在 SM 出现 7 次（主文无 κ）。
+- **Supplementary 编号**：Tables S1–S38 连续、Figs. S1–S8、Data S1–S10；主文/图注中的 Supplementary 指针全部解析（含 Table S37）；SM 列表之外的继承表 S5–S8、S13、S15–S18、S21–S24、S27 仅列于 SM 列表（既有状态，记录在案）。References 1..74 连续；被引 74/74；摘要 0 引用。
+
+## 6. 终检与交付
+- `sa_check.py` 57/57；`sa_final_diff.py` PASS；`sa_final_check.py` 45/45；冻结轨 `reproduce_check` 170/170、`traceability` 58/58、`ncities_check` 47/47。
+- `SA_FINAL_CHECKLIST.md`（根）逐项 PASS；投稿包 `submission_package_sa/` 重建（62 文件，manifest 自校验 0 坏，含 Zenodo 包、元数据、回填清单、HUMAN_TASKS、最终校验报告）。
+- `HUMAN_TASKS.md` 三项：① Zenodo 发布回填 `[TODO: DOI]`；② 确认机构伦理自判；③ 确认 AI 模型名称与确切版本并替换 `[TODO: model version]`。
+- 提交并打 tag `sa-submission-v1`；`nc-revision`/`nature-cities` 两轨未动；README 三轨说明保留（分支 `sa-revision`）。
