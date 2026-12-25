@@ -32,6 +32,10 @@ for dp, dns, fns in os.walk(STAGE, topdown=True):
     for fn in fns:
         if fn.endswith(".pyc") or fn.startswith("_template_pre_trim"):
             os.remove(os.path.join(dp, fn))
+# do not ship Zenodo working records inside the archive (deposition/digest files describe the archive itself)
+for _z in ["manuscript_sa/zenodo_deposition.json", "manuscript_sa/zenodo_deposition_reserved.json", "manuscript_sa/zenodo_zip_digest.json", "manuscript_sa/zenodo_v101_draft.json", "manuscript_sa/zenodo_v102_draft.json"]:
+    _p = os.path.join(STAGE, _z)
+    if os.path.exists(_p): os.remove(_p)
 # do not ship raw copyright pages, raw satellite/GHSL rasters, the third-party fee-schedule PDF or PII key
 for bad in ["data/pii", "experiments/EXP-1/results/_smoke.csv", "experiments/EXP-28/raw", "experiments/EXP-38/lyg_fee_schedule_2015.pdf"]:
     p = os.path.join(STAGE, bad)

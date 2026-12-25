@@ -1,497 +1,535 @@
 {
- "project": "illicit-environmental-data-market",
- "root": "D:\\Foresets\\illicit_env_data_recon_2026-12-24",
- "updated": "2026-12-25",
- "phase_status": {
-  "reconnaissance": "done",
-  "A_collection": "done",
-  "B_screening_dual_coding": "done (round 2 A vs B2; kappa>=0.75 on 3/10 fields -> gate NOT met; arbitration C/C2 applied; 2 disputed record-fields)",
-  "C_longitudinal": "baseline snapshot only (t0=2026-12-24); 8-week series pending",
-  "D_demand_price": "partial: case price points + one legal vendor price list; government procurement pending",
-  "E_mechanisms": "done (M4 met; reliability low -> exploratory)",
-  "F_outputs": "done: 5 figures, mechanism matrix, captions, methods, limitations, report, final_status",
-  "NS_revision": "done (Phases 1-5); human-dependent items in HUMAN_TASKS.md",
-  "NC_revision": "done (Phases 0-6); human-dependent items in HUMAN_TASKS.md"
- },
- "counts": {
-  "snapshots_raw": 103,
-  "corpus_docs": 103,
-  "screener_usable_docs": 72,
-  "screener_labeled_positive": 44,
-  "records": 40,
-  "case_files": 6,
-  "enforcement_events": 9,
-  "direct": 29,
-  "direct_multi_source": 4,
-  "disputed_record_fields": 2,
-  "figures": 5
- },
- "next_run": "weekly: python pipeline/longitudinal.py; when >=8 weekly snapshots exist, run replacement/enforcement alignment; scale Telegram channels to 50+ and add government procurement prices (Phase D)",
- "gate": "GO",
- "milestones": {
-  "M1": "PARTIAL (screener AUC 0.864 PASS; wenshu harvest 0)",
-  "M2": "PARTIAL (kappa gate FAIL 30% vs 80%; cases PASS 6/6)",
-  "M3": "PENDING (1 baseline snapshot)",
-  "M4": "PASS",
-  "M5": "PASS"
- },
- "ns_revision": {
-  "branch": "ns-revision",
-  "baseline": "e5c00a8",
-  "manuscript": "manuscript_ns/manuscript_NS.docx (+ manuscript_ns.md)",
-  "abstract_words": 141,
-  "main_words": 2925,
-  "methods_words": 2021,
-  "display_items": 6,
-  "references": 63,
-  "doi_verified": 41,
-  "experiments": {
-   "EXP-1": "3 cities x 3 models x 4 rates x 3 arms x 30 draws; 3240 rows",
-   "EXP-2": "allocation consequences; done",
-   "EXP-3": "detection; done",
-   "EXP-4": "expansion 9 new cases; done",
-   "EXP-5": "international comparison; done"
-  },
-  "headline": {
-   "drop10_directional_pct": 48.1,
-   "drop10_random_pct": 8.9,
-   "drop10_threshold_pct": 62.7,
-   "budget_shift_per_10k_directional": 1605,
-   "vuln_residents_per_100k_directional": 5309,
-   "audit_tpr_at_10pct": 8.1,
-   "audit_ppv": 98.8,
-   "residual_auc_dir_5pct": 0.87,
-   "residual_auc_dir_20pct": 0.57
-  },
-  "human_tasks": "HUMAN_TASKS.md",
-  "submission_package": "submission_package/",
-  "repo_zip": "submission_package/data_repository.zip"
- },
- "nc_revision": {
-  "branch": "nc-revision",
-  "baseline": "d3d8b2f",
-  "manuscript": "submission_package_nc/manuscript_NC.docx",
-  "abstract_words": 147,
-  "main_words": 3259,
-  "methods_words": 3088,
-  "display_items": 6,
-  "references": 66,
-  "doi_verified": 41,
-  "experiments": {
-   "EXP-1": "rerun deterministic: 47.6% vs 8.9%",
-   "EXP-2": "¥1,575; 5,320",
-   "EXP-6": "spatial robust: 21/21; rf 52.4 vs 15.8",
-   "EXP-7": "216 contrasts: 201 pos, 15 ties, 0 neg; 197 BH sig",
-   "EXP-8": "residual audit 32.9% vs 8.0% @10% coverage; PPV 99.8%",
-   "EXP-9": "proxy decay 3.0→48.8%; feature 38.7%",
-   "EXP-10": "uniform 1,378/1,283/1,152; pop 1,650; vuln 1,427",
-   "EXP-11": "+2 batches/+2 cases: 51 records, 11 expansion",
-   "EXP-12": "Fleiss κ 0.31–0.93 (4 prompt variants, same family)",
-   "EXP-13": "+Cummins"
-  },
-  "reproduce_audit": "PASS 54/54 (reproduce_report.md)",
-  "package": "submission_package_nc/ (59 files + zip)",
-  "todos": [
-   "[TODO: DOI]",
-   "[TODO: IRB exemption number / institutional approval]"
-  ]
- },
- "round3": {
-  "branch": "round3",
-  "baseline_tag": "pre-round3 (a7117e9)",
-  "manuscript": "submission_package_nc/manuscript_NC.docx",
-  "abstract_words": 144,
-  "main_words": 3484,
-  "methods_words": 3919,
-  "display_items": 8,
-  "figures": 7,
-  "ed_tables": 20,
-  "ed_figs": 2,
-  "references": 63,
-  "records_total": 53,
-  "expansion_entries": 14,
-  "new_cases": 13,
-  "quotes_verified": "14/14",
-  "primary_analysis": "EXP-21 out-of-fold: 55.5% vs 12.4% (random), 59.5% threshold; diff 43.1 pp (29.6-56.2); 9/9",
-  "experiments": {
-   "EXP-14": "clustered 51.8% vs 12.4%; budget 1,834; detection residual 23.6% vs 8.0%; AUC 0.71 vs 0.81",
-   "EXP-15": "assumed costs 50/200/500; c=200 10%: residual recovered 508, net +308, 25,396 per 10k audit budget; random 132, -68",
-   "EXP-16": "R2 0.822; rate 46%, model 14%, delta 13%, city 10%, residual 18%; DL pooled 40.6 pp (30.6-50.5), tau2 230, I2 99.9%, PI 3.7-77.4; 15 ties ridge",
-   "EXP-17": "+7 docs, +14 entries, +13 cases -> 53 records; <70 so descriptive only",
-   "EXP-18": "second snapshot: 15/15 identical counts, top-10 overlap 7.8/10; 8 extra queries 0-100 hits, 0 env-purpose in top-10",
-   "EXP-21": "OOF primary 3,240 rows, 200 trees, 1,980 s",
-   "EXP-22": "dose-matched: nonvuln 1.3%, randsign 20.4% vs directional 47.6%; diff 27.2 pp; 9/9",
-   "EXP-23": "population 1,575 vs uniform 1,277 vs vulnerability 1,408; audit residual-random +23.9 pp (22.8-24.7), 90/90, q<0.001"
-  },
-  "redteam": "redteam_review.md (11 issues); pre_response_to_reviewers.md",
-  "reproduce_audit": "PASS 135/135 (reproduce_report.md)",
-  "package": "submission_package_nc/",
-  "not_done": [
-   "EXP-19 ensemble ranking sensitivity (optional)",
-   "EXP-20 multi-date LST (optional; not attempted)",
-   "human double coding",
-   "IRB number",
-   "Zenodo publish",
-   "Reporting Summary",
-   "cross-family LLM replication (no API)"
-  ],
-  "todos": [
-   "[TODO: DOI]",
-   "[TODO: IRB exemption number / institutional approval]"
-  ]
- },
- "round4": {
-  "branch": "round3",
-  "baseline": "2a701df",
-  "abstract_words": 149,
-  "main_words": 3498,
-  "methods_words": 4289,
-  "display_items": 6,
-  "main_figures": 5,
-  "ed_figs": 4,
-  "ed_tables": 24,
-  "references": 72,
-  "doi_verified_cited": 38,
-  "traceability": "59/59 PASS (51 verbatim, 4 derived, 4 count; validation/traceability_report.md)",
-  "reproduce_audit": "PASS 156/156 (reproduce_report.md)",
-  "run_all": "EXIT 0 (logs/run_all_round4.log)",
-  "package": "submission_package_nc/ (89 files); data_repository.zip 636 files 15.9 MB",
-  "scienceDB": "10.57760/sciencedb.01dcm findable 2026-12-09, restricted access -> HUMAN_TASKS",
-  "unverified_attribution": "Chichifoi et al. = arXiv:2512.13207 (not Sci Rep)",
-  "not_done": [
-   "Landsat 9/ECOSTRESS cross-validation (missing packages/Earthdata auth); archived four-date check used (ED Table 22)",
-   "EXP-19/EXP-20",
-   "human double coding",
-   "IRB",
-   "Zenodo DOI",
-   "Reporting Summary",
-   "ScienceDB open access"
-  ],
-  "exp19": "majority-vote ensemble (in-sample): 62.4% vs 12.1%; contrast 50.3 pp (46.0-54.3); 90/90",
-  "exp24": "Landsat 9 Nanjing: LST r 0.880 (2022-08-12)/0.889 (2022-07-11); NDVI r 0.92; offsets +9.18/+3.66 C; align 0 m",
-  "zenodo": "no ZENODO_TOKEN in this environment -> human step (metadata refreshed)",
-  "reporting_summary": "draft manuscript_ns/statements/reporting_summary_draft.md",
-  "github_repo": "chenyongjingg/illicit-env-data-recon (private)"
- },
- "round5": {
-  "branch": "round3",
-  "baseline_tag": "pre-round5 (43e91a8)",
-  "abstract_words": 142,
-  "main_words": 3495,
-  "methods_words": 4403,
-  "main_figures": 5,
-  "ed_figs": 4,
-  "ed_tables": 27,
-  "references": 72,
-  "fixes": [
-   "Methods citation numbering 1-2 -> 71-72 (shared order across templates)",
-   "record-count wording unified: 53 = 40 base (27+2+11) + 13 new; Chinese cases 40",
-   "ED Figs renumbered by first citation (1 network,2 targeting,3 allocation,4 PRISMA); ED Tables 1-27 all cited",
-   "abstract rewritten (142 w); main compressed; Limitations merged 8 -> 6",
-   "Zenodo primary data route incl. three-city cells + derived README; ScienceDB supplementary (restricted); HUMAN_TASKS -> 2 items"
-  ],
-  "experiments": {
-   "EXP-25": "6 block/buffer variants; contrast positive 9/9 each; 23.0-39.7 pp; lowest 20km+5km buffer 38.8 vs 15.9; b5 == EXP-6 (0.0 diff)",
-   "EXP-26": "OOF dose-matched: directional 55.5, nonvuln 3.9, randsign 20.0; dir-randsign 35.5 pp (23.9-46.9; 9/9)",
-   "EXP-27": "validation-fold contamination: RMSE +0.150 C; selection change 6%; dropout_label 65.1 vs 13.5"
-  },
-  "audits": {
-   "reproduce": "170/170 PASS",
-   "traceability": "58/58 PASS (50 verbatim + 4 derived + 4 count)",
-   "citation": "72 refs; 0 uncited/out-of-range; 33/33 flags reviewed OK",
-   "numbering": "ED tables 27/27 cited; ED figs 1-4 ascending; PASS"
-  },
-  "package": "submission_package_nc/ with manuscript_NC.docx + manuscript_NC.pdf + md; ED 1-27; data_repository.zip",
-  "human_items": [],
-  "github_repo": "chenyongjingg/illicit-env-data-recon PUBLIC, tag v1.0 = aef0261 (715 blobs)",
-  "reproduce": "170/170 PASS",
-  "placeholders": "0 [TODO] in manuscript: data/code -> public GitHub repo tag v1.0; ethics -> institutional review not required",
-  "optional_followups": [
-   "Zenodo DOI copy (optional)",
-   "formal ethics letter reference (optional)",
-   "Reporting Summary online form (submission-day)"
-  ]
- },
- "round6": {
-  "branch": "round3",
-  "baseline_tag": "pre-round6-edit (93176b5)",
-  "guardrail": {
-   "script": "pipeline/frozen_facts.py",
-   "before": "validation/frozen_facts_before.json",
-   "after": "validation/frozen_facts_after.json",
-   "diff": "validation/frozen_facts_diff.md: PASS (0 added/removed/changed; 14 de-duplication decreases)",
-   "numeric_tokens": "1481 -> 1463 (468 distinct both)",
-   "ids": 19,
-   "sup_groups": 45,
-   "sups": 92,
-   "dois": 17,
-   "urls": 48,
-   "refs": 72
-  },
-  "wordcounts": {
-   "basis": "pipeline/frozen_facts.py counter; validation/wordcount_report.md",
-   "abstract": "142 -> 147",
-   "intro": "490 -> 443",
-   "results": "1933 -> 1744",
-   "discussion": "569 -> 505",
-   "limitations": "497 -> 426",
-   "intro_results_discussion": "2992 -> 2692 (-10.0%)",
-   "intro_to_limitations": "3489 -> 3118 (-10.6%)",
-   "methods": "4394 -> 4438 (+1.0%; reserved DOI clauses + moved sentence)"
-  },
-  "changes": [
-   "de-AI-templating: Intro four results -> two connected paragraphs; Discussion three gaps -> one paragraph; international three qualifications -> two narrative paragraphs; policy (1)-(4) kept, 1-2 sentences each, no duplicated numbers; fewer em-dashes; signature-of / credible-by-construction once each",
-   "qualifier de-dup: not an estimated illicit premium once (Results); layer pooling once; exploratory-not-evidence Methods+Limitations only; accessible-channels/bounded-negative/not-a-trend once Abstract + once Results; Discussion price ranges and four conditions compressed",
-   "structural: EXP-27 validation-fold result moved to Results contamination subsection (Limitations keeps pointer); expansion cases compressed + ED pointer; supply-chain trimmed (division of labour - external detection - repeat offending), adjacent-configurations sentence moved to Methods; Limitations six items kept, restatements removed",
-   "closing paragraph (57 words) added at end of Discussion; abstract 147 words, first two sentences direct; title unchanged, subtitle candidates logged in title_options.md",
-   "data availability: one reserved [TODO: DOI] after GitHub URL; ZENODO_GITHUB_RELEASE_STEPS.md + zenodo_metadata.json; illicit-env-data-recon_v1.0_zenodo.zip = data_repository.zip; HUMAN_TASKS.md two items; cover letter synced to abstract wording; pre_response pointers synced (Limitations (f))"
-  ],
-  "audits": {
-   "frozen_facts": "PASS",
-   "reproduce": "170/170 PASS",
-   "traceability": "58/58 PASS (50 verbatim + 4 derived + 4 count)",
-   "citation": "72 refs; 0 uncited/out-of-range; 33/33 flags reviewed OK",
-   "numbering": "ED tables 27/27 cited; ED figs 1-4 ascending; PASS"
-  },
-  "placeholders": {
-   "TODO_DOI": "1 (after GitHub URL)",
-   "UNVERIFIED": 0
-  },
-  "human_items": [
-   "Publish Zenodo archive (webhook or manual) and backfill DOI",
-   "Confirm institutional ethics self-determination is valid"
-  ],
-  "github": {
-   "repo": "chenyongjingg/illicit-env-data-recon",
-   "public": true,
-   "tag": "v1.0 -> tip commit (Round-6 snapshot b44974a + byte-exact storage .gitattributes + frozen_facts diff fix)",
-   "manifest": "729/729 match git blobs and raw GitHub files at v1.0"
-  },
-  "package": "submission_package_nc/ rebuilt (docx + pdf + md; zenodo bundle + metadata + release steps + ROUND6_SUMMARY)",
-  "fixes_at_final_check": [
-   "frozen_facts.py diff no longer opens wordcount_report.md for writing (it truncated the report); report regenerated (1,639 B); packages rebuilt"
-  ]
- },
- "round7": {
-  "branch": "nature-cities",
-  "baseline_tag": "pre-nature-cities (b5a7320)",
-  "fallback": "round3 / nc-revision untouched (frozen NC package)",
-  "target_journal": "Nature Cities (Article)",
-  "experiments": {
-   "EXP-28": {
-    "what": "13-city typology (3 original + 5 archived Chinese + 5 new: Phoenix, Delhi, Singapore, Athens, Berlin); OOF EXP-21 spec on 10 extra cities x 3 models x 4 rates x 3 arms x 30 draws (10,800 rows); EXP-7 delta x rate sweep on 5 new cities (21,600 rows)",
-    "key": "12/13 cities and 36/39 configs positive; city contrasts 18.9-59.6 pp (median 24.9); OOF random-effects pooled original 3 cities 43.0 (29.0-57.0; I2 99.8; PI -9.0-95.0); 36 non-degenerate configs 31.0 (25.9-36.1); Athens clean top decile 0/163 vulnerable cells (LST 44.3 vs 46.1); clean-top coverage uneven (Shanghai 68/304, Beijing 6/288, Singapore 7/67, Delhi RF 2/299, ridge 38, Berlin RF 56/185); sweep 253 pos/104 tie/3 neg (min -0.33), city-level 96/24/0 of 120; traits n=13 descriptive rho n_cells .51 (p.08), LST -.54 (.06), pop .45 (.12), NDVI -.28 (.36)"
-   },
-   "EXP-29": {
-    "what": "multi-objective composite (heat x pop x green deficit) 3 weight schemes; 500 m MAUP for 5 new cities",
-    "key": "composite 13/13 cities & 39/39 configs positive; median contrasts 21.4/14.1/6.2 pp; dropout medians 26.6/20.0/10.4 vs 33.0 single; lower than single in 30/32/35 of 39; MAUP 500 m Berlin 19.3, Delhi 75.0, Phoenix 31.9, Singapore 30.3 vs 1km 18.9/35.3/30.6/21.7 (medians 31.1 vs 26.1); Athens degenerate at both"
-   },
-   "EXP-30": {
-    "what": "cross-city audit budget allocation (13 cities; F 1-30%; 4 rules; costs 50/200/500)",
-    "key": "F=10% (1,385 audits): residual detects 468 (combined), 451-471 across rules vs 117-120 random; recovered 0.758M RMB (0.65-0.77M; combined +16% vs equal 652,531); 17% vulnerable pop; net at 200 positive all rules up to F=30% (combined +482k at F=10%); at 500 negative from F=20%; link: correction 19.7% recovery, cost 21,277/city at 200"
-   },
-   "EXP-34": {
-    "what": "facility->grid mapping scenarios; OSM industrial sites via Overpass (196-4,279 per city); 7 kernels",
-    "key": "rf median: 2km buffer 26.2% (ratio 0.65; dose on vulnerable 48%) MAIN; point 33.3% (0.80; nominal dose reached 3/13 cities, median 63 cells 55% m); 1km 34.8% (0.78,65%); pop diff 26.2% (0.64,50%); built diff 20.2% (0.51,38%); 5km 17.8% (0.48,37%); random-map null 10.7 vs random arm 11.0; above null 11-12/13 cities"
-   },
-   "EXP-35": {
-    "what": "residual-risk audit 10% -> repair arms (none/drop/correct/downweight/trimmed; huber gbm/ridge); RF 13 cities + gbm/ridge original 3",
-    "key": "recall mean 32% (11-53%), PPV 99.8%, 3.0 audits/caught; recovery correct 19.7% (med 20.5, 7.7-32.0), drop 19.3%, downweight 11.9%, trimmed 7.8% mean/10.0 median (8 pos,1 zero,3 neg; -36.4 to 29.7; Athens undef); bias -0.87 -> -0.56/-0.58"
-   },
-   "EXP-36": {
-    "what": "equity indices on predicted heat in kelvin: Gini, Theil (between/within), Atkinson; population quintiles",
-    "key": "Gini/Theil fall in 30/39 configs (median -1.8e-4, -1.1e-6), more than random in 31/39; densest quintile drops most (-0.68 vs -0.20 C); Q5 most-negative in 39/39"
-   },
-   "EXP-37": {
-    "what": "legitimate-fee comparator (time-boxed)",
-    "key": "2 procurement pages fetched/text-verified (unit components only); no per-report legit fee; stopped; no counterfactual; limitation retained (EXP37_NOTE.md)"
-   }
-  },
-  "corrections_vs_frozen": [
-   "OOF pooled 40.6 (in-sample EXP-7/16) mislabelled as out-of-fold in Abstract/Results -> OOF pooled 43.0 (29.0-57.0) for original 3 cities; 40.6 not reported as OOF",
-   "Methods EXP-4 stale count 11 new cases/12 entries -> 13 new cases/14 entries/7 documents",
-   "Limitations (c) one-jurisdiction contradiction fixed",
-   "clean-list denominator (clean_vuln_in_top) added",
-   "terminology 1-km cells; scene dates/platform in table; Limitations"
-  ],
-  "manuscript": {
-   "title": "Data integrity as urban adaptation infrastructure: falsified compliance records and the allocation of cooling investment (120 chars; 2 shorter options logged)",
-   "abstract_words": 150,
-   "main_words": 3427,
-   "methods_words": 1626,
-   "supp_methods_words": 4473,
-   "references": 72,
-   "main_display_items": "5 figures + Table 1 = 6",
-   "ed_tables": "1-33 (28-33 new)",
-   "figures": "Fig1 concept (new); Fig2 price+supply (old 1+2); Fig3 typology (new); Fig4 rule/mapping/scale (new); Fig5 repair/budget (new)"
-  },
-  "checks": {
-   "ncities_check": "47/47 PASS (validation/ncities_check_report.md)",
-   "frozen_reproduce": "170/170 PASS",
-   "frozen_traceability": "58/58 PASS",
-   "package": "submission_package_cities/ 112 files; docx+pdf 15 pages; manifest 112/112"
-  },
-  "open_or_deviations": [
-   "references 72 > guideline 50 (not trimmed)",
-   "title 120 chars > indexed 90-char guideline (options given)",
-   "EXP-31/32/33 not done",
-   "no legitimate-fee comparator",
-   "adaptive adversary not modelled",
-   "single scene per city (season differs; Berlin Landsat 9 2022); Singapore 400 cells; Athens zero-denominator"
-  ],
-  "human_items": [
-   "Publish Zenodo archive and backfill [TODO: DOI]",
-   "Confirm institutional ethics self-determination"
-  ],
-  "dual_track": "fallback frozen NC (pre-nature-cities; nc-revision untouched) -> small edits -> npj Urban Sustainability if Nature Cities declines at screening; do NOT submit the Nature Cities rebuild to npj US"
- },
- "round8": {
-  "branch": "sa-revision",
-  "baseline_tag": "pre-sa (a34fbdb)",
-  "target_journal": "Science Advances (Research Article)",
-  "other_tracks": "nc-revision & nature-cities untouched; three-track note in README",
-  "title": "The illicit market for environmental compliance records and its propagation into public allocation models (105 chars; short 48)",
-  "new_experiments": {
-   "EXP-39": {
-    "what": "Tier-1 evidence audit of frame + crime-script verbatim quotes (Shenzhen RED-REG-004, Nanjing RED-CRT-007, Linfen RED-CRT-001 contrast)",
-    "key": "18 compliance base records: trigger external signal 7 / inspection-campaign 8 / case-selection-other 3; repeat yes 3 / no 4 / unknown 11 (base 40: 3/9/28); expansion layer has no trigger/repeat field; 20 verbatim quotes all verified substrings"
-   },
-   "EXP-40": {
-    "what": "disclosure comparison of five non-China cases from stored snapshots",
-    "key": "quantity explicit 3/5; quantified amount 3/5; price paid for a record 0/5; China: 10 unit-price points from 10 of 31 compliance records"
-   },
-   "EXP-38": {
-    "what": "legitimate-fee comparator (one product: vehicle emission certificate)",
-    "key": "official schedule Lianyungang 2015 (连价费〔2015〕46号): 60 / <=20 / 8-12 RMB per vehicle-test; recorded Shenzhen 170 -> 2.83-21.25x; one of five fee-layer points only; no per-report legit fee for monitoring reports; no premium estimated"
-   },
-   "threshold": {
-    "what": "delta* threshold inversion of sweep draws (EXP-7 + EXP-28 sweep)",
-    "key": "contrast positive at delta=0.5 in 19/24 configs; +1 at 1.0 (Beijing ridge); never in 4 (Athens x3; Delhi gbm); mean 10.6 pp at 0.5 -> 31.7 at 3.0; 20/24 positive at delta>=1"
-   }
-  },
-  "theory": "record fraud as supply-chain crime (six-strand dialogue); 2 new Crossref-verified refs (dulleck2006 #44, short2010 #45); 74 refs <=80",
-  "manuscript": {
-   "abstract_words": 147,
-   "main_words": 4660,
-   "methods_words": 1980,
-   "refs": 74,
-   "figures_main": 6,
-   "display_items": 7,
-   "supplement": "Supplementary Text + Figs S1-S8 + Tables S1-S38 + Data S1-S10; SM pdf 2.6MB (72 pp); no 'Extended Data' wording"
-  },
-  "auto_fixes": [
-   "three continents (not four)",
-   "labels vs records terminology",
-   "abstract rebuilt (no CI stack/budget figure; n beside price range)",
-   "Fig1 Tier-1 tags; supplier concentration as hypothesis",
-   "status stated once"
-  ],
-  "checks": {
-   "sa_check": "57/57 PASS (validation/sa_check_report.md)",
-   "frozen": "reproduce 170/170; traceability 58/58; ncities 47/47"
-  },
-  "package": "submission_package_sa/ 54 files; docx+pdf 18 pp; SM pdf 72 pp; manifest 54/54",
-  "deviations": [
-   "refs keep et al. (SA full-author formatting deferred to production)",
-   "SM tables in inherited order S1-S33, not first-citation order",
-   "no cross-jurisdiction cross-domain coded sample",
-   "no empirical anchor for delta; passive adversary; audit costs assumed"
-  ],
-  "human_items": [
-   "Publish Zenodo archive and backfill [TODO: DOI] (also in SA build)",
-   "Confirm institutional ethics self-determination"
-  ]
- },
- "round9": {
-  "branch": "sa-revision",
-  "guardrail_tag": "pre-sa-final-fix (73898f9)",
-  "freeze_tag": "sa-submission-v1",
-  "funding": {
-   "restored": "National Social Science Fund of China, Youth Program (25CSH113)",
-   "evidence": "30 files in earlier builds list the grant; SA Round-8 'no specific grant' was an error",
-   "updated": [
-    "SA Acknowledgments",
-    "cover letter",
-    "HUMAN_TASKS",
-    "submission_checklist_sa",
-    "SA_SUMMARY"
-   ]
-  },
-  "ai_statement": {
-   "venue": "Methods, Compliance ethics and AI use",
-   "model_identifier": "deepseek-v4-flash (session records)",
-   "version": "[TODO: model version] (HUMAN_TASKS item 3)",
-   "llm_not_authors": true
-  },
-  "ethics": "institutional review not required (institutional self-determination); public documents/data; no human participants; no personal data; no seller contacted; no .onion visited; no exemption number claimed",
-  "terms": "proceeds layer = recorded illegal gains attributed in the enforcement documents; abstract last sentence softened; (Table S37) pointer added",
-  "abstract_words": 142,
-  "main_words": 4666,
-  "methods_words": 2110,
-  "refs": 74,
-  "diff": "validation/sa_final_diff.md PASS (1270=1270 numeric tokens outside authorised text; sup groups 40=40)",
-  "checks": {
-   "sa_check": "57/57",
-   "sa_final_check": "45/45",
-   "reproduce": "170/170",
-   "traceability": "58/58",
-   "ncities": "47/47"
-  },
-  "github": {
-   "repo": "chenyongjingg/illicit-env-data-recon",
-   "tag": "v1.0 -> final release snapshot (annotated; tree 998 blobs = manifest 996 files + MANIFEST + .gitattributes)"
-  },
-  "zenodo": "no DOI yet; [TODO: DOI] kept; bundle illicit-env-data-recon_v1.0_zenodo.zip == data_repository.zip (sha ba7ce571...); remote manifest == zip manifest",
-  "package": "submission_package_sa 62 files (manifest 62 entries, 0 bad)",
-  "checklist": "SA_FINAL_CHECKLIST.md",
-  "human_items": [
-   "Zenodo publish + backfill [TODO: DOI]",
-   "Confirm institutional ethics self-determination",
-   "Confirm AI model version -> [TODO: model version]"
-  ]
- },
- "round10": {
-  "branch": "sa-revision",
-  "submission_snapshot_commit": "d1ace13 (GitHub tag v1.0 = Zenodo archive)",
-  "declarations": "Ethics & AI use moved to Acknowledgments block; Methods 'Compliance and reproducibility' points to them; AI statement: Claude Code CLI (Anthropic), model id deepseek-v4-flash (session records), version [TODO: model version]; LLMs not authors; authors responsible; ethics: institutional self-determination, public docs/data only, no human participants/personal data, no seller contacted, no .onion; cover letter synced",
-  "zenodo": {
-   "record_id": 25627891,
-   "doi": "10.5281/zenodo.25627891",
-   "conceptdoi": "10.5281/zenodo.25627890",
-   "state": "done/published",
-   "published": "2026-12-25",
-   "file": "illicit-env-data-recon_v1.0_zenodo.zip",
-   "bytes": 33025900,
-   "md5": "68fa107847463d217cc4d7f85daa5e50",
-   "public_download_no_login": true,
-   "license": "cc-by-4.0",
-   "resolves": "302 -> https://zenodo.org/records/25627891 (200)"
-  },
-  "doi_backfill": "Data and materials availability + cover letter; [TODO: DOI] count 0",
-  "github": {
-   "tag": "v1.0 -> d1ace13 (submission snapshot; zip entries 1001 = tree 1002 blobs minus .gitattributes; content sha equal)",
-   "note": "post-release doc-only commits on main; tag v1.0 not moved"
-  },
-  "references": "74/74 verified one by one (Crossref 40; stored snapshot 26; arXiv 6; publisher PDF 1; live URL 1; 0 unverified) - validation/reference_verification_sa.md",
-  "checks": {
-   "sa_check": "57/57",
-   "sa_final_diff": "PASS",
-   "sa_final_check": "47/47",
-   "reproduce": "170/170",
-   "traceability": "58/58",
-   "ncities": "47/47"
+  "project": "illicit-environmental-data-market",
+  "root": "D:\\Foresets\\illicit_env_data_recon_2026-12-24",
+  "updated": "2026-12-25",
+  "phase_status": {
+    "reconnaissance": "done",
+    "A_collection": "done",
+    "B_screening_dual_coding": "done (round 2 A vs B2; kappa>=0.75 on 3/10 fields -> gate NOT met; arbitration C/C2 applied; 2 disputed record-fields)",
+    "C_longitudinal": "baseline snapshot only (t0=2026-12-24); 8-week series pending",
+    "D_demand_price": "partial: case price points + one legal vendor price list; government procurement pending",
+    "E_mechanisms": "done (M4 met; reliability low -> exploratory)",
+    "F_outputs": "done: 5 figures, mechanism matrix, captions, methods, limitations, report, final_status",
+    "NS_revision": "done (Phases 1-5); human-dependent items in HUMAN_TASKS.md",
+    "NC_revision": "done (Phases 0-6); human-dependent items in HUMAN_TASKS.md"
   },
   "counts": {
-   "abstract_words": 142,
-   "main_words": 4666,
-   "methods_words": 1868,
-   "refs": 74
+    "snapshots_raw": 103,
+    "corpus_docs": 103,
+    "screener_usable_docs": 72,
+    "screener_labeled_positive": 44,
+    "records": 40,
+    "case_files": 6,
+    "enforcement_events": 9,
+    "direct": 29,
+    "direct_multi_source": 4,
+    "disputed_record_fields": 2,
+    "figures": 5
   },
-  "deliverable_ready_doc": "SA_SUBMISSION_READY.md",
-  "human_items": [
-   "Confirm AI model name/exact version -> replace [TODO: model version]",
-   "Confirm institutional ethics self-determination"
-  ],
-  "tag": "sa-submission-v1 (final commit of sa-revision)"
- }
+  "next_run": "weekly: python pipeline/longitudinal.py; when >=8 weekly snapshots exist, run replacement/enforcement alignment; scale Telegram channels to 50+ and add government procurement prices (Phase D)",
+  "gate": "GO",
+  "milestones": {
+    "M1": "PARTIAL (screener AUC 0.864 PASS; wenshu harvest 0)",
+    "M2": "PARTIAL (kappa gate FAIL 30% vs 80%; cases PASS 6/6)",
+    "M3": "PENDING (1 baseline snapshot)",
+    "M4": "PASS",
+    "M5": "PASS"
+  },
+  "ns_revision": {
+    "branch": "ns-revision",
+    "baseline": "e5c00a8",
+    "manuscript": "manuscript_ns/manuscript_NS.docx (+ manuscript_ns.md)",
+    "abstract_words": 141,
+    "main_words": 2925,
+    "methods_words": 2021,
+    "display_items": 6,
+    "references": 63,
+    "doi_verified": 41,
+    "experiments": {
+      "EXP-1": "3 cities x 3 models x 4 rates x 3 arms x 30 draws; 3240 rows",
+      "EXP-2": "allocation consequences; done",
+      "EXP-3": "detection; done",
+      "EXP-4": "expansion 9 new cases; done",
+      "EXP-5": "international comparison; done"
+    },
+    "headline": {
+      "drop10_directional_pct": 48.1,
+      "drop10_random_pct": 8.9,
+      "drop10_threshold_pct": 62.7,
+      "budget_shift_per_10k_directional": 1605,
+      "vuln_residents_per_100k_directional": 5309,
+      "audit_tpr_at_10pct": 8.1,
+      "audit_ppv": 98.8,
+      "residual_auc_dir_5pct": 0.87,
+      "residual_auc_dir_20pct": 0.57
+    },
+    "human_tasks": "HUMAN_TASKS.md",
+    "submission_package": "submission_package/",
+    "repo_zip": "submission_package/data_repository.zip"
+  },
+  "nc_revision": {
+    "branch": "nc-revision",
+    "baseline": "d3d8b2f",
+    "manuscript": "submission_package_nc/manuscript_NC.docx",
+    "abstract_words": 147,
+    "main_words": 3259,
+    "methods_words": 3088,
+    "display_items": 6,
+    "references": 66,
+    "doi_verified": 41,
+    "experiments": {
+      "EXP-1": "rerun deterministic: 47.6% vs 8.9%",
+      "EXP-2": "¥1,575; 5,320",
+      "EXP-6": "spatial robust: 21/21; rf 52.4 vs 15.8",
+      "EXP-7": "216 contrasts: 201 pos, 15 ties, 0 neg; 197 BH sig",
+      "EXP-8": "residual audit 32.9% vs 8.0% @10% coverage; PPV 99.8%",
+      "EXP-9": "proxy decay 3.0→48.8%; feature 38.7%",
+      "EXP-10": "uniform 1,378/1,283/1,152; pop 1,650; vuln 1,427",
+      "EXP-11": "+2 batches/+2 cases: 51 records, 11 expansion",
+      "EXP-12": "Fleiss κ 0.31–0.93 (4 prompt variants, same family)",
+      "EXP-13": "+Cummins"
+    },
+    "reproduce_audit": "PASS 54/54 (reproduce_report.md)",
+    "package": "submission_package_nc/ (59 files + zip)",
+    "todos": [
+      "[TODO: DOI]",
+      "[TODO: IRB exemption number / institutional approval]"
+    ]
+  },
+  "round3": {
+    "branch": "round3",
+    "baseline_tag": "pre-round3 (a7117e9)",
+    "manuscript": "submission_package_nc/manuscript_NC.docx",
+    "abstract_words": 144,
+    "main_words": 3484,
+    "methods_words": 3919,
+    "display_items": 8,
+    "figures": 7,
+    "ed_tables": 20,
+    "ed_figs": 2,
+    "references": 63,
+    "records_total": 53,
+    "expansion_entries": 14,
+    "new_cases": 13,
+    "quotes_verified": "14/14",
+    "primary_analysis": "EXP-21 out-of-fold: 55.5% vs 12.4% (random), 59.5% threshold; diff 43.1 pp (29.6-56.2); 9/9",
+    "experiments": {
+      "EXP-14": "clustered 51.8% vs 12.4%; budget 1,834; detection residual 23.6% vs 8.0%; AUC 0.71 vs 0.81",
+      "EXP-15": "assumed costs 50/200/500; c=200 10%: residual recovered 508, net +308, 25,396 per 10k audit budget; random 132, -68",
+      "EXP-16": "R2 0.822; rate 46%, model 14%, delta 13%, city 10%, residual 18%; DL pooled 40.6 pp (30.6-50.5), tau2 230, I2 99.9%, PI 3.7-77.4; 15 ties ridge",
+      "EXP-17": "+7 docs, +14 entries, +13 cases -> 53 records; <70 so descriptive only",
+      "EXP-18": "second snapshot: 15/15 identical counts, top-10 overlap 7.8/10; 8 extra queries 0-100 hits, 0 env-purpose in top-10",
+      "EXP-21": "OOF primary 3,240 rows, 200 trees, 1,980 s",
+      "EXP-22": "dose-matched: nonvuln 1.3%, randsign 20.4% vs directional 47.6%; diff 27.2 pp; 9/9",
+      "EXP-23": "population 1,575 vs uniform 1,277 vs vulnerability 1,408; audit residual-random +23.9 pp (22.8-24.7), 90/90, q<0.001"
+    },
+    "redteam": "redteam_review.md (11 issues); pre_response_to_reviewers.md",
+    "reproduce_audit": "PASS 135/135 (reproduce_report.md)",
+    "package": "submission_package_nc/",
+    "not_done": [
+      "EXP-19 ensemble ranking sensitivity (optional)",
+      "EXP-20 multi-date LST (optional; not attempted)",
+      "human double coding",
+      "IRB number",
+      "Zenodo publish",
+      "Reporting Summary",
+      "cross-family LLM replication (no API)"
+    ],
+    "todos": [
+      "[TODO: DOI]",
+      "[TODO: IRB exemption number / institutional approval]"
+    ]
+  },
+  "round4": {
+    "branch": "round3",
+    "baseline": "2a701df",
+    "abstract_words": 149,
+    "main_words": 3498,
+    "methods_words": 4289,
+    "display_items": 6,
+    "main_figures": 5,
+    "ed_figs": 4,
+    "ed_tables": 24,
+    "references": 72,
+    "doi_verified_cited": 38,
+    "traceability": "59/59 PASS (51 verbatim, 4 derived, 4 count; validation/traceability_report.md)",
+    "reproduce_audit": "PASS 156/156 (reproduce_report.md)",
+    "run_all": "EXIT 0 (logs/run_all_round4.log)",
+    "package": "submission_package_nc/ (89 files); data_repository.zip 636 files 15.9 MB",
+    "scienceDB": "10.57760/sciencedb.01dcm findable 2026-12-09, restricted access -> HUMAN_TASKS",
+    "unverified_attribution": "Chichifoi et al. = arXiv:2512.13207 (not Sci Rep)",
+    "not_done": [
+      "Landsat 9/ECOSTRESS cross-validation (missing packages/Earthdata auth); archived four-date check used (ED Table 22)",
+      "EXP-19/EXP-20",
+      "human double coding",
+      "IRB",
+      "Zenodo DOI",
+      "Reporting Summary",
+      "ScienceDB open access"
+    ],
+    "exp19": "majority-vote ensemble (in-sample): 62.4% vs 12.1%; contrast 50.3 pp (46.0-54.3); 90/90",
+    "exp24": "Landsat 9 Nanjing: LST r 0.880 (2022-08-12)/0.889 (2022-07-11); NDVI r 0.92; offsets +9.18/+3.66 C; align 0 m",
+    "zenodo": "no ZENODO_TOKEN in this environment -> human step (metadata refreshed)",
+    "reporting_summary": "draft manuscript_ns/statements/reporting_summary_draft.md",
+    "github_repo": "chenyongjingg/illicit-env-data-recon (private)"
+  },
+  "round5": {
+    "branch": "round3",
+    "baseline_tag": "pre-round5 (43e91a8)",
+    "abstract_words": 142,
+    "main_words": 3495,
+    "methods_words": 4403,
+    "main_figures": 5,
+    "ed_figs": 4,
+    "ed_tables": 27,
+    "references": 72,
+    "fixes": [
+      "Methods citation numbering 1-2 -> 71-72 (shared order across templates)",
+      "record-count wording unified: 53 = 40 base (27+2+11) + 13 new; Chinese cases 40",
+      "ED Figs renumbered by first citation (1 network,2 targeting,3 allocation,4 PRISMA); ED Tables 1-27 all cited",
+      "abstract rewritten (142 w); main compressed; Limitations merged 8 -> 6",
+      "Zenodo primary data route incl. three-city cells + derived README; ScienceDB supplementary (restricted); HUMAN_TASKS -> 2 items"
+    ],
+    "experiments": {
+      "EXP-25": "6 block/buffer variants; contrast positive 9/9 each; 23.0-39.7 pp; lowest 20km+5km buffer 38.8 vs 15.9; b5 == EXP-6 (0.0 diff)",
+      "EXP-26": "OOF dose-matched: directional 55.5, nonvuln 3.9, randsign 20.0; dir-randsign 35.5 pp (23.9-46.9; 9/9)",
+      "EXP-27": "validation-fold contamination: RMSE +0.150 C; selection change 6%; dropout_label 65.1 vs 13.5"
+    },
+    "audits": {
+      "reproduce": "170/170 PASS",
+      "traceability": "58/58 PASS (50 verbatim + 4 derived + 4 count)",
+      "citation": "72 refs; 0 uncited/out-of-range; 33/33 flags reviewed OK",
+      "numbering": "ED tables 27/27 cited; ED figs 1-4 ascending; PASS"
+    },
+    "package": "submission_package_nc/ with manuscript_NC.docx + manuscript_NC.pdf + md; ED 1-27; data_repository.zip",
+    "human_items": [],
+    "github_repo": "chenyongjingg/illicit-env-data-recon PUBLIC, tag v1.0 = aef0261 (715 blobs)",
+    "reproduce": "170/170 PASS",
+    "placeholders": "0 [TODO] in manuscript: data/code -> public GitHub repo tag v1.0; ethics -> institutional review not required",
+    "optional_followups": [
+      "Zenodo DOI copy (optional)",
+      "formal ethics letter reference (optional)",
+      "Reporting Summary online form (submission-day)"
+    ]
+  },
+  "round6": {
+    "branch": "round3",
+    "baseline_tag": "pre-round6-edit (93176b5)",
+    "guardrail": {
+      "script": "pipeline/frozen_facts.py",
+      "before": "validation/frozen_facts_before.json",
+      "after": "validation/frozen_facts_after.json",
+      "diff": "validation/frozen_facts_diff.md: PASS (0 added/removed/changed; 14 de-duplication decreases)",
+      "numeric_tokens": "1481 -> 1463 (468 distinct both)",
+      "ids": 19,
+      "sup_groups": 45,
+      "sups": 92,
+      "dois": 17,
+      "urls": 48,
+      "refs": 72
+    },
+    "wordcounts": {
+      "basis": "pipeline/frozen_facts.py counter; validation/wordcount_report.md",
+      "abstract": "142 -> 147",
+      "intro": "490 -> 443",
+      "results": "1933 -> 1744",
+      "discussion": "569 -> 505",
+      "limitations": "497 -> 426",
+      "intro_results_discussion": "2992 -> 2692 (-10.0%)",
+      "intro_to_limitations": "3489 -> 3118 (-10.6%)",
+      "methods": "4394 -> 4438 (+1.0%; reserved DOI clauses + moved sentence)"
+    },
+    "changes": [
+      "de-AI-templating: Intro four results -> two connected paragraphs; Discussion three gaps -> one paragraph; international three qualifications -> two narrative paragraphs; policy (1)-(4) kept, 1-2 sentences each, no duplicated numbers; fewer em-dashes; signature-of / credible-by-construction once each",
+      "qualifier de-dup: not an estimated illicit premium once (Results); layer pooling once; exploratory-not-evidence Methods+Limitations only; accessible-channels/bounded-negative/not-a-trend once Abstract + once Results; Discussion price ranges and four conditions compressed",
+      "structural: EXP-27 validation-fold result moved to Results contamination subsection (Limitations keeps pointer); expansion cases compressed + ED pointer; supply-chain trimmed (division of labour - external detection - repeat offending), adjacent-configurations sentence moved to Methods; Limitations six items kept, restatements removed",
+      "closing paragraph (57 words) added at end of Discussion; abstract 147 words, first two sentences direct; title unchanged, subtitle candidates logged in title_options.md",
+      "data availability: one reserved [TODO: DOI] after GitHub URL; ZENODO_GITHUB_RELEASE_STEPS.md + zenodo_metadata.json; illicit-env-data-recon_v1.0_zenodo.zip = data_repository.zip; HUMAN_TASKS.md two items; cover letter synced to abstract wording; pre_response pointers synced (Limitations (f))"
+    ],
+    "audits": {
+      "frozen_facts": "PASS",
+      "reproduce": "170/170 PASS",
+      "traceability": "58/58 PASS (50 verbatim + 4 derived + 4 count)",
+      "citation": "72 refs; 0 uncited/out-of-range; 33/33 flags reviewed OK",
+      "numbering": "ED tables 27/27 cited; ED figs 1-4 ascending; PASS"
+    },
+    "placeholders": {
+      "TODO_DOI": "1 (after GitHub URL)",
+      "UNVERIFIED": 0
+    },
+    "human_items": [
+      "Publish Zenodo archive (webhook or manual) and backfill DOI",
+      "Confirm institutional ethics self-determination is valid"
+    ],
+    "github": {
+      "repo": "chenyongjingg/illicit-env-data-recon",
+      "public": true,
+      "tag": "v1.0 -> tip commit (Round-6 snapshot b44974a + byte-exact storage .gitattributes + frozen_facts diff fix)",
+      "manifest": "729/729 match git blobs and raw GitHub files at v1.0"
+    },
+    "package": "submission_package_nc/ rebuilt (docx + pdf + md; zenodo bundle + metadata + release steps + ROUND6_SUMMARY)",
+    "fixes_at_final_check": [
+      "frozen_facts.py diff no longer opens wordcount_report.md for writing (it truncated the report); report regenerated (1,639 B); packages rebuilt"
+    ]
+  },
+  "round7": {
+    "branch": "nature-cities",
+    "baseline_tag": "pre-nature-cities (b5a7320)",
+    "fallback": "round3 / nc-revision untouched (frozen NC package)",
+    "target_journal": "Nature Cities (Article)",
+    "experiments": {
+      "EXP-28": {
+        "what": "13-city typology (3 original + 5 archived Chinese + 5 new: Phoenix, Delhi, Singapore, Athens, Berlin); OOF EXP-21 spec on 10 extra cities x 3 models x 4 rates x 3 arms x 30 draws (10,800 rows); EXP-7 delta x rate sweep on 5 new cities (21,600 rows)",
+        "key": "12/13 cities and 36/39 configs positive; city contrasts 18.9-59.6 pp (median 24.9); OOF random-effects pooled original 3 cities 43.0 (29.0-57.0; I2 99.8; PI -9.0-95.0); 36 non-degenerate configs 31.0 (25.9-36.1); Athens clean top decile 0/163 vulnerable cells (LST 44.3 vs 46.1); clean-top coverage uneven (Shanghai 68/304, Beijing 6/288, Singapore 7/67, Delhi RF 2/299, ridge 38, Berlin RF 56/185); sweep 253 pos/104 tie/3 neg (min -0.33), city-level 96/24/0 of 120; traits n=13 descriptive rho n_cells .51 (p.08), LST -.54 (.06), pop .45 (.12), NDVI -.28 (.36)"
+      },
+      "EXP-29": {
+        "what": "multi-objective composite (heat x pop x green deficit) 3 weight schemes; 500 m MAUP for 5 new cities",
+        "key": "composite 13/13 cities & 39/39 configs positive; median contrasts 21.4/14.1/6.2 pp; dropout medians 26.6/20.0/10.4 vs 33.0 single; lower than single in 30/32/35 of 39; MAUP 500 m Berlin 19.3, Delhi 75.0, Phoenix 31.9, Singapore 30.3 vs 1km 18.9/35.3/30.6/21.7 (medians 31.1 vs 26.1); Athens degenerate at both"
+      },
+      "EXP-30": {
+        "what": "cross-city audit budget allocation (13 cities; F 1-30%; 4 rules; costs 50/200/500)",
+        "key": "F=10% (1,385 audits): residual detects 468 (combined), 451-471 across rules vs 117-120 random; recovered 0.758M RMB (0.65-0.77M; combined +16% vs equal 652,531); 17% vulnerable pop; net at 200 positive all rules up to F=30% (combined +482k at F=10%); at 500 negative from F=20%; link: correction 19.7% recovery, cost 21,277/city at 200"
+      },
+      "EXP-34": {
+        "what": "facility->grid mapping scenarios; OSM industrial sites via Overpass (196-4,279 per city); 7 kernels",
+        "key": "rf median: 2km buffer 26.2% (ratio 0.65; dose on vulnerable 48%) MAIN; point 33.3% (0.80; nominal dose reached 3/13 cities, median 63 cells 55% m); 1km 34.8% (0.78,65%); pop diff 26.2% (0.64,50%); built diff 20.2% (0.51,38%); 5km 17.8% (0.48,37%); random-map null 10.7 vs random arm 11.0; above null 11-12/13 cities"
+      },
+      "EXP-35": {
+        "what": "residual-risk audit 10% -> repair arms (none/drop/correct/downweight/trimmed; huber gbm/ridge); RF 13 cities + gbm/ridge original 3",
+        "key": "recall mean 32% (11-53%), PPV 99.8%, 3.0 audits/caught; recovery correct 19.7% (med 20.5, 7.7-32.0), drop 19.3%, downweight 11.9%, trimmed 7.8% mean/10.0 median (8 pos,1 zero,3 neg; -36.4 to 29.7; Athens undef); bias -0.87 -> -0.56/-0.58"
+      },
+      "EXP-36": {
+        "what": "equity indices on predicted heat in kelvin: Gini, Theil (between/within), Atkinson; population quintiles",
+        "key": "Gini/Theil fall in 30/39 configs (median -1.8e-4, -1.1e-6), more than random in 31/39; densest quintile drops most (-0.68 vs -0.20 C); Q5 most-negative in 39/39"
+      },
+      "EXP-37": {
+        "what": "legitimate-fee comparator (time-boxed)",
+        "key": "2 procurement pages fetched/text-verified (unit components only); no per-report legit fee; stopped; no counterfactual; limitation retained (EXP37_NOTE.md)"
+      }
+    },
+    "corrections_vs_frozen": [
+      "OOF pooled 40.6 (in-sample EXP-7/16) mislabelled as out-of-fold in Abstract/Results -> OOF pooled 43.0 (29.0-57.0) for original 3 cities; 40.6 not reported as OOF",
+      "Methods EXP-4 stale count 11 new cases/12 entries -> 13 new cases/14 entries/7 documents",
+      "Limitations (c) one-jurisdiction contradiction fixed",
+      "clean-list denominator (clean_vuln_in_top) added",
+      "terminology 1-km cells; scene dates/platform in table; Limitations"
+    ],
+    "manuscript": {
+      "title": "Data integrity as urban adaptation infrastructure: falsified compliance records and the allocation of cooling investment (120 chars; 2 shorter options logged)",
+      "abstract_words": 150,
+      "main_words": 3427,
+      "methods_words": 1626,
+      "supp_methods_words": 4473,
+      "references": 72,
+      "main_display_items": "5 figures + Table 1 = 6",
+      "ed_tables": "1-33 (28-33 new)",
+      "figures": "Fig1 concept (new); Fig2 price+supply (old 1+2); Fig3 typology (new); Fig4 rule/mapping/scale (new); Fig5 repair/budget (new)"
+    },
+    "checks": {
+      "ncities_check": "47/47 PASS (validation/ncities_check_report.md)",
+      "frozen_reproduce": "170/170 PASS",
+      "frozen_traceability": "58/58 PASS",
+      "package": "submission_package_cities/ 112 files; docx+pdf 15 pages; manifest 112/112"
+    },
+    "open_or_deviations": [
+      "references 72 > guideline 50 (not trimmed)",
+      "title 120 chars > indexed 90-char guideline (options given)",
+      "EXP-31/32/33 not done",
+      "no legitimate-fee comparator",
+      "adaptive adversary not modelled",
+      "single scene per city (season differs; Berlin Landsat 9 2022); Singapore 400 cells; Athens zero-denominator"
+    ],
+    "human_items": [
+      "Publish Zenodo archive and backfill [TODO: DOI]",
+      "Confirm institutional ethics self-determination"
+    ],
+    "dual_track": "fallback frozen NC (pre-nature-cities; nc-revision untouched) -> small edits -> npj Urban Sustainability if Nature Cities declines at screening; do NOT submit the Nature Cities rebuild to npj US"
+  },
+  "round8": {
+    "branch": "sa-revision",
+    "baseline_tag": "pre-sa (a34fbdb)",
+    "target_journal": "Science Advances (Research Article)",
+    "other_tracks": "nc-revision & nature-cities untouched; three-track note in README",
+    "title": "The illicit market for environmental compliance records and its propagation into public allocation models (105 chars; short 48)",
+    "new_experiments": {
+      "EXP-39": {
+        "what": "Tier-1 evidence audit of frame + crime-script verbatim quotes (Shenzhen RED-REG-004, Nanjing RED-CRT-007, Linfen RED-CRT-001 contrast)",
+        "key": "18 compliance base records: trigger external signal 7 / inspection-campaign 8 / case-selection-other 3; repeat yes 3 / no 4 / unknown 11 (base 40: 3/9/28); expansion layer has no trigger/repeat field; 20 verbatim quotes all verified substrings"
+      },
+      "EXP-40": {
+        "what": "disclosure comparison of five non-China cases from stored snapshots",
+        "key": "quantity explicit 3/5; quantified amount 3/5; price paid for a record 0/5; China: 10 unit-price points from 10 of 31 compliance records"
+      },
+      "EXP-38": {
+        "what": "legitimate-fee comparator (one product: vehicle emission certificate)",
+        "key": "official schedule Lianyungang 2015 (连价费〔2015〕46号): 60 / <=20 / 8-12 RMB per vehicle-test; recorded Shenzhen 170 -> 2.83-21.25x; one of five fee-layer points only; no per-report legit fee for monitoring reports; no premium estimated"
+      },
+      "threshold": {
+        "what": "delta* threshold inversion of sweep draws (EXP-7 + EXP-28 sweep)",
+        "key": "contrast positive at delta=0.5 in 19/24 configs; +1 at 1.0 (Beijing ridge); never in 4 (Athens x3; Delhi gbm); mean 10.6 pp at 0.5 -> 31.7 at 3.0; 20/24 positive at delta>=1"
+      }
+    },
+    "theory": "record fraud as supply-chain crime (six-strand dialogue); 2 new Crossref-verified refs (dulleck2006 #44, short2010 #45); 74 refs <=80",
+    "manuscript": {
+      "abstract_words": 147,
+      "main_words": 4660,
+      "methods_words": 1980,
+      "refs": 74,
+      "figures_main": 6,
+      "display_items": 7,
+      "supplement": "Supplementary Text + Figs S1-S8 + Tables S1-S38 + Data S1-S10; SM pdf 2.6MB (72 pp); no 'Extended Data' wording"
+    },
+    "auto_fixes": [
+      "three continents (not four)",
+      "labels vs records terminology",
+      "abstract rebuilt (no CI stack/budget figure; n beside price range)",
+      "Fig1 Tier-1 tags; supplier concentration as hypothesis",
+      "status stated once"
+    ],
+    "checks": {
+      "sa_check": "57/57 PASS (validation/sa_check_report.md)",
+      "frozen": "reproduce 170/170; traceability 58/58; ncities 47/47"
+    },
+    "package": "submission_package_sa/ 54 files; docx+pdf 18 pp; SM pdf 72 pp; manifest 54/54",
+    "deviations": [
+      "refs keep et al. (SA full-author formatting deferred to production)",
+      "SM tables in inherited order S1-S33, not first-citation order",
+      "no cross-jurisdiction cross-domain coded sample",
+      "no empirical anchor for delta; passive adversary; audit costs assumed"
+    ],
+    "human_items": [
+      "Publish Zenodo archive and backfill [TODO: DOI] (also in SA build)",
+      "Confirm institutional ethics self-determination"
+    ]
+  },
+  "round9": {
+    "branch": "sa-revision",
+    "guardrail_tag": "pre-sa-final-fix (73898f9)",
+    "freeze_tag": "sa-submission-v1",
+    "funding": {
+      "restored": "National Social Science Fund of China, Youth Program (25CSH113)",
+      "evidence": "30 files in earlier builds list the grant; SA Round-8 'no specific grant' was an error",
+      "updated": [
+        "SA Acknowledgments",
+        "cover letter",
+        "HUMAN_TASKS",
+        "submission_checklist_sa",
+        "SA_SUMMARY"
+      ]
+    },
+    "ai_statement": {
+      "venue": "Methods, Compliance ethics and AI use",
+      "model_identifier": "deepseek-v4-flash (session records)",
+      "version": "[TODO: model version] (HUMAN_TASKS item 3)",
+      "llm_not_authors": true
+    },
+    "ethics": "institutional review not required (institutional self-determination); public documents/data; no human participants; no personal data; no seller contacted; no .onion visited; no exemption number claimed",
+    "terms": "proceeds layer = recorded illegal gains attributed in the enforcement documents; abstract last sentence softened; (Table S37) pointer added",
+    "abstract_words": 142,
+    "main_words": 4666,
+    "methods_words": 2110,
+    "refs": 74,
+    "diff": "validation/sa_final_diff.md PASS (1270=1270 numeric tokens outside authorised text; sup groups 40=40)",
+    "checks": {
+      "sa_check": "57/57",
+      "sa_final_check": "45/45",
+      "reproduce": "170/170",
+      "traceability": "58/58",
+      "ncities": "47/47"
+    },
+    "github": {
+      "repo": "chenyongjingg/illicit-env-data-recon",
+      "tag": "v1.0 -> final release snapshot (annotated; tree 998 blobs = manifest 996 files + MANIFEST + .gitattributes)"
+    },
+    "zenodo": "no DOI yet; [TODO: DOI] kept; bundle illicit-env-data-recon_v1.0_zenodo.zip == data_repository.zip (sha ba7ce571...); remote manifest == zip manifest",
+    "package": "submission_package_sa 62 files (manifest 62 entries, 0 bad)",
+    "checklist": "SA_FINAL_CHECKLIST.md",
+    "human_items": [
+      "Zenodo publish + backfill [TODO: DOI]",
+      "Confirm institutional ethics self-determination",
+      "Confirm AI model version -> [TODO: model version]"
+    ]
+  },
+  "round10": {
+    "branch": "sa-revision",
+    "submission_snapshot_commit": "d1ace13 (GitHub tag v1.0 = Zenodo archive)",
+    "declarations": "Ethics & AI use moved to Acknowledgments block; Methods 'Compliance and reproducibility' points to them; AI statement: Claude Code CLI (Anthropic), model id deepseek-v4-flash (session records), version [TODO: model version]; LLMs not authors; authors responsible; ethics: institutional self-determination, public docs/data only, no human participants/personal data, no seller contacted, no .onion; cover letter synced",
+    "zenodo": {
+      "record_id": 25627891,
+      "doi": "10.5281/zenodo.25627891",
+      "conceptdoi": "10.5281/zenodo.25627890",
+      "state": "done/published",
+      "published": "2026-12-25",
+      "file": "illicit-env-data-recon_v1.0_zenodo.zip",
+      "bytes": 33025900,
+      "md5": "68fa107847463d217cc4d7f85daa5e50",
+      "public_download_no_login": true,
+      "license": "cc-by-4.0",
+      "resolves": "302 -> https://zenodo.org/records/25627891 (200)"
+    },
+    "doi_backfill": "Data and materials availability + cover letter; [TODO: DOI] count 0",
+    "github": {
+      "tag": "v1.0 -> d1ace13 (submission snapshot; zip entries 1001 = tree 1002 blobs minus .gitattributes; content sha equal)",
+      "note": "post-release doc-only commits on main; tag v1.0 not moved"
+    },
+    "references": "74/74 verified one by one (Crossref 40; stored snapshot 26; arXiv 6; publisher PDF 1; live URL 1; 0 unverified) - validation/reference_verification_sa.md",
+    "checks": {
+      "sa_check": "57/57",
+      "sa_final_diff": "PASS",
+      "sa_final_check": "47/47",
+      "reproduce": "170/170",
+      "traceability": "58/58",
+      "ncities": "47/47"
+    },
+    "counts": {
+      "abstract_words": 142,
+      "main_words": 4666,
+      "methods_words": 1868,
+      "refs": 74
+    },
+    "deliverable_ready_doc": "SA_SUBMISSION_READY.md",
+    "human_items": [
+      "Confirm AI model name/exact version -> replace [TODO: model version]",
+      "Confirm institutional ethics self-determination"
+    ],
+    "tag": "sa-submission-v1 (final commit of sa-revision)"
+  },
+  "round11": {
+    "branch": "sa-revision",
+    "ai_statement": "model sentence: deepseek-v4-flash (DeepSeek) via Claude Code CLI (Anthropic); [TODO: model version] removed; [TODO] count 0 in md/docx/pdf",
+    "zenodo": {
+      "latest_version": "v1.0.2",
+      "record_id": 25629276,
+      "doi": "10.5281/zenodo.25629276",
+      "conceptdoi": "10.5281/zenodo.25627890",
+      "concept_resolves_to_latest": true,
+      "previous_versions": [
+        {
+          "v": "v1.0",
+          "record_id": 25627891,
+          "doi": "10.5281/zenodo.25627891"
+        },
+        {
+          "v": "v1.0.1",
+          "record_id": 25629176,
+          "doi": "10.5281/zenodo.25629176"
+        }
+      ],
+      "manuscript_cites": "concept DOI https://doi.org/10.5281/zenodo.25627890"
+    },
+    "public_docs": "README.md, CITATION.cff (v1.0.2), data/derived_data_README.md §5, Supplementary Materials carry the DOI; no reserved wording",
+    "github": "tag v1.0 moved to release snapshot (1000 files + MANIFEST; zip 1001 entries; content sha equal; only .gitattributes differs); zenodo working files excluded from archive",
+    "checks": {
+      "sa_check": "58/58",
+      "sa_final_diff": "PASS",
+      "sa_final_check": "46/46",
+      "reproduce": "170/170",
+      "traceability": "58/58",
+      "ncities": "47/47",
+      "references": "74/74"
+    },
+    "human_items": [
+      "ethics self-determination confirmation"
+    ]
+  }
 }

@@ -13,7 +13,7 @@ authors:
     given-names: "Songze"
     email: "20196846@ppsuc.edu.cn"
     affiliation: "People's Public Security University of China, Beijing 100038, China"
-version: "v1.0.1"
+version: "v1.0.2"
 date-released: "2026-12-25"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/chenyongjingg/illicit-env-data-recon"
