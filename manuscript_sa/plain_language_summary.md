@@ -10,4 +10,4 @@
 
 **What it means.** Environmental data crime is not only an environmental enforcement problem; it is a supply-chain risk to public decisions. Detection works when it draws on information independent of the report itself — and the first step is making prices and quantities public.
 
-**Caveats.** The records are an enforcement-selected sample from China; the step from a falsified record to a planning model is a simulation, not an observation; audit costs are assumptions.
+**How the work was done.** The records were coded from public documents, and the simulations were run with computer code; language-model assistants supported the coding and the code writing, and the authors reviewed all outputs and recomputed every reported number from stored results. **Caveats.** The records are an enforcement-selected sample from China; the step from a falsified record to a planning model is a simulation, not an observation; audit costs are assumptions.

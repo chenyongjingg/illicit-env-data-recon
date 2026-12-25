@@ -20,8 +20,12 @@ for f in ("cover_letter_sa.md", "plain_language_summary.md", "suggested_reviewer
     shutil.copy(os.path.join(SRC, f), os.path.join(PKG, f))
 for f, out in (("cover_letter_sa.md", "cover_letter_sa.docx"), ("plain_language_summary.md", "plain_language_summary.docx")):
     md2docx(os.path.join(SRC, f), os.path.join(PKG, out), SRC)
-for f in ("SA_SUMMARY.md", "redteam_sa.md"):
-    if os.path.exists(os.path.join(ROOT, f)): shutil.copy(os.path.join(ROOT, f), os.path.join(PKG, f))
+for f in ("SA_SUMMARY.md", "redteam_sa.md", "SA_FINAL_CHECKLIST.md", "HUMAN_TASKS.md", "validation/sa_final_check_report.md", "validation/sa_final_diff.md"):
+    if os.path.exists(os.path.join(ROOT, f)): shutil.copy(os.path.join(ROOT, f), os.path.join(PKG, os.path.basename(f)))
+for f in ("zenodo_metadata_sa.json", "ZENODO_backfill_checklist.md"): shutil.copy(os.path.join(SRC, f), os.path.join(PKG, f))
+zsrc = os.path.join(ROOT, "submission_package", "data_repository.zip")
+if os.path.exists(zsrc):
+    shutil.copy(zsrc, os.path.join(PKG, "illicit-env-data-recon_v1.0_zenodo.zip")); shutil.copy(zsrc, os.path.join(PKG, "data_repository.zip"))
 man = {}
 for dp, _, fns in os.walk(PKG):
     for fn in fns:

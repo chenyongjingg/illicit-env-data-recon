@@ -3,6 +3,7 @@
 at tag `pre-sa-final-fix` (before) and in the working tree (after), after removing the authorised declaration text:
   - the funding sentence (before: 'no specific grant'; after: National Social Science Fund of China, Youth Program (25CSH113))
   - the '[TODO: model version]' marker (AI statement)
+  - the '(Table S37)' Supplementary pointer added in Results (authorised pointer alignment)
 Everything else — numeric tokens, citation superscript groups, DOIs, URLs, reference order — must be identical.
 Outputs: validation/sa_final_diff.md
 """
@@ -15,6 +16,7 @@ def strip_decl(s):
     s = re.sub(r"This research was supported by the National Social Science Fund of China, Youth Program \(25CSH113\)\.", "", s)
     s = re.sub(r"This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors\.", "", s)
     s = s.replace("[TODO: model version]", "")
+    s = s.replace(" (Table S37)", "")
     return s
 b0, a0 = strip_decl(before), strip_decl(after)
 def strip_sup(s): return re.sub(r"<sup>[0-9,]+</sup>", "", s)
@@ -28,7 +30,7 @@ def cmp(name, cb, ca):
     if add or rem: fails.append((name, dict(add), dict(rem)))
     return add, rem
 L = ["# SA final-fix guardrail — numeric and citation diff (pre-sa-final-fix -> working tree)", "",
-     "Authorised declaration text removed before comparison: the funding sentence (before 'no specific grant' -> after NSSFC Youth Program 25CSH113) and the `[TODO: model version]` marker in the AI statement. All other numeric tokens, citation superscript groups, DOIs and URLs must be identical.", ""]
+     "Authorised text removed before comparison: the funding sentence (before 'no specific grant' -> after NSSFC Youth Program 25CSH113), the `[TODO: model version]` marker in the AI statement, and the `(Table S37)` Supplementary pointer added in Results. All other numeric tokens, citation superscript groups, DOIs and URLs must be identical.", ""]
 add, rem = cmp("numeric tokens", nb, na)
 L += ["| item | before | after | added | removed |", "|---|---:|---:|---|---|", "| numeric tokens (total) | %d | %d | %s | %s |" % (sum(nb.values()), sum(na.values()), dict(add) or "none", dict(rem) or "none")]
 gb, ga = supg(b0), supg(a0); add, rem = cmp("sup groups", gb, ga); L.append("| citation superscript groups | %d | %d | %s | %s |" % (sum(gb.values()), sum(ga.values()), dict(add) or "none", dict(rem) or "none"))

@@ -1,6 +1,6 @@
 # SA final-fix guardrail — numeric and citation diff (pre-sa-final-fix -> working tree)
 
-Authorised declaration text removed before comparison: the funding sentence (before 'no specific grant' -> after NSSFC Youth Program 25CSH113) and the `[TODO: model version]` marker in the AI statement. All other numeric tokens, citation superscript groups, DOIs and URLs must be identical.
+Authorised text removed before comparison: the funding sentence (before 'no specific grant' -> after NSSFC Youth Program 25CSH113), the `[TODO: model version]` marker in the AI statement, and the `(Table S37)` Supplementary pointer added in Results. All other numeric tokens, citation superscript groups, DOIs and URLs must be identical.
 
 | item | before | after | added | removed |
 |---|---:|---:|---|---|
@@ -21,6 +21,8 @@ Authorised declaration text removed before comparison: the funding sentence (bef
 - +First, we code 53 public records of environmental compliance falsification and derive layered unit prices (the fee a supplier charges; recorded illegal gains attributed in the enforcement documents), the supply-chain stages, repeat offending and the route of detection.
 - -We separate the fee layer (fees, receipts, contract prices paid to produce a passing record) from the proceeds layer (illegal gains accruing to the beneficiary) and never pool them.
 - +We separate the fee layer (fees, receipts, contract prices paid to produce a passing record) from the proceeds layer (recorded illegal gains attributed in the enforcement documents) and never pool them.
+- -Public procurement prices environmental monitoring as bundles of unit components — in one 2025 enforcement-monitoring tender ¥126 per indicator, ¥215 per person-day, ¥255 per vehicle — and the only official schedule found with per-vehicle prices is a 2015 provincial upper-limit schedule for vehicle
+- +Public procurement prices environmental monitoring as bundles of unit components — in one 2025 enforcement-monitoring tender ¥126 per indicator, ¥215 per person-day, ¥255 per vehicle — and the only official schedule found with per-vehicle prices is a 2015 provincial upper-limit schedule for vehicle
 - -The fee layer (fees, receipts, contract prices) and the proceeds layer (illegal gains) are never pooled.
 - +The fee layer (fees, receipts, contract prices) and the proceeds layer (recorded illegal gains attributed in the enforcement documents) are never pooled.
 - -Institutional review was not required: the study analyses publicly available documents and publicly available environmental data, involves no human participants and reports no personal data.
