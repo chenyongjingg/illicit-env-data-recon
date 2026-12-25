@@ -49,8 +49,9 @@ SA-V-05,baseline residual audit,32.9% against 8.0% at 10% coverage; 3.0 against 
 SA-V-06,clustered contamination,lower under clustered contamination (Table S14),51.8,build_report values,True,True
 GEN-01,abstract has no citations,,sups 0,manuscript_sa.md,True,True
 GEN-02,no unresolved placeholders,,{{ count 0,manuscript_sa.md,True,True
-GEN-03,exactly one reserved [TODO: DOI] or a backfilled Zenodo DOI (10.5281/zenodo.*) after the GitHub URL; at most one [TODO: model version],10.5281/zenodo.25627891,todos=['[TODO: model version]'] pos_ok=True,manuscript_sa.md,True,True
+GEN-03,exactly one reserved [TODO: DOI] or a backfilled Zenodo DOI (10.5281/zenodo.*) after the GitHub URL; at most one [TODO: model version],10.5281/zenodo.25627890,todos=[] pos_ok=True,manuscript_sa.md,True,True
 GEN-04,no [UNVERIFIED],,count 0,manuscript_sa.md,True,True
+GEN-04b,no [TODO] placeholders remain (DOI and AI model are both filled),,todos=[],manuscript_sa.md,True,True
 GEN-05,no 'Extended Data' wording in the SA manuscript,,count 0,manuscript_sa.md,True,True
 GEN-06,reference list length equals cited references,,listed 74 keys 74 cited 74,manuscript_sa.md,True,True
 GEN-07,citation numbers in ascending first-appearance order 1..N before References,,"first [1, 2, 3, 4, 5, 6, 7, 8]",manuscript_sa.md,True,True

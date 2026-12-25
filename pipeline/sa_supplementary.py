@@ -21,6 +21,10 @@ def conv(s):
 sup = open(os.path.join(MC, "supplementary_methods_template.md"), encoding="utf-8").read()
 sup = conv(sup)
 sup = sup.replace("## Supplementary Methods", "## Supplementary Text", 1)
+_sm_a = "a DOI-bearing Zenodo archive of this release is reserved ([TODO: DOI])"
+_sm_b = "a DOI-bearing Zenodo archive of this release is available at %s (concept DOI, which resolves to the latest version)" % "https://doi.org/10.5281/zenodo.25627890"
+assert sup.count(_sm_a) == 1, sup.count(_sm_a)
+sup = sup.replace(_sm_a, _sm_b).replace("(the reserved Zenodo archive DOI is given above)", "(the Zenodo archive DOI is given above)")
 open(os.path.join(SA, "supplementary_text_template.md"), "w", encoding="utf-8").write(sup)
 cmd = ["python", os.path.join(ROOT, "pipeline", "sa_build.py")]
 import subprocess; subprocess.run(cmd, cwd=ROOT, check=True)

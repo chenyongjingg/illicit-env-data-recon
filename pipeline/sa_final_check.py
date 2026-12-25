@@ -60,19 +60,20 @@ rec("Reference list numbered 1..74 contiguously", "n=%d first=%s last=%s" % (len
 z = zipfile.ZipFile(os.path.join(PKG, "manuscript_sa.docx")); dx = re.sub(r"<[^>]+>", "", z.read("word/document.xml").decode("utf-8"))
 media = [n for n in z.namelist() if n.startswith("word/media/")]
 rec("docx embeds figures", "%d media files" % len(media), len(media) >= 6)
-for s in ["¥", "°C", "δ", "25CSH113", "deepseek-v4-flash", "10.5281/zenodo.25627891", "[TODO: model version]", "I²"]:
+for s in ["¥", "°C", "δ", "25CSH113", "deepseek-v4-flash", "10.5281/zenodo.25627890", "I²"]:
     rec("docx text contains %r" % s, "count %d" % dx.count(s), dx.count(s) >= 1)
 # ---------- pdf checks ----------
 r = pypdf.PdfReader(os.path.join(PKG, "manuscript_sa.pdf")); pt = "".join((p.extract_text() or "") for p in r.pages)
 rec("main PDF built", "%d pages, %d chars" % (len(r.pages), len(pt)), len(r.pages) >= 15)
 flat = re.sub(r"\s+", "", pt)
-for s in ["¥", "°C", "δ", "25CSH113", "deepseek-v4-flash", "10.5281/zenodo.25627891", "[TODO:modelversion]", "I²", "10⁻⁴", "κ"]:
+for s in ["¥", "°C", "δ", "25CSH113", "deepseek-v4-flash", "10.5281/zenodo.25627890", "I²", "10⁻⁴", "κ"]:
     n_md = len(re.findall(re.escape(s), md)); n_pdf = len(re.findall(re.escape(s), pt)) if s in ("¥",) else (flat.count(s) if s not in ("¥",) else pt.count("¥"))
     ok = (n_pdf >= 1) if n_md > 0 else True
     rec("main PDF renders %r" % s, "md %d, pdf %d" % (n_md, n_pdf), ok)
 rec("main PDF has no replacement/missing glyph artefacts", "'??' count %d, U+FFFD %d" % (pt.count("??"), pt.count("\ufffd")), pt.count("??") == 0 and pt.count("\ufffd") == 0)
-rec("DOI backfilled: no [TODO: DOI] remains; Zenodo DOI follows the GitHub URL", "", ("[TODO: DOI]" not in md and "10.5281/zenodo.25627891" in md and 0 <= md.find("https://github.com/chenyongjingg/illicit-env-data-recon") < md.find("10.5281/zenodo.25627891")))
+rec("DOI backfilled: no [TODO: DOI] remains; Zenodo DOI (concept DOI 10.5281/zenodo.25627890) follows the GitHub URL", "", ("[TODO: DOI]" not in md and "10.5281/zenodo.25627890" in md and 0 <= md.find("https://github.com/chenyongjingg/illicit-env-data-recon") < md.find("10.5281/zenodo.25627890")))
 rec("no [UNVERIFIED] in manuscript", "count %d" % md.count("UNVERIFIED"), md.count("UNVERIFIED") == 0)
+rec("no [TODO] placeholders left in the manuscript (md/docx/pdf)", "md %d, docx %d, pdf %d" % (md.count("[TODO"), dx.count("[TODO"), pt.count("[TODO")), md.count("[TODO") == 0 and dx.count("[TODO") == 0 and pt.count("[TODO") == 0)
 rec("main PDF title present", "", "illicitmarketforenvironmentalcompliancerecords" in flat)
 rs = pypdf.PdfReader(os.path.join(PKG, "supplementary_materials.pdf")); st = "".join((p.extract_text() or "") for p in rs.pages); sflat = re.sub(r"\s+", "", st)
 rec("SM PDF built", "%d pages, %d chars" % (len(rs.pages), len(st)), len(rs.pages) >= 40)

@@ -112,6 +112,7 @@ zd2 = re.findall(r"10\.5281/zenodo\.\d+", t); _pos = t.find("[TODO: DOI]") if do
 _lit = "[TODO: DOI]" if doi_todos else (zd2[0] if zd2 else "[TODO: DOI]")
 check("GEN-03", "exactly one reserved [TODO: DOI] or a backfilled Zenodo DOI (10.5281/zenodo.*) after the GitHub URL; at most one [TODO: model version]", _lit, "todos=%s pos_ok=%s" % (todos, 0 <= t.find(url) < _pos), "manuscript_sa.md", (doi_todos == ["[TODO: DOI]"] or (not doi_todos and len(zd2) >= 1 and "[TODO: DOI]" not in t)) and len(mv_todos) <= 1 and 0 <= t.find(url) < _pos)
 check("GEN-04", "no [UNVERIFIED]", "", "count %d" % t.count("UNVERIFIED"), "manuscript_sa.md", t.count("UNVERIFIED") == 0)
+check("GEN-04b", "no [TODO] placeholders remain (DOI and AI model are both filled)", "", "todos=%s" % todos, "manuscript_sa.md", len(todos) == 0)
 check("GEN-05", "no 'Extended Data' wording in the SA manuscript", "", "count %d" % t.count("Extended Data"), "manuscript_sa.md", t.count("Extended Data") == 0)
 main = t.split("## References and Notes")[0]
 refsec2 = t.split("## References and Notes")[1].split("## Acknowledgments")[0] if "## Acknowledgments" in t.split("## References and Notes")[1] else t.split("## References and Notes")[1]

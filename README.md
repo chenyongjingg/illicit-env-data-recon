@@ -2,24 +2,23 @@
 
 Code, de-identified data and experiment outputs for the manuscript:
 
-> **Pricing environmental compliance: data fraud and the integrity of climate-adaptation investment**
+> **The illicit market for environmental compliance records and its propagation into public allocation models**
 >
 > Yongjin Chen, Ziying Xue, and Songze Zhu, People's Public Security University of China
 
-Submitted to *Nature Communications* (Article). The study documents recorded fees and illegal gains for falsified environmental compliance records in China (53 coded public records) and closes a loop from that market evidence to a simulation-based allocation consequence (directional "compliance-pass" contamination of land-surface-temperature labels), detection (residual-risk audit) and a cost–recovery boundary under explicit cost assumptions.
+Submitted to *Science Advances* (Research Article). The study documents the recorded market for falsified environmental compliance records in China (53 coded public records: 40 base records plus 13 expansion cases), follows it into simulation-based allocation models (13 cities on 1-km grids, multi-objective priority rules, 500-m grids for five cities, cross-city audit budgets) and examines detection, repair and audit governance.
 
-## Dual track (branch `nature-cities`, 25 December 2026)
+## Three tracks (25 December 2026)
 
-This repository has two tracks:
+- **Science Advances track (current):** `manuscript_sa/` holds the rebuilt manuscript (title above), its Methods and figure captions, 74 references, the Supplementary Materials (Supplementary Text, Figs. S1–S8, Tables S1–S38, Data S1–S10), the cover letter and submission checklists. New evidence: EXP-38 (legal-fee comparator, partial), EXP-39 (Tier-1 evidence audit), EXP-40 (non-China disclosure comparison). One-page summary: `SA_SUMMARY.md`; pre-submission status: `SA_SUBMISSION_READY.md`.
+- **Nature Cities track (branch `nature-cities`):** `manuscript_cities/` holds the 13-city typology manuscript ("Data integrity as urban adaptation infrastructure: falsified compliance records and the allocation of cooling investment"), rebuilt in Round 7 (EXP-28 … EXP-36). One-page summary: `NATURE_CITIES_SUMMARY.md`.
+- **Frozen fallback track (branch `round3`, backup branch `nc-revision`):** the Nature Communications submission — tag `pre-nature-cities` (commit `b5a7320`); `manuscript_ns/` holds the frozen manuscript. If the Nature Cities version is declined at initial screening, return to this frozen manuscript, make only small changes and submit to *npj Urban Sustainability*. Do not submit the city-rebuilt Nature Cities version directly to *npj Urban Sustainability*.
 
-- **Fallback track (frozen):** the Nature Communications submission — tag `pre-nature-cities` (commit `b5a7320`, branch `round3`; branch `nc-revision` is the frozen backup and is not touched). If the Nature Cities submission is declined at initial screening, return to this frozen manuscript, make only small changes (title/abstract framing and journal formatting) and submit it to *npj Urban Sustainability*. **Do not submit the city-rebuilt Nature Cities version directly to npj Urban Sustainability.**
-- **Nature Cities track (this branch):** `manuscript_cities/` holds the rebuilt manuscript (title "Data integrity as urban adaptation infrastructure: falsified compliance records and the allocation of cooling investment"), its Methods and Supplementary Methods, five new main figures, Extended Data Tables 28–33, cover letter, suggested reviewers, four pre-response additions and title options. New experiments: EXP-28 (13-city typology), EXP-29 (multi-objective priority and 500 m scale), EXP-30 (cross-city audit budgets), EXP-34 (facility-to-grid mapping scenarios; OpenStreetMap sites), EXP-35 (detection, repair and recovery), EXP-36 (equity indices). A one-page summary is `NATURE_CITIES_SUMMARY.md`.
-
-The frozen track's checks (`pipeline/reproduce_check.py` 170/170; `pipeline/traceability.py` 58/58) and the Nature Cities checks (`pipeline/ncities_check.py`) are independent; the Nature Cities manuscript is built by `pipeline/manuscript_cities_build.py`.
+The frozen track's checks (`pipeline/reproduce_check.py` 170/170; `pipeline/traceability.py` 58/58), the Nature Cities checks (`pipeline/ncities_check.py` 47/47) and the Science Advances checks (`pipeline/sa_check.py`, `pipeline/sa_final_check.py`, `pipeline/sa_final_diff.py`) are independent; the manuscripts are built by `pipeline/manuscript_cities_build.py` and `pipeline/sa_build.py` respectively.
 
 ## Status
 
-Repository assembled on 24 December 2026 (Round 4), updated in Round 5 and made public as the reproducibility archive cited in the manuscript (tag `v1.0`). The Science Data Bank record `10.57760/sciencedb.01dcm` (registered 9 December 2026) is cited as a supplementary deposit recorded there as restricted; the three-city cell tables are included here.
+Public reproducibility archive cited in the Science Advances manuscript: this GitHub repository at tag `v1.0` and the Zenodo record, concept DOI https://doi.org/10.5281/zenodo.25627890 (resolves to the latest version; first version: https://doi.org/10.5281/zenodo.25627891), licence CC BY 4.0, downloadable without login. The Science Data Bank record `10.57760/sciencedb.01dcm` (registered 9 December 2026) is cited as a supplementary deposit recorded there as restricted; the three-city cell tables are included here.
 
 ## What is here
 

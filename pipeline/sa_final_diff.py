@@ -17,7 +17,7 @@ def strip_decl(s):
     s = re.sub(r"This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors\.", "", s)
     s = s.replace("[TODO: model version]", "")
     s = s.replace(" (Table S37)", "")
-    s = s.replace("available at https://doi.org/10.5281/zenodo.25627891.", "reserved: [TODO: DOI].")
+    s = s.replace("available at https://doi.org/10.5281/zenodo.25627890.", "reserved: [TODO: DOI].")
     return s
 b0, a0 = strip_decl(before), strip_decl(after)
 def strip_sup(s): return re.sub(r"<sup>[0-9,]+</sup>", "", s)
@@ -31,7 +31,7 @@ def cmp(name, cb, ca):
     if add or rem: fails.append((name, dict(add), dict(rem)))
     return add, rem
 L = ["# SA final-fix guardrail — numeric and citation diff (pre-sa-final-fix -> working tree)", "",
-     "Authorised text removed before comparison: the funding sentence (before 'no specific grant' -> after NSSFC Youth Program 25CSH113), the `[TODO: model version]` marker in the AI statement, the `(Table S37)` Supplementary pointer added in Results, and the DOI backfill (reserved [TODO: DOI] -> https://doi.org/10.5281/zenodo.25627891); the movement of the Ethics and AI-use statements from Methods to the Acknowledgments block leaves every numeric token and citation group unchanged. All other numeric tokens, citation superscript groups, DOIs and URLs must be identical.", ""]
+     "Authorised text removed before comparison: the funding sentence (before 'no specific grant' -> after NSSFC Youth Program 25CSH113), the `[TODO: model version]` marker in the AI statement, the `(Table S37)` Supplementary pointer added in Results, and the DOI backfill (reserved [TODO: DOI] -> https://doi.org/10.5281/zenodo.25627890, concept DOI of the Zenodo record); the movement of the Ethics and AI-use statements from Methods to the Acknowledgments block leaves every numeric token and citation group unchanged. All other numeric tokens, citation superscript groups, DOIs and URLs must be identical.", ""]
 add, rem = cmp("numeric tokens", nb, na)
 L += ["| item | before | after | added | removed |", "|---|---:|---:|---|---|", "| numeric tokens (total) | %d | %d | %s | %s |" % (sum(nb.values()), sum(na.values()), dict(add) or "none", dict(rem) or "none")]
 gb, ga = supg(b0), supg(a0); add, rem = cmp("sup groups", gb, ga); L.append("| citation superscript groups | %d | %d | %s | %s |" % (sum(gb.values()), sum(ga.values()), dict(add) or "none", dict(rem) or "none"))
@@ -45,9 +45,9 @@ L.append("| reference key order identical | | | %s | |" % ("yes" if same_refs el
 if not same_refs: fails.append(("reference keys",))
 # authorised changes present in after
 fund_ok = "This research was supported by the National Social Science Fund of China, Youth Program (25CSH113)." in after and "no specific grant" not in after
-ai_ok = "[TODO: model version]" in after and "deepseek-v4-flash" in after
+ai_ok = ("[TODO: model version]" not in after) and ("deepseek-v4-flash" in after) and ("DeepSeek" in after)
 L += ["", "- funding sentence present after edit (NSSFC 25CSH113) and old 'no specific grant' sentence absent: **%s**" % ("yes" if fund_ok else "NO"),
-      "- AI statement carries `[TODO: model version]` and the recorded identifier: **%s**" % ("yes" if ai_ok else "NO")]
+      "- AI statement names the model (`deepseek-v4-flash`, DeepSeek) with no `[TODO: model version]` left: **%s**" % ("yes" if ai_ok else "NO")]
 if not (fund_ok and ai_ok): fails.append(("declaration text", fund_ok, ai_ok))
 # sentence-level text changes (for the record)
 import difflib
