@@ -449,5 +449,49 @@
    "Confirm institutional ethics self-determination",
    "Confirm AI model version -> [TODO: model version]"
   ]
+ },
+ "round10": {
+  "branch": "sa-revision",
+  "submission_snapshot_commit": "d1ace13 (GitHub tag v1.0 = Zenodo archive)",
+  "declarations": "Ethics & AI use moved to Acknowledgments block; Methods 'Compliance and reproducibility' points to them; AI statement: Claude Code CLI (Anthropic), model id deepseek-v4-flash (session records), version [TODO: model version]; LLMs not authors; authors responsible; ethics: institutional self-determination, public docs/data only, no human participants/personal data, no seller contacted, no .onion; cover letter synced",
+  "zenodo": {
+   "record_id": 25627891,
+   "doi": "10.5281/zenodo.25627891",
+   "conceptdoi": "10.5281/zenodo.25627890",
+   "state": "done/published",
+   "published": "2026-12-25",
+   "file": "illicit-env-data-recon_v1.0_zenodo.zip",
+   "bytes": 33025900,
+   "md5": "68fa107847463d217cc4d7f85daa5e50",
+   "public_download_no_login": true,
+   "license": "cc-by-4.0",
+   "resolves": "302 -> https://zenodo.org/records/25627891 (200)"
+  },
+  "doi_backfill": "Data and materials availability + cover letter; [TODO: DOI] count 0",
+  "github": {
+   "tag": "v1.0 -> d1ace13 (submission snapshot; zip entries 1001 = tree 1002 blobs minus .gitattributes; content sha equal)",
+   "note": "post-release doc-only commits on main; tag v1.0 not moved"
+  },
+  "references": "74/74 verified one by one (Crossref 40; stored snapshot 26; arXiv 6; publisher PDF 1; live URL 1; 0 unverified) - validation/reference_verification_sa.md",
+  "checks": {
+   "sa_check": "57/57",
+   "sa_final_diff": "PASS",
+   "sa_final_check": "47/47",
+   "reproduce": "170/170",
+   "traceability": "58/58",
+   "ncities": "47/47"
+  },
+  "counts": {
+   "abstract_words": 142,
+   "main_words": 4666,
+   "methods_words": 1868,
+   "refs": 74
+  },
+  "deliverable_ready_doc": "SA_SUBMISSION_READY.md",
+  "human_items": [
+   "Confirm AI model name/exact version -> replace [TODO: model version]",
+   "Confirm institutional ethics self-determination"
+  ],
+  "tag": "sa-submission-v1 (final commit of sa-revision)"
  }
 }

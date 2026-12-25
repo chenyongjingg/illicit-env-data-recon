@@ -1,0 +1,22 @@
+{
+ "doi": "10.5281/zenodo.25627891",
+ "conceptdoi": "10.5281/zenodo.25627890",
+ "record_id": 25627891,
+ "record_url": "https://zenodo.org/records/25627891",
+ "doi_url": "https://doi.org/10.5281/zenodo.25627891",
+ "published": "2026-12-25T11:32:09Z (record created; published 2026-12-25T11:32Z)",
+ "state": "done",
+ "file": {
+  "name": "illicit-env-data-recon_v1.0_zenodo.zip",
+  "bytes": 33025900,
+  "md5": "68fa107847463d217cc4d7f85daa5e50",
+  "sha256": "6d4177ea985100bbb43b08a21a3ad9953e27e657b263e3047cf5231b488f29c7"
+ },
+ "github": {
+  "repo": "chenyongjingg/illicit-env-data-recon",
+  "release_snapshot_commit": "d1ace13",
+  "note": "GitHub annotated tag v1.0 -> d1ace13; tree = zip entries (1001, incl. MANIFEST_SHA256.json) + .gitattributes; content sha equal for all 1001 entries"
+ },
+ "public_download_without_login": true,
+ "license": "cc-by-4.0"
+}
