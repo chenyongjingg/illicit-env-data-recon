@@ -17,6 +17,7 @@ def strip_decl(s):
     s = re.sub(r"This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors\.", "", s)
     s = s.replace("[TODO: model version]", "")
     s = s.replace(" (Table S37)", "")
+    s = s.replace("available at https://doi.org/10.5281/zenodo.25627891.", "reserved: [TODO: DOI].")
     return s
 b0, a0 = strip_decl(before), strip_decl(after)
 def strip_sup(s): return re.sub(r"<sup>[0-9,]+</sup>", "", s)
@@ -30,7 +31,7 @@ def cmp(name, cb, ca):
     if add or rem: fails.append((name, dict(add), dict(rem)))
     return add, rem
 L = ["# SA final-fix guardrail — numeric and citation diff (pre-sa-final-fix -> working tree)", "",
-     "Authorised text removed before comparison: the funding sentence (before 'no specific grant' -> after NSSFC Youth Program 25CSH113), the `[TODO: model version]` marker in the AI statement, and the `(Table S37)` Supplementary pointer added in Results. All other numeric tokens, citation superscript groups, DOIs and URLs must be identical.", ""]
+     "Authorised text removed before comparison: the funding sentence (before 'no specific grant' -> after NSSFC Youth Program 25CSH113), the `[TODO: model version]` marker in the AI statement, the `(Table S37)` Supplementary pointer added in Results, and the DOI backfill (reserved [TODO: DOI] -> https://doi.org/10.5281/zenodo.25627891); the movement of the Ethics and AI-use statements from Methods to the Acknowledgments block leaves every numeric token and citation group unchanged. All other numeric tokens, citation superscript groups, DOIs and URLs must be identical.", ""]
 add, rem = cmp("numeric tokens", nb, na)
 L += ["| item | before | after | added | removed |", "|---|---:|---:|---|---|", "| numeric tokens (total) | %d | %d | %s | %s |" % (sum(nb.values()), sum(na.values()), dict(add) or "none", dict(rem) or "none")]
 gb, ga = supg(b0), supg(a0); add, rem = cmp("sup groups", gb, ga); L.append("| citation superscript groups | %d | %d | %s | %s |" % (sum(gb.values()), sum(ga.values()), dict(add) or "none", dict(rem) or "none"))

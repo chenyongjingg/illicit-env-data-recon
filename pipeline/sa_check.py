@@ -109,7 +109,8 @@ check("GEN-02", "no unresolved placeholders", "", "{{ count %d" % t.count("{{"),
 todos = re.findall(r"\[TODO[^\]]*\]", t); url = "https://github.com/chenyongjingg/illicit-env-data-recon"
 doi_todos = [x for x in todos if x == "[TODO: DOI]"]; mv_todos = [x for x in todos if x == "[TODO: model version]"]
 zd2 = re.findall(r"10\.5281/zenodo\.\d+", t); _pos = t.find("[TODO: DOI]") if doi_todos else (t.find(zd2[0]) if zd2 else -1)
-check("GEN-03", "exactly one reserved [TODO: DOI] (or a backfilled Zenodo DOI) after the GitHub URL; at most one [TODO: model version]", "[TODO: DOI]", "todos=%s pos_ok=%s" % (todos, 0 <= t.find(url) < _pos), "manuscript_sa.md", (doi_todos == ["[TODO: DOI]"] or (not doi_todos and len(zd2) >= 1 and "[TODO: DOI]" not in t)) and len(mv_todos) <= 1 and 0 <= t.find(url) < _pos)
+_lit = "[TODO: DOI]" if doi_todos else (zd2[0] if zd2 else "[TODO: DOI]")
+check("GEN-03", "exactly one reserved [TODO: DOI] or a backfilled Zenodo DOI (10.5281/zenodo.*) after the GitHub URL; at most one [TODO: model version]", _lit, "todos=%s pos_ok=%s" % (todos, 0 <= t.find(url) < _pos), "manuscript_sa.md", (doi_todos == ["[TODO: DOI]"] or (not doi_todos and len(zd2) >= 1 and "[TODO: DOI]" not in t)) and len(mv_todos) <= 1 and 0 <= t.find(url) < _pos)
 check("GEN-04", "no [UNVERIFIED]", "", "count %d" % t.count("UNVERIFIED"), "manuscript_sa.md", t.count("UNVERIFIED") == 0)
 check("GEN-05", "no 'Extended Data' wording in the SA manuscript", "", "count %d" % t.count("Extended Data"), "manuscript_sa.md", t.count("Extended Data") == 0)
 main = t.split("## References and Notes")[0]
