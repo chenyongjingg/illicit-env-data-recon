@@ -1,0 +1,31 @@
+{
+ "cities": [
+  "nanjing",
+  "beijing",
+  "shanghai"
+ ],
+ "models": [
+  "gbm",
+  "ridge"
+ ],
+ "arms": [
+  "none",
+  "drop",
+  "correct",
+  "downweight",
+  "trimmed",
+  "huber(gbm,ridge only)"
+ ],
+ "rate": 0.1,
+ "delta": 2.0,
+ "sigma": 0.5,
+ "tau": 1.5,
+ "audit_frac": 0.1,
+ "trim_q": 0.1,
+ "draws": 30,
+ "trees": 200,
+ "seed": 7,
+ "elapsed_s": 783.3,
+ "finished_utc": "2026-12-25T04:05:29Z",
+ "note": "re-measurement noise sigma and flag threshold tau are the EXP-8 assumptions; audit fraction 10%; recovery = 1 - dropout_arm/dropout_none"
+}

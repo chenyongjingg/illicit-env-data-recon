@@ -1,0 +1,5 @@
+rule,scheme,n_cities,cities_pos,contrast_median_x,contrast_min_x,contrast_max_x,drop_dir_median,drop_dir_min,drop_dir_max,drop_rnd_median,contrast_dt_median,cities_dt_pos,n_configs,configs_pos,contrast_median_y,contrast_min_y,contrast_max_y
+multiobjective,equal,13,13,14.09,4.59,23.04,19.95,6.48,29.75,4.42,13.1,12,39,39,12.86,0.97,30.04
+multiobjective,equity_green,13,13,6.17,1.79,11.24,10.44,3.33,16.42,2.38,5.15,13,39,39,7.03,0.48,13.95
+multiobjective,heat_led,13,13,21.39,5.84,38.79,26.61,9.28,56.07,6.15,15.78,12,39,39,17.07,1.82,48.3
+single_lst,single,13,12,24.88,0.0,59.63,32.99,0.0,77.49,8.39,-1.41,3,39,36,26.69,0.0,77.44

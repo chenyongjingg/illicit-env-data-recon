@@ -1,0 +1,26 @@
+{
+  "bbox_wsen": [
+    76.95,
+    28.52,
+    77.45,
+    28.82
+  ],
+  "crs": "EPSG:32643",
+  "resolution_m": 500.0,
+  "grid_height": 69,
+  "grid_width": 99,
+  "cells_in_grid": 6831,
+  "cells_written": 5102,
+  "dropped_missing_data": 0,
+  "dropped_cloud": 2,
+  "max_cloud_frac": 0.1,
+  "dropped_implausible_ndvi": 0,
+  "dropped_below_min_built": 1727,
+  "min_built": 0.05,
+  "lst_input": "delhi__ST_B10.tif",
+  "lst_scale": 0.00341802,
+  "lst_offset": 149.0,
+  "sr_scale": 2.75e-05,
+  "sr_offset": -0.2,
+  "pop_input": "delhi__GHS_POP.tif"
+}

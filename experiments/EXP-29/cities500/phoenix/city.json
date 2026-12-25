@@ -1,0 +1,14 @@
+{
+ "city": "phoenix",
+ "scene": "LC08_L2SP_037037_20210827_02_T1",
+ "scene_date": "2021-08-27",
+ "bbox": [
+  -112.25,
+  33.3,
+  -111.75,
+  33.6
+ ],
+ "utm_zone": 12,
+ "res_m": 500,
+ "source_1km_cells": "experiments/EXP-28/results/cities\\phoenix\\cells.csv"
+}

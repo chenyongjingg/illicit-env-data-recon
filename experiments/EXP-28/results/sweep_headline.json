@@ -1,0 +1,571 @@
+{
+ "new5": {
+  "n_configs": 360,
+  "n_positive": 253,
+  "n_ties": 104,
+  "n_negative": 3,
+  "min_contrast": -0.3269000000000001,
+  "max_contrast": 92.43246666666667,
+  "median_contrast": 6.7973333333333334,
+  "ties_by_model": {
+   "gbm": 48,
+   "rf": 24,
+   "ridge": 32
+  },
+  "neg_by_city_model": {
+   "berlin|gbm": 1,
+   "berlin|ridge": 1,
+   "phoenix|ridge": 1
+  }
+ },
+ "orig3_exp7": {
+  "n_configs": 216,
+  "n_positive": 201,
+  "n_ties": 15,
+  "n_negative": 0,
+  "min_contrast": 0.0,
+  "max_contrast": 100.0,
+  "median_contrast": 18.533416666666668,
+  "ties_by_model": {
+   "ridge": 15
+  },
+  "neg_by_city_model": {}
+ },
+ "main_cell": [
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 2.0,
+   "rate_pct": 10.0,
+   "drop_dir": 0.0,
+   "drop_rnd": 0.0,
+   "contrast": 0.0,
+   "contrast_sd": 0.0,
+   "sign": "tie"
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 2.0,
+   "rate_pct": 10.0,
+   "drop_dir": 0.0,
+   "drop_rnd": 0.0,
+   "contrast": 0.0,
+   "contrast_sd": 0.0,
+   "sign": "tie"
+  },
+  {
+   "city": "athens",
+   "model": "ridge",
+   "delta": 2.0,
+   "rate_pct": 10.0,
+   "drop_dir": 0.0,
+   "drop_rnd": 0.0,
+   "contrast": 0.0,
+   "contrast_sd": 0.0,
+   "sign": "tie"
+  },
+  {
+   "city": "berlin",
+   "model": "gbm",
+   "delta": 2.0,
+   "rate_pct": 10.0,
+   "drop_dir": 43.86,
+   "drop_rnd": 13.92,
+   "contrast": 29.93,
+   "contrast_sd": 9.24,
+   "sign": "positive"
+  },
+  {
+   "city": "berlin",
+   "model": "rf",
+   "delta": 2.0,
+   "rate_pct": 10.0,
+   "drop_dir": 44.2,
+   "drop_rnd": 11.07,
+   "contrast": 33.13,
+   "contrast_sd": 7.62,
+   "sign": "positive"
+  },
+  {
+   "city": "berlin",
+   "model": "ridge",
+   "delta": 2.0,
+   "rate_pct": 10.0,
+   "drop_dir": 2.97,
+   "drop_rnd": 1.04,
+   "contrast": 1.93,
+   "contrast_sd": 1.57,
+   "sign": "positive"
+  },
+  {
+   "city": "delhi",
+   "model": "gbm",
+   "delta": 2.0,
+   "rate_pct": 10.0,
+   "drop_dir": 0.0,
+   "drop_rnd": 0.0,
+   "contrast": 0.0,
+   "contrast_sd": 0.0,
+   "sign": "tie"
+  },
+  {
+   "city": "delhi",
+   "model": "rf",
+   "delta": 2.0,
+   "rate_pct": 10.0,
+   "drop_dir": 100.0,
+   "drop_rnd": 20.0,
+   "contrast": 80.0,
+   "contrast_sd": 40.68,
+   "sign": "positive"
+  },
+  {
+   "city": "delhi",
+   "model": "ridge",
+   "delta": 2.0,
+   "rate_pct": 10.0,
+   "drop_dir": 87.12,
+   "drop_rnd": 7.57,
+   "contrast": 79.55,
+   "contrast_sd": 5.34,
+   "sign": "positive"
+  },
+  {
+   "city": "phoenix",
+   "model": "gbm",
+   "delta": 2.0,
+   "rate_pct": 10.0,
+   "drop_dir": 52.86,
+   "drop_rnd": 10.79,
+   "contrast": 42.06,
+   "contrast_sd": 5.54,
+   "sign": "positive"
+  },
+  {
+   "city": "phoenix",
+   "model": "rf",
+   "delta": 2.0,
+   "rate_pct": 10.0,
+   "drop_dir": 50.91,
+   "drop_rnd": 9.57,
+   "contrast": 41.34,
+   "contrast_sd": 5.63,
+   "sign": "positive"
+  },
+  {
+   "city": "phoenix",
+   "model": "ridge",
+   "delta": 2.0,
+   "rate_pct": 10.0,
+   "drop_dir": 18.37,
+   "drop_rnd": 2.85,
+   "contrast": 15.53,
+   "contrast_sd": 2.75,
+   "sign": "positive"
+  },
+  {
+   "city": "singapore",
+   "model": "gbm",
+   "delta": 2.0,
+   "rate_pct": 10.0,
+   "drop_dir": 39.52,
+   "drop_rnd": 11.9,
+   "contrast": 27.62,
+   "contrast_sd": 15.44,
+   "sign": "positive"
+  },
+  {
+   "city": "singapore",
+   "model": "rf",
+   "delta": 2.0,
+   "rate_pct": 10.0,
+   "drop_dir": 37.78,
+   "drop_rnd": 8.33,
+   "contrast": 29.44,
+   "contrast_sd": 13.62,
+   "sign": "positive"
+  },
+  {
+   "city": "singapore",
+   "model": "ridge",
+   "delta": 2.0,
+   "rate_pct": 10.0,
+   "drop_dir": 48.67,
+   "drop_rnd": 7.0,
+   "contrast": 41.67,
+   "contrast_sd": 7.91,
+   "sign": "positive"
+  }
+ ],
+ "city_cells": {
+  "n": 120,
+  "n_positive": 96,
+  "n_tie": 24,
+  "n_negative": 0,
+  "min": 0.0,
+  "max": 71.32204444444444
+ },
+ "ties_detail": [
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 0.5,
+   "rate_pct": 1.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 0.5,
+   "rate_pct": 5.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 0.5,
+   "rate_pct": 10.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 0.5,
+   "rate_pct": 20.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 1.0,
+   "rate_pct": 1.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 1.0,
+   "rate_pct": 5.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 1.0,
+   "rate_pct": 10.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 1.0,
+   "rate_pct": 20.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 1.5,
+   "rate_pct": 1.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 1.5,
+   "rate_pct": 5.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 1.5,
+   "rate_pct": 10.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 1.5,
+   "rate_pct": 20.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 2.0,
+   "rate_pct": 1.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 2.0,
+   "rate_pct": 5.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 2.0,
+   "rate_pct": 10.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 2.0,
+   "rate_pct": 20.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 2.5,
+   "rate_pct": 1.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 2.5,
+   "rate_pct": 5.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 2.5,
+   "rate_pct": 10.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 2.5,
+   "rate_pct": 20.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 3.0,
+   "rate_pct": 1.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 3.0,
+   "rate_pct": 5.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 3.0,
+   "rate_pct": 10.0
+  },
+  {
+   "city": "athens",
+   "model": "gbm",
+   "delta": 3.0,
+   "rate_pct": 20.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 0.5,
+   "rate_pct": 1.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 0.5,
+   "rate_pct": 5.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 0.5,
+   "rate_pct": 10.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 0.5,
+   "rate_pct": 20.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 1.0,
+   "rate_pct": 1.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 1.0,
+   "rate_pct": 5.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 1.0,
+   "rate_pct": 10.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 1.0,
+   "rate_pct": 20.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 1.5,
+   "rate_pct": 1.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 1.5,
+   "rate_pct": 5.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 1.5,
+   "rate_pct": 10.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 1.5,
+   "rate_pct": 20.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 2.0,
+   "rate_pct": 1.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 2.0,
+   "rate_pct": 5.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 2.0,
+   "rate_pct": 10.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 2.0,
+   "rate_pct": 20.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 2.5,
+   "rate_pct": 1.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 2.5,
+   "rate_pct": 5.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 2.5,
+   "rate_pct": 10.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 2.5,
+   "rate_pct": 20.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 3.0,
+   "rate_pct": 1.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 3.0,
+   "rate_pct": 5.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 3.0,
+   "rate_pct": 10.0
+  },
+  {
+   "city": "athens",
+   "model": "rf",
+   "delta": 3.0,
+   "rate_pct": 20.0
+  },
+  {
+   "city": "athens",
+   "model": "ridge",
+   "delta": 0.5,
+   "rate_pct": 1.0
+  },
+  {
+   "city": "athens",
+   "model": "ridge",
+   "delta": 0.5,
+   "rate_pct": 5.0
+  },
+  {
+   "city": "athens",
+   "model": "ridge",
+   "delta": 0.5,
+   "rate_pct": 10.0
+  },
+  {
+   "city": "athens",
+   "model": "ridge",
+   "delta": 0.5,
+   "rate_pct": 20.0
+  },
+  {
+   "city": "athens",
+   "model": "ridge",
+   "delta": 1.0,
+   "rate_pct": 1.0
+  },
+  {
+   "city": "athens",
+   "model": "ridge",
+   "delta": 1.0,
+   "rate_pct": 5.0
+  },
+  {
+   "city": "athens",
+   "model": "ridge",
+   "delta": 1.0,
+   "rate_pct": 10.0
+  },
+  {
+   "city": "athens",
+   "model": "ridge",
+   "delta": 1.0,
+   "rate_pct": 20.0
+  },
+  {
+   "city": "athens",
+   "model": "ridge",
+   "delta": 1.5,
+   "rate_pct": 1.0
+  },
+  {
+   "city": "athens",
+   "model": "ridge",
+   "delta": 1.5,
+   "rate_pct": 5.0
+  },
+  {
+   "city": "athens",
+   "model": "ridge",
+   "delta": 1.5,
+   "rate_pct": 10.0
+  },
+  {
+   "city": "athens",
+   "model": "ridge",
+   "delta": 1.5,
+   "rate_pct": 20.0
+  }
+ ]
+}

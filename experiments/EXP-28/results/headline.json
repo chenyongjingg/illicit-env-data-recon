@@ -1,0 +1,134 @@
+{
+ "n_cities": 13,
+ "cities_positive_city_mean": 12,
+ "cities_models_positive": 36,
+ "city_models_total": 39,
+ "contrast_range": [
+  0.0,
+  59.62
+ ],
+ "median_contrast": 24.88,
+ "lowest": {
+  "city": "athens",
+  "contrast_dr": 0.0
+ },
+ "highest": {
+  "city": "beijing",
+  "contrast_dr": 59.62
+ },
+ "meta_pooled": [
+  {
+   "k": 9,
+   "pooled": 43.009217615257604,
+   "se": 7.162050854456347,
+   "ci_lo": 28.971597940523164,
+   "ci_hi": 57.04683728999204,
+   "tau2": 457.43408418852397,
+   "I2": 99.75695175010335,
+   "pi_lo": -9.002758390752753,
+   "pi_hi": 95.02119362126797,
+   "Q": 3291.5275067406387,
+   "p_Q": 0.0,
+   "scope": "original_3_OOF_9configs",
+   "k_excluded_zero_variance": 0
+  },
+  {
+   "k": 12,
+   "pooled": 26.652243604394158,
+   "se": 7.493814204021871,
+   "ci_lo": 11.964367764511291,
+   "ci_hi": 41.34011944427702,
+   "tau2": 665.9075477550696,
+   "I2": 99.81290788421441,
+   "pi_lo": -32.491008468870035,
+   "pi_hi": 85.79549567765835,
+   "Q": 5879.456733818758,
+   "p_Q": 0.0,
+   "scope": "new_intl_5_OOF_15configs",
+   "k_excluded_zero_variance": 3
+  },
+  {
+   "k": 15,
+   "pooled": 27.201703708852424,
+   "se": 2.2619837575572186,
+   "ci_lo": 22.768215544040274,
+   "ci_hi": 31.635191873664574,
+   "tau2": 75.28260317027389,
+   "I2": 99.18666002243143,
+   "pi_lo": 7.97034811986385,
+   "pi_hi": 46.433059297841,
+   "Q": 1721.2974138873747,
+   "p_Q": 0.0,
+   "scope": "archived_cn_5_OOF_15configs",
+   "k_excluded_zero_variance": 0
+  },
+  {
+   "k": 36,
+   "pooled": 30.991564329769453,
+   "se": 2.5940679899362435,
+   "ci_lo": 25.907191069494417,
+   "ci_hi": 36.07593759004449,
+   "tau2": 238.14074151525807,
+   "I2": 99.68740086916297,
+   "pi_lo": -0.7762149074073008,
+   "pi_hi": 62.75934356694621,
+   "Q": 11196.448277473562,
+   "p_Q": 0.0,
+   "scope": "all_13_cities_OOF_39configs",
+   "k_excluded_zero_variance": 3
+  }
+ ],
+ "moderation": [
+  {
+   "trait": "n_cells",
+   "n": 13,
+   "spearman_rho": 0.511,
+   "asym_p": 0.0743,
+   "perm_p_two_sided": 0.0808
+  },
+  {
+   "trait": "vuln_share",
+   "n": 13,
+   "spearman_rho": -0.33,
+   "asym_p": 0.2713,
+   "perm_p_two_sided": 0.2664
+  },
+  {
+   "trait": "ndvi_mean",
+   "n": 13,
+   "spearman_rho": -0.275,
+   "asym_p": 0.3637,
+   "perm_p_two_sided": 0.3645
+  },
+  {
+   "trait": "pop_mean_per_km2",
+   "n": 13,
+   "spearman_rho": 0.451,
+   "asym_p": 0.1223,
+   "perm_p_two_sided": 0.1242
+  },
+  {
+   "trait": "built_mean",
+   "n": 13,
+   "spearman_rho": 0.242,
+   "asym_p": 0.4262,
+   "perm_p_two_sided": 0.4225
+  },
+  {
+   "trait": "lst_mean_c",
+   "n": 13,
+   "spearman_rho": -0.538,
+   "asym_p": 0.0576,
+   "perm_p_two_sided": 0.0607
+  },
+  {
+   "trait": "clean_vuln_share_of_vuln",
+   "n": 13,
+   "spearman_rho": -0.258,
+   "asym_p": 0.3943,
+   "perm_p_two_sided": 0.3978
+  }
+ ],
+ "dir_thr_positive_configs": 16,
+ "dir_thr_total": 39
+}

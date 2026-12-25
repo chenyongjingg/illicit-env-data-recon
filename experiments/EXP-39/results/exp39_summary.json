@@ -1,0 +1,86 @@
+{
+ "universe": {
+  "base_records": 40,
+  "expansion_entries": 14,
+  "expansion_new_cases": 13,
+  "compliance_base_records": 18,
+  "excluded_base_records": 22,
+  "excluded_note": "3 weather-data acquisition records + 19 other asset types (location trace, GIS layer, remote sensing, other, darknet/telegram/news/academic)"
+ },
+ "trigger_coding": {
+  "rule": "external_signal keywords ['数据异常', '比对', '视频', 'CALID', '仪器使用记录', '数据核查', '监控视频']; inspection/campaign ['检查', '核查', '帮扶', '专项行动', '应急管控', '巡']; else case_selection_or_other",
+  "counts_18": {
+   "external_signal": 7,
+   "case_selection_or_other": 3,
+   "inspection_or_campaign": 8
+  },
+  "share_external": 0.389,
+  "records_by_class": {
+   "external_signal": [
+    "RED-CRT-001",
+    "RED-CRT-003",
+    "RED-CRT-009",
+    "RED-REG-002",
+    "RED-REG-004",
+    "RED-REG-007",
+    "RED-REG-008"
+   ],
+   "inspection_or_campaign": [
+    "RED-CRT-004",
+    "RED-CRT-005",
+    "RED-CRT-006",
+    "RED-CRT-007",
+    "RED-REG-001",
+    "RED-REG-005",
+    "RED-REG-006",
+    "RED-REG-009"
+   ],
+   "case_selection_or_other": [
+    "RED-CRT-002",
+    "RED-CRT-008",
+    "RED-REG-003"
+   ]
+  }
+ },
+ "repeat_offense": {
+  "compliance_18": {
+   "unknown": 11,
+   "no": 4,
+   "yes": 3
+  },
+  "base_40": {
+   "unknown": 28,
+   "no": 9,
+   "yes": 3
+  },
+  "note": "Tier-1 field repeat_offense; unknown is reported, not imputed"
+ },
+ "expansion_layer": {
+  "fields_present": [
+   "exp_id",
+   "source_type",
+   "source_doc",
+   "title",
+   "asset_type",
+   "volume",
+   "amount_rmb",
+   "amount_layer",
+   "quote_verified",
+   "note",
+   "quote"
+  ],
+  "has_trigger_field": false,
+  "has_repeat_field": false,
+  "quote_verified": 14,
+  "note": "the expansion table carries verbatim quotes, volume, amount and layer, but no structured enforcement-trigger or repeat-offence field; triggers and repeats are therefore not coded for the 13 expansion cases"
+ },
+ "sentence_outcome_present": 18,
+ "frame_nodes_tier1_status": {
+  "legitimate_demand": "no Tier-1 record-level field (case narratives only) -> interpretation",
+  "third_party_supply": "Tier-1 source_type + verbatim actor strings in case text; transaction_role/chain_tier are Tier-2",
+  "technically_complete_fabrication": "verbatim conduct in case text (Tier-1 quotes)",
+  "external_detection": "Tier-1 enforcement_trigger coded: 7 of 18 name an external data signal; 8 inspection/campaign; 3 case selection/other",
+  "repeat_and_institutional_lag": "Tier-1 repeat_offense: yes 3 / no 4 / unknown 11 of 18; legal amendment dates from primary instruments",
+  "public_models_inherit_contamination": "no Tier-1 record; simulation scenario only (EXP-28/29/34)"
+ }
+}

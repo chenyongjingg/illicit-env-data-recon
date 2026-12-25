@@ -1,0 +1,8 @@
+trait,n,spearman_rho,asym_p,perm_p_two_sided
+n_cells,13,0.511,0.0743,0.0808
+vuln_share,13,-0.33,0.2713,0.2664
+ndvi_mean,13,-0.275,0.3637,0.3645
+pop_mean_per_km2,13,0.451,0.1223,0.1242
+built_mean,13,0.242,0.4262,0.4225
+lst_mean_c,13,-0.538,0.0576,0.0607
+clean_vuln_share_of_vuln,13,-0.258,0.3943,0.3978

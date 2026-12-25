@@ -8,6 +8,15 @@ Code, de-identified data and experiment outputs for the manuscript:
 
 Submitted to *Nature Communications* (Article). The study documents recorded fees and illegal gains for falsified environmental compliance records in China (53 coded public records) and closes a loop from that market evidence to a simulation-based allocation consequence (directional "compliance-pass" contamination of land-surface-temperature labels), detection (residual-risk audit) and a cost–recovery boundary under explicit cost assumptions.
 
+## Dual track (branch `nature-cities`, 25 December 2026)
+
+This repository has two tracks:
+
+- **Fallback track (frozen):** the Nature Communications submission — tag `pre-nature-cities` (commit `b5a7320`, branch `round3`; branch `nc-revision` is the frozen backup and is not touched). If the Nature Cities submission is declined at initial screening, return to this frozen manuscript, make only small changes (title/abstract framing and journal formatting) and submit it to *npj Urban Sustainability*. **Do not submit the city-rebuilt Nature Cities version directly to npj Urban Sustainability.**
+- **Nature Cities track (this branch):** `manuscript_cities/` holds the rebuilt manuscript (title "Data integrity as urban adaptation infrastructure: falsified compliance records and the allocation of cooling investment"), its Methods and Supplementary Methods, five new main figures, Extended Data Tables 28–33, cover letter, suggested reviewers, four pre-response additions and title options. New experiments: EXP-28 (13-city typology), EXP-29 (multi-objective priority and 500 m scale), EXP-30 (cross-city audit budgets), EXP-34 (facility-to-grid mapping scenarios; OpenStreetMap sites), EXP-35 (detection, repair and recovery), EXP-36 (equity indices). A one-page summary is `NATURE_CITIES_SUMMARY.md`.
+
+The frozen track's checks (`pipeline/reproduce_check.py` 170/170; `pipeline/traceability.py` 58/58) and the Nature Cities checks (`pipeline/ncities_check.py`) are independent; the Nature Cities manuscript is built by `pipeline/manuscript_cities_build.py`.
+
 ## Status
 
 Repository assembled on 24 December 2026 (Round 4), updated in Round 5 and made public as the reproducibility archive cited in the manuscript (tag `v1.0`). The Science Data Bank record `10.57760/sciencedb.01dcm` (registered 9 December 2026) is cited as a supplementary deposit recorded there as restricted; the three-city cell tables are included here.
@@ -56,3 +65,13 @@ See `CITATION.cff`. Please cite the manuscript and this repository (tag `v1.0`).
 ## Contact
 
 Songze Zhu (corresponding author), People's Public Security University of China, Beijing 100038, China — 20196846@ppsuc.edu.cn
+
+## Three-track submission note (Round 8, branch `sa-revision`, 25 December 2026)
+
+This repository now carries three submission tracks:
+
+- **Science Advances (first submission; this branch `sa-revision`):** `manuscript_sa/` (main text `manuscript_sa.md` + docx/pdf, `supplementary_materials.pdf/.docx/.md`, figures, captions), `submission_package_sa/`, `SA_SUMMARY.md`. Build: `python pipeline/sa_build.py`; checks: `python pipeline/sa_check.py` (57/57).
+- **Fallback A — criminology-led version:** if Science Advances declines at initial screening, the authors may choose, on the reviewers’ points, a criminology-led rebuild for *Crime Science* (not prepared here).
+- **Fallback B — frozen manuscript:** tag `pre-sa` (= `a34fbdb`; branch `nature-cities` at that commit; the frozen Nature Communications manuscript is at tag `pre-nature-cities`, `nc-revision` untouched) for *npj Urban Sustainability* after small revisions.
+
+Do not mix the three versions in one submission.

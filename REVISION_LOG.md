@@ -256,3 +256,90 @@
 - GitHub `chenyongjingg/illicit-env-data-recon`（public）：主分支更新到 Round-6 快照（`b44974a`），其后又加一个「逐字节存储」提交并重建包，tag `v1.0` 指向最终 tip（投稿前；该 tag 即将由 Zenodo 归档）。新增 `.gitattributes`（`* -text`）并逐字节存储，使 `MANIFEST_SHA256.json`（729 条）在任意 clone、GitHub archive 与 Zenodo zip 中都成立（此前 CRLF→LF 规范化使抽样 202/400 条 manifest 哈希对不上 git 存储字节）；实测 tag→tip，7 个 raw 文件（含 manuscript_ns.md）哈希与 manifest 一致，无 `01_raw`/PII。
 
 ★ 终检发现的缺陷（已修）：`pipeline/frozen_facts.py` 的 `diff` 分支残留 `open(wordcount_report.md, "w")` ⇒ 每次 `diff` 都把词数报告截成 0 字节；已删该行，用 `pipeline/wordcount_report.py` 重生成（1,639 B），重跑 `diff` 确认不再改动它；随后重建仓库包/投稿包并同步 GitHub。
+
+---
+
+# Round 7 — Nature Cities 重构（branch `nature-cities`，基线 tag `pre-nature-cities` = `b5a7320`；冻结备用稿 `nc-revision` / `round3` 不动）
+
+## Phase 0 — 复现、红队、数据可得性、城市清单
+- 开工复现：`reproduce_check.py` 170/170 PASS、`traceability.py` 58/58 PASS（在 tag 之后、改稿之前测）。
+- **数据可得性盘点**：Planetary Computer STAC `landsat-c2-l2` 可用（搜索+SAS 窗口读）；JRC GHSL JEODPP 分块门户 2026-12-25 重定向到「service temporarily unavailable until 4 January」维护页（HEAD 200 但正文是 HTML，首个 zip 解压失败才发现）⇒ 改用 **AWS Open Data `s3://jrc-ghsl`（eu-central-1，JRC 官方镜像，匿名 HTTPS）** 的 R2023A 2020 30ss 全球栅格：`GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0.tif`（424.62 MB）、`GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0.tif`（173.09 MB），同一产品/版本/历元/分辨率；URL、字节数、SHA-256 写入每城 `provenance.json`；raw 不入 git（`.gitignore` 增 `experiments/EXP-28/raw/`）。ECOSTRESS 不用。
+- **STAC 候选检索**（`experiments/EXP-28/find_candidate_scenes.py` → `results/site_search.json`）：8 个候选城市 × 2021/2022 两个 4–10 月窗口，按归档 `fetch_inputs.py` 同规则（整幅覆盖优先、再云量）排序；全部候选均有覆盖 1.000 的晴空 Landsat 8 场景。
+- **红队预审**：三个独立上下文（城市科学 NC1 / 环境 ML NC2 / 环境犯罪学 NC3）→ `redteam/NC1_urban_science.md`、`NC2_env_ml.md`、`NC3_env_criminology.md`；汇总 `redteam_nature_cities.md`（3 条共同 desk-reject 风险 + 每人 2 个最想要的实验 + 可自动处理项与处置）。★ 红队抓到并核实两处冻结稿的文本错误：① **摘要与 Results 把 in-sample EXP-7/EXP-16 的 pooled 40.6 pp（CI 30.6–50.5；I² 99.9；PI 3.7–77.4）挂在「out-of-fold」臂上**（OOF 对比实为 43.1 pp，CI 29.6–56.2，ED Table 17）——数字集合没变所以 frozen-facts PASS 没抓到，属 Round 5/6 压缩时留下的错挂；② Methods EXP-4 仍写「11 new cases from four official sources (12 entries)」，与 13 new cases / 14 entries / seven documents 矛盾。另 Limitations (c)「53 records … from one jurisdiction, 11 of them … non-China」自相矛盾。均在 Nature Cities 重构稿中改正（不回流冻结稿）。红队称「PRISMA 指向 ED Fig. 1」在冻结稿中查无实据（只见 ED Fig. 4 的 flow 图例），不改。
+- **城市清单与获取方案**：`experiments/EXP-28/SITE_PLAN.md`——5 个新城市：Phoenix（BWh，美）、Delhi（BSh，印）、Singapore（Af，新）、Athens（Csa，希）、Berlin（Cfb，德）；另用归档 ScienceDB 里同管线已建的 5 个中国城市（杭州/合肥/武汉/西安/郑州）作「归档扩展集」⇒ 13 城（3 原始 + 5 归档中国 + 5 新国际）。选景：Phoenix 2021-08-27（0.00%）、Delhi 2021-04-01（0.03%）、Singapore 2021-06-17（14.10%）、Athens 2021-08-10（0.00%）、Berlin 先试 2021-07-15（33.19%）不足 500 格则换 2022-06-24 Landsat 9（0.20%）。
+
+## Phase 1 — EXP-28 城市类型学
+- **5 个新城市**（不改管线：`_archive_sciencedb/nanjing/fetch_inputs.py` + `build_grid.py`）：Phoenix 1,291 格（LC08 2021-08-27，云 0.00%）、Delhi 1,345（LC08 2021-04-01，0.03%）、Singapore 400（LC08 2021-06-17，14.10%；同城 6 个场景比选：400/361/228/197/194/35 格，取最多且最晴的 2021 场景）、Athens 743（LC08 2021-08-10，0.00%）、Berlin 834（2021-07-15 场景仅留 291 格 → 回退 LC09 2022-06-24，云 0.20%）。GHSL R2023A E2020 30ss：JRC 门户 2026-12-25 维护停服（302→维护页；HEAD 200 但正文是 HTML）⇒ 改用 JRC 官方 AWS 镜像 `s3://jrc-ghsl` 全球文件（GHS_POP 424,616,290 B sha256 b6eec24c…；GHS_BUILT_S 173,085,842 B sha256 c622f778…），按城裁剪窗口栅格（窗口与 SHA-256 记入 provenance.json），归档 `build_grid.py` 原样运行。另用归档同管线的 5 个中国城市（杭州/合肥/武汉/西安/郑州）⇒ **13 城**（3 原 + 5 归档中国 + 5 新国际）；城市级 IPCC 类：Cfa×6、Cwa、Dwa、Af、BSh、BWh、Csa、Cfb。
+- **EXP-21 OOF 主协议**在 10 个新增城市 × 3 模型 × 4 rates × 3 arms × 30 draws：10,800 行（`experiments/EXP-28/exp28_oof.py` → `results/oof_draws.csv`，2,119 s / 14 进程）。**结果**：城市级对比阳性 **12/13**、配置 **36/39**；城市级 18.9–59.6 pp（中位 24.9）；原始 3 城 9 个 OOF 配置对比 DL 随机效应合并 **43.0 pp（95% CI 29.0–57.0；I² 99.8%；PI −9.0–95.0）**；36 个非退化配置合并 31.0（25.9–36.1）。**Athens 清洁 top decile 含 0/163 脆弱格**（脆弱格均温 44.3 vs 其他 46.1 °C；观测 LST top decile 也无脆弱格）⇒ 对比按构造为 0（非方向反转）；清洁名单覆盖差异：Shanghai 68/304、Phoenix 59/234、Berlin RF 56/185、Beijing 6/288、Singapore 7/67、Delhi RF 2/299（ridge 38）。城市特征（n=13 描述性 Spearman）：n_cells 0.51（perm p .08）、均温 −0.54（.06）、人口密度 0.45（.12）、NDVI −0.28（.36）。★ 合并时剔除 0 方差配置（Athens）——否则方差下限 1e-6 让其主导池化（曾得 0.33 的荒谬值）。
+- **EXP-7 δ×rate 扫参**在 5 个新城市（EXP-7 规格，in-sample，300 trees，21,600 行）：360 配置 253 正 / 104 平 / 3 负（最负 −0.33 pp，berlin gbm/ridge、phoenix ridge）；城市级 120 格元 96 正 / 24 平 / 0 负（δ=2, rate=10 新城市 rf：Delhi 80.0、Phoenix 41.3、Berlin 33.1、Singapore 29.4 pp）。
+- 轨迹检查：`frozen_facts` 不适用于新稿；新数字进入 `pipeline/ncities_check.py`（见 Phase 7）。
+## Phase 2 — EXP-29 多目标 + MAUP（与 EXP-36 同跑）
+- 规则：composite = w_H·rank(pred LST) + w_P·rank(pop) + w_G·(1−rank(NDVI))，top decile；权重 heat_led 0.5/0.3/0.2、equal 1/3、equity_green 0.2/0.4/0.4；OOF 13 城×3 模型×30 draws，rate 10%（`experiments/EXP-29/results/mo_draws.csv` 14,040 行，815 s）。引用的热公平/绿地公平文献取自已核验参考表（hsu2021, qu2026, sun2026, wu2026, mears2019, yin2024…），未新增文献。
+- **结果**：合成规则全部 **13/13 城市、39/39 配置阳性**；对比中位 21.4 / 14.1 / 6.2 pp（heat-led 城市级 5.8–38.8）；脆弱格 dropout 中位 26.6 / 20.0 / 10.4% vs 单一 LST 33.0%；比单一规则更低的配置 30/32/35（of 39）；Athens 在合成规则下 top decile 含脆弱格且对比为正。→「多目标使造假后果更小但非无害」。
+- **MAUP**：5 新城市 500 m 同源同规则重建（1,648–5,118 格）；500 m OOF rf+ridge（`experiments/EXP-29/results_500m/mo_draws.csv` 3,600 行，1,872 s）：4 个非退化城市对比 Berlin 19.3、Delhi 75.0、Phoenix 31.9、Singapore 30.3 pp（中位 31.1）vs 1 km 18.9/35.3/30.6/21.7（中位 26.1）；方向不变、幅度相近或更大；Athens 500 m 仍退化（rf 清洁 top 0 脆弱格；ridge 约 1 格，定向后归零）。
+## Phase 3 — EXP-30 跨城审计预算
+- 13 城逐城检出曲线（残余风险 vs 随机审计；directional 10%、δ=2、OOF RF 5 折、30 draws；σ=0.5、τ=1.5、噪声种子同 EXP-8；`experiments/EXP-30/exp30_budget.py`，417 s）。总容量 F 1–30% of 13,851 records；4 规则：equal_share、risk_weighted(∝n)、equity_weighted(∝脆弱格人口)、combined(∝√(n·V))；目标：检出数、检出脆弱人口份额、挽回资金（budget_shift_per_10k × 项目预算/10k，¥10,000/优先格）；成本假设 ¥50/200/500 每条。
+- **结果（F=10%，1,385 审计）**：残余检出 468（combined）/451–471（各规则）vs 随机 117–120；挽回 ¥0.758M（¥0.65–0.77M；combined 比 equal 多 16%，¥652,531）；达脆弱人口 17%（equity 18%）。净收益（¥200/条）：F≤30% 四规则均为正（combined F=10% +¥482,000）；¥500/条：F≥20% 四规则均负，F=10% 仅 equal 为负，其余三正。★ 首次实现把 M×TPR×预算 的 10k 单位乘错 100 倍（recovered 千万级），已改公式重跑。与 EXP-35 联接：`exp30_exp35_link.py` → `results/link_audit_repair.csv`（correct 19.7% 恢复、每城均审计成本 ¥21,277 @¥200 ⇒ 9.27%/¥10k；trimmed 免审计但中位 10% 且不稳）。
+## Phase 4 — EXP-34 映射、EXP-35 修复、EXP-36 公平
+- **EXP-34**（`fetch_osm_facilities.py` Overpass API 2026-12-25；13 城 196–4,279 个 OSM 工业/设施点；全为真实 OSM 点，无 synthetic）：7 情景（point、1/2/5 km 缓冲、population/built-up 加权扩散 λ=2 km、random_map 零模型）；定向靶向：设施按核在脆弱格上的质量 a_s 加权抽样、每次污染核内 1 格、累计到名义剂量 m 或停滞；OOF rf+ridge 30 draws（`results/mapping_draws.csv` 5,460 行，1,652 s）。**rf 中位**：2 km 主情景 26.2%（ratio 0.65；剂量落脆弱格 48%）；point 33.3%（0.80；仅 3/13 城达名义剂量，中位 63 格=55% m）；1 km 34.8%（0.78；65%）；pop diffusion 26.2%（0.64；50%）；built diffusion 20.2%（0.51；38%）；5 km 17.8%（0.48；37%）；random_map 10.7% vs random arm 11.0%；每情景 11–12/13 城高于随机零模型（Athens 例外）。
+- **EXP-35**（`exp35_repair.py`）：direction 10% δ=2，OOF RF 13 城 + gbm/ridge 原 3 城（修正后重跑），30 draws；残余分数审计 top 10%，σ=0.5，τ=1.5；臂 none/drop/correct/downweight/trimmed(+huber for gbm/ridge)。**RF 结果**：检出 recall 均 32%（11–53%）、PPV 中位 99.8%、3.0 audits/caught；恢复：correct 19.7%（中位 20.5%，7.7–32.0）、drop 19.3%、downweight 11.9%、trimmed 均 7.8%/中位 10.0%（8 城正、1 城 0、3 城负；−36.4 至 +29.7；Athens 未定义）；脆弱格偏差 −0.87 → −0.56/−0.58 °C。★ 首跑发现 gbm/ridge 的 trimmed 用了 RF、huber 用了线性 Huber（编码错误）⇒ 修正 `oof()` 后仅重跑 gbm/ridge 并合并（RF 主结果不受影响）。★ 曾写「helping in nine cities」= 错；实为 8 正 1 零 3 负。
+- **EXP-36**（`exp36_equity.py`）：以**开尔文**（比值尺度）预测热做人口加权 Gini / Theil（含 between/within 脆弱状态分解）/ Atkinson(0.5,1)；按人口五等分组的平均预测热变化（`equity_k_draws.csv` 4,680 行、`quintile_draws.csv` 23,400 行，814 s）。**结果**：Gini/Theil 在 30/39 配置下降（中位 −1.8×10⁻⁴、−1.1×10⁻⁶），31/39 比随机更降；最密人口五分位降幅最大（−0.68 vs −0.20 °C；39/39 配置最负均为 Q5）。★ 首版以 °C 预测热算 Gini（非比值尺度），改为 K 重算（EXP-29 的 °C 版 `equity_draws.csv` 仅作中间产物，不在稿中引用）。
+## Phase 5 — 可选增强
+- **EXP-37**（P1，限时）：抓取 2 页公开采购公告（中国政府采购网 2025-11-14 汶川环境执法性监测服务：监测指标 126 元、人员 215 元、车辆 255 元；2025-10-28 鲅鱼圈第三方综合检测：包 1 ¥950,000 + 包 2，单价按辽价函 2014-160 折扣）并逐字核验（页面 sha256 记入 `experiments/EXP-37/EXP37_NOTE.md`）；公告没有「每份报告」合法价格，换算需要假设指标数/人次 ⇒ **停止，不构造合法费用反事实，保留限制**。
+- EXP-31/32/33 未做（时间/数据可得性）；红队建议的自适应对手审计规避未建模，写入 Limitations。
+## Phase 6 — Nature Cities 主线重构
+- 标题（brief 候选）：Data integrity as urban adaptation infrastructure: falsified compliance records and the allocation of cooling investment（120 字符；另备 2 个 79/64 字符选项，见 `manuscript_cities/title_options_cities.md`；索引到的刊规标题上限 90 字符，官方页 503 无法直读，在 options 中提示作者确认）。
+- 摘要 150 词；首句落在城市降温投资依赖环境记录；结果顺序：记录市场（价格与供应链压到 ~1 段）→ 城市类型学 → 多目标与尺度 → 记录映射 → 分配后果（含公平）→ 检测—修复 → 跨城审计预算 → 阴性结果一段；Discussion/政策全部城市化（采购风险信号、分区再测、多目标排序、跨城审计预算）；结尾保留并微调一般化收束。main 3,427 词（Intro–Limitations ≤3,500）；Methods 1,626 词（≤3,000）；原详细方法（EXP-1…27 逐项）转为 Supplementary Methods（4,473 词，同序续引 71–72）。References 72 条（guideline ≤50，**未删**，在 summary 中标注偏差）。Display items：5 图 + Table 1 = 6（≤8）。
+- Fig. 1 新绘「城市适应数据供应链」概念图（实线=观察到；虚线=情景链接）；Fig. 2 = 旧 Fig1（价格层）+ 旧 Fig2（供应链）合并；Fig. 3 新城类型学（地图散点 + 清洁名单覆盖 + 特征相关）；Fig. 4 规则/映射/尺度；Fig. 5 修复/预算。旧 Fig3/4/5 进 Supplementary（不重复）。ED Tables 28–33 新生成（`pipeline/ncities_extended_data.py`）；ED 1–27 与 ED Figs 1–4 沿用。
+- ★ 修正（仅 Nature Cities 分支；冻结 NC 稿不动）：① 摘要/Results 的 OOF 错挂（40.6→OOF 43.0，CI 29.0–57.0）；② Methods EXP-4 旧计数（11 新案/12 条→13 新案/14 条七份文件）；③ Limitations (c) 自相矛盾句；④ 新增清洁名单分母（clean_vuln_in_top）；⑤ 术语 1-km cells；⑥ 场景日期/平台入表与 Limitations。
+- `pipeline/manuscript_cities_build.py`（从冻结 build_report 读 V、新 nc_* 由结果文件计算；引用按首现重排 1–72，main 1–70、Methods 71–72）→ `manuscript_cities/manuscript_cities.md`（150 词摘要 / 3,427 主文 / 1,626 方法）。
+## Phase 7 — 终检与双轨交付
+- `pipeline/ncities_check.py`：**47/47 PASS**（`validation/ncities_check_report.md`、`validation/ncities_claims.csv`）：逐条新数字由结果文件复算并断言字面在稿；引用 1..72 首现递增、main 1–70 Methods 71–72、无越界未引；`[TODO: DOI]` 恰 1 处且在 GitHub URL 之后；无 `{{`、无 `[UNVERIFIED]`；摘要 0 引用。冻结轨复验：`reproduce_check.py` 170/170、`traceability.py` 58/58。
+- `run_all.py` 追加 Round 7 段（EXP-28/29/29-500m/30/34/35/36 + 构建/ED/图/检查；heavy 步骤带 reuse）。
+- `pipeline/make_ncities_package.py` → `submission_package_cities/` 112 文件：`manuscript_cities.docx/.pdf/.md`（15 页）、`supplementary_methods.docx/.md`、5 主图 + 4 ED 图（png+pdf）、ED 1–33、statements（data_code_availability 改为 13 城版）、cover letter、suggested reviewers（城市科学/热公平/数据治理/空间 ML）、四段预回应、title options、NATURE_CITIES_SUMMARY、redteam；MANIFEST 112/112 校验通过。
+- `README.md` 加「Dual track」节：冻结 NC 稿（tag `pre-nature-cities`；`nc-revision` 不动）为备用；Nature Cities 初筛不过 ⇒ 回备用稿小改投 npj Urban Sustainability；**城市重构版不得直接改投 npj US**。
+- 未完成/偏差：参考文献 72>50 guideline；标题 120 字符>90 guideline（给短选项）；EXP-31/32/33 未做；无合法费用对照；自适应对手未建模；多场景热定义/外部优先清单基准未做；单景季节不同与 Singapore 400 格 / Athens 空分母已写入 Limitations。
+
+---
+
+# Round 8 — Science Advances 重构（branch `sa-revision`，基线 tag `pre-sa` = `a34fbdb`；`nc-revision` 与 `nature-cities` 两轨未动）
+
+定位：环境数据犯罪如何把合规记录变成可交易商品、沿数据供应链污染公共资源配置；风险导向检测、修复与审计如何治理该供应链；城市适应投资为首个被系统量化的应用场景。
+
+## Phase 0 — 复现、SA 红队
+- 开工复核：`reproduce_check.py` 170/170、`traceability.py` 58/58、`citation_audit.py`（72 refs，33/33 reviewed）、`numbering_audit.py` PASS、`ncities_check.py` 47/47。
+- 三个独立上下文（SA1 环境犯罪学/公共治理；SA2 空间 ML；SA3 综合刊编辑）→ `redteam/SA1_criminology_governance.md`、`SA2_spatial_ml.md`、`SA3_editor.md`；汇总 `redteam_sa.md`。**三个阻塞点**：① 记录→分配是模拟，标签是 LST 检索而非合规产品；② 市场证据薄且单边（5+5 个单价点，单法域），量级依赖假设；③ 犯罪学「装饰化」且 Fig.1「observed」箭头与 Tier-2 解释字段矛盾。**最需要的补强**：SA1 要 Tier-1 证据审计（重设 EXP-39）；SA2 要 δ 阈值反演；SA3 要跨法域/跨领域编码样本（本轮只做 EXP-40 披露比较）。**自动修复项**（已采纳）：①「13 cities on four continents」实为三大洲（亚洲：中国、印度、新加坡；北美：美国；欧洲：希腊、德国）；②「records」只指 53 条合规记录，1-km 单元称「labels」；③ 摘要不堆 CI 与单项预算数；④ Fig.1 箭头只留 Tier-1；⑤「supplier concentration」改列为未检验假设；⑥ 删内部「companion NC version」字样、状态只说一次。
+
+## Phase 1 — 犯罪学理论内核（`manuscript_sa/THEORY_NOTES.md`）
+- 六股文献对话（每篇写「解释了什么/本文新增什么」）：crime scripts（Hutchings & Holt 2015；Holt & Lampke 2010；Huang 2018）；非法市场与供应链组织（Holt & Lampke；Huang；Crain 2018；Lyon 2014；Chen 2025）；环境/绿色犯罪学（South 1998）；第三方监测与委托—代理（Duflo 2013；Greenstone 2022；Niu 2020；Zhao 2021；Wang & Ma 2024；Zhang & Liu 2022；Liu 2016；Yu 2023）；威慑/再犯/制度滞后（Wang 2023；Greenstone 2022；Yu 2023）；credence goods 与第三方认证（**新增 2 篇，Crossref 核验通过**：Dulleck & Kerschbamer 2006, *J. Econ. Lit.* 44, 5–42, doi:10.1257/002205106776162717；Short & Toffel 2010, *Adm. Sci. Q.* 55, 361–396, doi:10.2189/asqu.2010.55.3.361）。参考表 72→**74**（≤80 guideline）。
+- 框架统一为 **record fraud as supply-chain crime**（合法需求→第三方供给→技术完整造假→外部检测困难→再犯与制度滞后→公共模型继承污染）；六节点逐条标注 Tier-1 证据状态。命题：可信度型合规记录的检出概率是「与记录正交的数据流的独立性与可及性」的函数，而非单纯检查强度或刑罚严厉度（自指检查可被供应商满足）。
+- 治理小节设计：风险导向检查、供应商信号（假设）、外部交叉验证、行刑衔接与从业禁止、披露制度。
+
+## Phase 2 — 有限补强（只用已有数据/公开源）
+- **EXP-39（重设：Tier-1 证据审计 + 犯罪脚本）**：18 条合规基础记录，`enforcement_trigger`（逐字串，机械关键词规则编码）：外部数据信号 **7**、检查/专项行动 **8**、案件选编/行政记录 **3**；`repeat_offense`：yes 3 / no 4 / unknown 11（40 条基础记录：3/9/28）；13 条扩展记录无结构化 trigger/repeat 字段。犯罪脚本 20 条逐字引文全部经子串核验（深圳龙岗 RED-REG-004、南京 RED-CRT-007、临汾 RED-CRT-001 对照），见 §EXP-39 结果与 Table S35。★ 首版 Fig.3 文本溢出/CJK 缺字 → 重画为短标签网格（20 引文在 Table S35 逐字给出）。
+- **EXP-40（国际披露比较，仅用已存快照）**：VW、Cummins、瑞士 SK.2025.9、保加利亚 EPPO、意大利 Ilva；明示数量 3/5、量化金额 3/5、为伪造记录支付的单价 **0/5**；中国侧 10/31 条合规记录可导出单价（5 价层+5 收益层）。→「价格透明度是披露制度的属性」。Table S36。
+- **EXP-38（合法费用对照，限时，部分）**：唯一匹配产品＝机动车排放检验证书。抓到并保存官方收费清单 PDF（连云港物价局/财政局 连价费〔2015〕46 号，2015-05-07，item 24 机动车尾气检测费：稳态工况法 60 元/车·次、双怠速/烟度法 ≤20 元、怠速法 8/12 元）；记录值深圳 ¥170/份 → 2.8×/8.5×/21×（20 元上限、8 元怠速）；保存 sha256 与文本核验。**仅 1/5 价层点有对照；监测报告无合法费用反事实**；不称溢价；局限保留。Table S37。
+- **δ* 阈值反演（SA2 要求，`exp28_threshold.py`，只用已有扫参 draws）**：8 城×3 模型=24 配置；对比在最小扫描位移 δ=0.5 °C 即出现于 **19/24**，δ=1.0 再多 1（北京 ridge），从不出现 4（雅典×3 退化；德里 gbm）；均值对比 δ=0.5 的 10.6 pp → δ=3.0 的 31.7 pp；δ≥1 °C 起 20/24 为正。Table S38。
+
+## Phase 3 — SA 正文（`manuscript_sa/`，构建 `pipeline/sa_build.py`）
+- 标题：**The illicit market for environmental compliance records and its propagation into public allocation models**（105 字符 ≤135；短标题 Illicit compliance markets and public allocation，48 字符；另备 2 个见 `title_options_sa.md`）。
+- 摘要 **147 词**（≤150，无引用）：价格与模块化供应链；13 城定向污染 12/13 城市（18.9–59.6 pp）、映射衰减至 65%；审计检出 32%、修复挽回约五分之一、净收益受成本约束。删 CI 堆叠、比例序列与单项预算数字。
+- **正文 4,660 词**（Intro→Limitations）；**Materials and Methods 1,980 词**；References 74（首现重排，新增两篇为第 44、45 号）；图注 6 条；Acknowledgments / Funding / Author contributions / Competing interests / Data and materials availability；Table 1。
+- Results 顺序：① 环境合规记录非法市场（价格分层、供应链两案、Tier-1 证据审计、披露差异、合法费用对照、阴性结果）；② 从伪造记录到公共分配模型的传播（设施映射、方向性合规化、δ*、匹配剂量）；③ 跨城市分配后果（13 城、预算错配、公平指标；多目标规则与 500 m 尺度作情境条件/制度缓冲）；④ 检测、修复与跨城审计治理。
+- Discussion：数据犯罪＝公共决策的供应链风险；城市适应为首个量化场景并讨论碳市场、补贴、配额、跨境核查的可迁移性；**「Criminal governance and enforcement implications」小节**（五条：风险导向检查；供应商信号（明示为未检验假设）；外部交叉验证；行刑衔接与从业禁止；披露）；Limitations (a)–(d)；收束段。
+- AAAS 口径 AI 声明（Methods）：经 Claude Code CLI 的 AI 助手，会话记录模型标识 `deepseek-v4-flash`；用于解释字段编码、文本起草/编辑、分析代码；所有数字由存储结果重算；图为代码生成（Fig.1 为 matplotlib 示意图，非生成式图像）。
+
+## Phase 4 — 图与 Supplementary Materials
+- 主图 6 幅（矢量 PDF + 300 dpi PNG）：Fig.1 供应链概念（Tier-1 标签）；Fig.2 价格层+供应链；Fig.3 犯罪脚本（EXP-39）；Fig.4 映射/阈值反演/13 城地图；Fig.5 13 城对比/规则/人口五分位；Fig.6 修复/预算。展示项 6 图+Table 1 = 7（≤10）。
+- `pipeline/sa_supplementary.py` → `manuscript_sa/supplementary_materials.pdf`（2.6 MB，72 页）、`.docx`、`.md`：Supplementary Text（详细方法 4,473 词，重渲染同号续引）；Figs. S1–S8；Tables S1–S38（S1–S33＝ED 1–33 重编号；S34–S38 新增）；Data S1–S10 CSV。全文 **0 处「Extended Data」** 字样（脚本统一转换）。
+
+## Phase 5 — 投稿包、学科关联自检
+- `pipeline/make_sa_package.py` → `submission_package_sa/` 54 文件：manuscript docx/pdf（18 页）/md、supplementary pdf/docx/md、figures（28 文件）、supplementary（10 CSV）、cover letter（一页）、plain_language_summary、suggested_reviewers（11 位，覆盖环境犯罪学/公共治理/城市与环境 ML/数据科学）、pre_response（六条）、submission_checklist、title_options、SA_SUMMARY、redteam_sa、MANIFEST（54/54 校验通过）。
+- **公安学学科关联自检**（四项皆「是」）：研究对象＝环境数据犯罪；执法司法材料仍是核心证据；犯罪供应链、再犯、外部发现与法律演进仍在主文；有实质执法治理小节。
+- `HUMAN_TASKS.md` 仍两项（Zenodo DOI 回填；伦理自判确认），并注明 SA 版同一占位符及回填后的重跑命令。
+- `README.md` 追加三轨说明：SA 首投；若 SA 初筛不过，按意见选择 Crime Science（犯罪学主导版）或回 `nc-revision`/`pre-sa` 投 npj Urban Sustainability；三版不得混用。
+
+## Phase 6 — 终检
+- `pipeline/sa_check.py`：**57/57 PASS**（`validation/sa_check_report.md`、`validation/sa_claims.csv`）：新旧数字均从结果文件复算并断言在稿；引用 1..74 首现递增、74/74 被引、摘要无引用；`[TODO: DOI]` 恰 1 处且在 GitHub URL 之后；无 `{{`、无 `[UNVERIFIED]`、无「Extended Data」。
+- 冻结轨复核仍过：reproduce 170/170；traceability 58/58；ncities 47/47。`run_all.py` 追加 Round 8 段（threshold/EXP-38/39/40 + sa build/figures/supplementary/check/package）。
+- 偏差/未做：参考文献保留「et al.」作者缩写的已核验字符串（SA 全作者格式留制作阶段）；SM 表未严格按首现顺序（沿用 S1–S33 编号）；无跨法域跨领域编码样本；δ 无实测锚点；对手被动；审计成本为假设；脆弱性与模型特征（人口、NDVI）共线沿用原分析。

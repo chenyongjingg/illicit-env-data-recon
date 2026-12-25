@@ -1,0 +1,26 @@
+{
+  "bbox_wsen": [
+    -112.25,
+    33.3,
+    -111.75,
+    33.6
+  ],
+  "crs": "EPSG:32612",
+  "resolution_m": 500.0,
+  "grid_height": 68,
+  "grid_width": 94,
+  "cells_in_grid": 6392,
+  "cells_written": 5118,
+  "dropped_missing_data": 0,
+  "dropped_cloud": 0,
+  "max_cloud_frac": 0.1,
+  "dropped_implausible_ndvi": 1,
+  "dropped_below_min_built": 1273,
+  "min_built": 0.05,
+  "lst_input": "phoenix__ST_B10.tif",
+  "lst_scale": 0.00341802,
+  "lst_offset": 149.0,
+  "sr_scale": 2.75e-05,
+  "sr_offset": -0.2,
+  "pop_input": "phoenix__GHS_POP.tif"
+}

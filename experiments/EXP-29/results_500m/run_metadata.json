@@ -1,0 +1,45 @@
+{
+ "cities": [
+  "phoenix",
+  "delhi",
+  "singapore",
+  "athens",
+  "berlin"
+ ],
+ "models": [
+  "rf",
+  "ridge"
+ ],
+ "rate": 0.1,
+ "arms": [
+  "directional",
+  "random",
+  "threshold"
+ ],
+ "schemes": {
+  "heat_led": [
+   0.5,
+   0.3,
+   0.2
+  ],
+  "equal": [
+   0.3333333333333333,
+   0.3333333333333333,
+   0.3333333333333333
+  ],
+  "equity_green": [
+   0.2,
+   0.4,
+   0.4
+  ]
+ },
+ "draws": 30,
+ "trees": 200,
+ "delta": 2.0,
+ "seed": 7,
+ "folds": 5,
+ "cells_dir": "experiments/EXP-29/cities500",
+ "elapsed_s": 1872.1,
+ "finished_utc": "2026-12-25T04:23:37Z",
+ "definition": "composite = wH*rank01(pred_LST) + wP*rank01(pop) + wG*(1-rank01(ndvi)); top 10% by composite; vulnerable = pop>=p70 & ndvi<=median (unchanged)"
+}

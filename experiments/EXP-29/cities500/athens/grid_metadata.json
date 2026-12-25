@@ -1,0 +1,26 @@
+{
+  "bbox_wsen": [
+    23.5,
+    37.88,
+    24.0,
+    38.18
+  ],
+  "crs": "EPSG:32634",
+  "resolution_m": 500.0,
+  "grid_height": 70,
+  "grid_width": 90,
+  "cells_in_grid": 6300,
+  "cells_written": 2834,
+  "dropped_missing_data": 0,
+  "dropped_cloud": 0,
+  "max_cloud_frac": 0.1,
+  "dropped_implausible_ndvi": 3,
+  "dropped_below_min_built": 3463,
+  "min_built": 0.05,
+  "lst_input": "athens__ST_B10.tif",
+  "lst_scale": 0.00341802,
+  "lst_offset": 149.0,
+  "sr_scale": 2.75e-05,
+  "sr_offset": -0.2,
+  "pop_input": "athens__GHS_POP.tif"
+}

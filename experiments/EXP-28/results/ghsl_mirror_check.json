@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-25",
+ "tiles_dir": "D:/thermal-equity-data-integrity/data/raw",
+ "global_dir": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl",
+ "checks": [
+  {
+   "product": "GHS_BUILT_S",
+   "tile": "GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0_R5_C30.tif",
+   "shape": [
+    1200,
+    1200
+   ],
+   "identical": true
+  },
+  {
+   "product": "GHS_BUILT_S",
+   "tile": "GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0_R6_C29.tif",
+   "shape": [
+    1200,
+    1200
+   ],
+   "identical": true
+  },
+  {
+   "product": "GHS_BUILT_S",
+   "tile": "GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0_R6_C30.tif",
+   "shape": [
+    1200,
+    1200
+   ],
+   "identical": true
+  },
+  {
+   "product": "GHS_BUILT_S",
+   "tile": "GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0_R6_C31.tif",
+   "shape": [
+    1200,
+    1200
+   ],
+   "identical": true
+  },
+  {
+   "product": "GHS_BUILT_S",
+   "tile": "GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0_R7_C30.tif",
+   "shape": [
+    1200,
+    1200
+   ],
+   "identical": true
+  },
+  {
+   "product": "GHS_POP",
+   "tile": "GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0_R5_C30.tif",
+   "shape": [
+    1200,
+    1200
+   ],
+   "identical": true
+  },
+  {
+   "product": "GHS_POP",
+   "tile": "GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0_R6_C29.tif",
+   "shape": [
+    1200,
+    1200
+   ],
+   "identical": true
+  },
+  {
+   "product": "GHS_POP",
+   "tile": "GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0_R6_C30.tif",
+   "shape": [
+    1200,
+    1200
+   ],
+   "identical": true
+  },
+  {
+   "product": "GHS_POP",
+   "tile": "GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0_R6_C31.tif",
+   "shape": [
+    1200,
+    1200
+   ],
+   "identical": true
+  },
+  {
+   "product": "GHS_POP",
+   "tile": "GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0_R7_C30.tif",
+   "shape": [
+    1200,
+    1200
+   ],
+   "identical": true
+  }
+ ],
+ "all_identical": true
+}

@@ -1,0 +1,16 @@
+city,model,delta,rate_pct,drop_dir,drop_rnd,contrast,contrast_sd,sign
+athens,gbm,2.0,10.0,0.0,0.0,0.0,0.0,tie
+athens,rf,2.0,10.0,0.0,0.0,0.0,0.0,tie
+athens,ridge,2.0,10.0,0.0,0.0,0.0,0.0,tie
+berlin,gbm,2.0,10.0,43.86,13.92,29.93,9.24,positive
+berlin,rf,2.0,10.0,44.2,11.07,33.13,7.62,positive
+berlin,ridge,2.0,10.0,2.97,1.04,1.93,1.57,positive
+delhi,gbm,2.0,10.0,0.0,0.0,0.0,0.0,tie
+delhi,rf,2.0,10.0,100.0,20.0,80.0,40.68,positive
+delhi,ridge,2.0,10.0,87.12,7.57,79.55,5.34,positive
+phoenix,gbm,2.0,10.0,52.86,10.79,42.06,5.54,positive
+phoenix,rf,2.0,10.0,50.91,9.57,41.34,5.63,positive
+phoenix,ridge,2.0,10.0,18.37,2.85,15.53,2.75,positive
+singapore,gbm,2.0,10.0,39.52,11.9,27.62,15.44,positive
+singapore,rf,2.0,10.0,37.78,8.33,29.44,13.62,positive
+singapore,ridge,2.0,10.0,48.67,7.0,41.67,7.91,positive

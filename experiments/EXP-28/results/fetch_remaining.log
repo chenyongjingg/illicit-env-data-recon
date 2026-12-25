@@ -1,0 +1,36 @@
+ata_recon_2026-12-24\experiments\EXP-28\raw\phoenix__ST_B10.tif (1273, 1685)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\phoenix__SR_B4.tif (1273, 1685)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\phoenix__SR_B5.tif (1273, 1685)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\phoenix__QA_PIXEL.tif (1273, 1685)
+cells written: 1291 of 1598 grid cells (0 dropped for missing LST/NDVI/population, 0 cloudy, 0 implausible NDVI, 307 below built-up threshold)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\results\cities\phoenix\cells.csv and D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\results\cities\phoenix\grid_metadata.json
+  phoenix: 1291 cells (scene LC08_L2SP_037037_20210827_02_T1, 0.00% cloud, date 2021-08-27) in 58s
+it_env_data_recon_2026-12-24\experiments\EXP-28\raw\delhi__ST_B10.tif (1289, 1783)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\delhi__SR_B4.tif (1289, 1783)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\delhi__SR_B5.tif (1289, 1783)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\delhi__QA_PIXEL.tif (1289, 1783)
+cells written: 1345 of 1750 grid cells (0 dropped for missing LST/NDVI/population, 0 cloudy, 0 implausible NDVI, 405 below built-up threshold)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\results\cities\delhi\cells.csv and D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\results\cities\delhi\grid_metadata.json
+  delhi: 1345 cells (scene LC08_L2SP_146040_20210401_02_T1, 0.03% cloud, date 2021-04-01) in 74s
+n_2026-12-24\experiments\EXP-28\raw\singapore__ST_B10.tif (1254, 2003)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\singapore__SR_B4.tif (1254, 2003)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\singapore__SR_B5.tif (1254, 2003)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\singapore__QA_PIXEL.tif (1254, 2003)
+cells written: 400 of 1904 grid cells (2 dropped for missing LST/NDVI/population, 688 cloudy, 3 implausible NDVI, 811 below built-up threshold)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\results\cities\singapore\cells.csv and D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\results\cities\singapore\grid_metadata.json
+  singapore: 400 cells (scene LC08_L2SP_125059_20210617_02_T1, 14.10% cloud, date 2021-06-17) in 83s
+nv_data_recon_2026-12-24\experiments\EXP-28\raw\berlin__ST_B10.tif (1287, 1247)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\berlin__SR_B4.tif (1287, 1247)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\berlin__SR_B5.tif (1287, 1247)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\berlin__QA_PIXEL.tif (1287, 1247)
+cells written: 291 of 1225 grid cells (0 dropped for missing LST/NDVI/population, 835 cloudy, 0 implausible NDVI, 99 below built-up threshold)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\results\cities\berlin\cells.csv and D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\results\cities\berlin\grid_metadata.json
+  berlin retained only 291 cells on 2021-07-15 -> fallback 2022-06-24 (LC09_L2SP_193023_20220624_02_T1)
+nv_data_recon_2026-12-24\experiments\EXP-28\raw\berlin__ST_B10.tif (1287, 1247)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\berlin__SR_B4.tif (1287, 1247)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\berlin__SR_B5.tif (1287, 1247)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\berlin__QA_PIXEL.tif (1287, 1247)
+cells written: 834 of 1225 grid cells (0 dropped for missing LST/NDVI/population, 2 cloudy, 0 implausible NDVI, 389 below built-up threshold)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\results\cities\berlin\cells.csv and D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\results\cities\berlin\grid_metadata.json
+  berlin: 834 cells (scene LC09_L2SP_193023_20220624_02_T1, 0.20% cloud, date 2022-06-24) in 121s
+done

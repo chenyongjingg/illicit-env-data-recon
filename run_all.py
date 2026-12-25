@@ -79,3 +79,27 @@ for rel, args in [("pipeline/ns_figures.py", []), ("pipeline/ns_figures_exp.py",
                   ("pipeline/manuscript_ns_build.py", []), ("pipeline/reproduce_check.py", []), ("pipeline/traceability.py", []), ("pipeline/citation_audit.py", []), ("pipeline/numbering_audit.py", []), ("pipeline/make_submission_package_nc.py", [])]:
     run(rel, args)
 print("\nALL DONE")
+
+# --- Round 7 (Nature Cities build; branch nature-cities) ---
+heavy("experiments/EXP-28/exp28_oof.py", ["--jobs", JOBS], "experiments/EXP-28/results/oof_draws.csv")
+run("experiments/EXP-28/exp28_summarise.py", [])
+heavy("experiments/EXP-28/exp28_sweep.py", ["--jobs", JOBS], "experiments/EXP-28/results/sweep_draws.csv")
+run("experiments/EXP-28/exp28_sweep_summarise.py", [])
+heavy("experiments/EXP-29/exp29_multiobjective.py", ["--jobs", JOBS], "experiments/EXP-29/results/mo_draws.csv")
+run("experiments/EXP-29/exp29_summarise.py", [])
+heavy("experiments/EXP-29/exp29_multiobjective.py", ["--cities","phoenix","delhi","singapore","athens","berlin","--models","rf","ridge","--cells-dir","experiments/EXP-29/cities500","--outdir","experiments/EXP-29/results_500m","--jobs",JOBS], "experiments/EXP-29/results_500m/mo_draws.csv")
+heavy("experiments/EXP-30/exp30_budget.py", ["--jobs", JOBS], "experiments/EXP-30/results/allocation_summary.csv")
+heavy("experiments/EXP-34/exp34_mapping.py", ["--jobs", JOBS], "experiments/EXP-34/results/mapping_draws.csv")
+run("experiments/EXP-34/exp34_summarise.py", [])
+heavy("experiments/EXP-35/exp35_repair.py", ["--jobs", JOBS], "experiments/EXP-35/results/repair_draws.csv")
+run("experiments/EXP-35/exp35_summarise.py", [])
+heavy("experiments/EXP-36/exp36_equity.py", ["--jobs", JOBS], "experiments/EXP-36/results/equity_k_draws.csv")
+run("experiments/EXP-36/exp36_summarise.py", [])
+run("experiments/EXP-30/exp30_exp35_link.py", [])
+for rel, args in [("pipeline/manuscript_cities_build.py", []), ("pipeline/ncities_extended_data.py", []), ("pipeline/ncities_figures.py", []), ("pipeline/ncities_check.py", [])]:
+    run(rel, args)
+
+# --- Round 8 (Science Advances build; branch sa-revision) ---
+for rel, args in [("experiments/EXP-28/exp28_threshold.py", []), ("experiments/EXP-38/exp38_legit_fee.py", []), ("experiments/EXP-39/exp39_evidence_audit.py", []), ("experiments/EXP-40/exp40_disclosure.py", []),
+                  ("pipeline/sa_build.py", []), ("pipeline/sa_figures.py", []), ("pipeline/sa_supplementary.py", []), ("pipeline/sa_check.py", []), ("pipeline/make_sa_package.py", [])]:
+    run(rel, args)

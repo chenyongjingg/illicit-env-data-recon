@@ -1,0 +1,21 @@
+{
+ "non_china_cases": 5,
+ "quantity_disclosed_explicit": 3,
+ "amount_quantified": 3,
+ "unit_price_of_record_disclosed_or_computable": 0,
+ "procedural_status_counts": {
+  "convicted": 2,
+  "alleged": 3,
+  "settlement": 1
+ },
+ "china_side": {
+  "compliance_records_total": 31,
+  "records_with_derivable_unit_price": 10,
+  "unit_price_points": 10,
+  "share_of_compliance_records_with_unit_price": 0.323,
+  "price_layer_points": 5,
+  "proceeds_layer_points": 5
+ },
+ "verification_failures": [],
+ "reading": "in the five non-China cases quantities and penalty amounts are disclosed in two (VW, Cummins) and amounts alone or qualitatively in three; in no case is a price paid for a falsified record disclosed or computable. In the Chinese record layer, amounts and quantities are reported for 10 of the 31 compliance records, giving unit prices (5 price-layer + 5 proceeds-layer points). Price transparency is therefore a property of the disclosure regime, not of the offence."
+}

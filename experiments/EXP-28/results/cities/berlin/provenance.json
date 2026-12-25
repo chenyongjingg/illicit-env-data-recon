@@ -1,0 +1,117 @@
+{
+ "city": "berlin",
+ "name": "Berlin",
+ "country": "Germany",
+ "koppen": "Cfb",
+ "bbox": [
+  13.2,
+  52.4,
+  13.7,
+  52.7
+ ],
+ "utm_zone": 33,
+ "ghs_tile": "R4_C20",
+ "ghs_global_rasters": "GHS_POP + GHS_BUILT_S E2020 GLOBE R2023A 4326 30ss V1_0 (global)",
+ "scene_id": "LC09_L2SP_193023_20220624_02_T1",
+ "scene_datetime": "2022-06-24T10:02:25.971310Z",
+ "scene_cloud_pct": 0.2,
+ "scene_search": [
+  "2022-06-24",
+  "2022-06-24"
+ ],
+ "footprint_coverage": 1.0,
+ "requested_date": "2021-07-15",
+ "used_date": "2022-06-24",
+ "fallback_used": true,
+ "bands": {
+  "ST_B10": {
+   "file": "berlin__ST_B10.tif",
+   "sha256": "d98b6e23f06cd8aa1a078cb3808f20195af2df5f3aedcb9e4dc8d9b7380e35fb",
+   "bytes": 2636144
+  },
+  "SR_B4": {
+   "file": "berlin__SR_B4.tif",
+   "sha256": "864e451bacf97ceb5dfead66c9f55f74bd5303d7602fc881e0d7b8d7d57d3ee5",
+   "bytes": 2723672
+  },
+  "SR_B5": {
+   "file": "berlin__SR_B5.tif",
+   "sha256": "22e925d35b04fffa0e34186c226b5ab6e8628b35c0bd2dad873cc34fcf48bb9e",
+   "bytes": 2902550
+  },
+  "QA_PIXEL": {
+   "file": "berlin__QA_PIXEL.tif",
+   "sha256": "0446538f365450d38bea37ca3d9f77ca25398ab5e4d85941143a395dfe2d7919",
+   "bytes": 19511
+  }
+ },
+ "ghs": {
+  "GHS_POP": {
+   "url": "https://jrc-ghsl.s3.eu-central-1.amazonaws.com/ghs-pop/r2023a/4326/30asec/2020/GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0.tif",
+   "mirror": "AWS Open Data registry s3://jrc-ghsl (eu-central-1), anonymous HTTPS",
+   "sha256": "b6eec24c613d0787c14166214865a3e0578b419ceebbaff00e46904e6a61e708",
+   "bytes": 424616290,
+   "crop": {
+    "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\berlin__GHS_POP.tif",
+    "window": [
+     4358,
+     23175,
+     55,
+     79
+    ],
+    "pad_deg": 0.08,
+    "sha256": "459088c0e7202281788856ca97d3422eb7aa654c61ac1ebf4b590cde85564df0",
+    "bytes": 31944
+   },
+   "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\berlin__GHS_POP.tif"
+  },
+  "GHS_BUILT_S": {
+   "url": "https://jrc-ghsl.s3.eu-central-1.amazonaws.com/ghs-built-s/r2023a/4326/30asec/2020/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0.tif",
+   "mirror": "AWS Open Data registry s3://jrc-ghsl (eu-central-1), anonymous HTTPS",
+   "sha256": "c622f77878056a29f41496a0d8412bf381f4501c546ef07e7d5a76696cefbc5b",
+   "bytes": 173085842,
+   "crop": {
+    "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\berlin__GHS_BUILT_S.tif",
+    "window": [
+     4358,
+     23174,
+     55,
+     79
+    ],
+    "pad_deg": 0.08,
+    "sha256": "30adfd50ac790e4da9e0b353c8851ad069484bf4fa495fad7bb4739b1d2f6f99",
+    "bytes": 14011
+   },
+   "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\berlin__GHS_BUILT_S.tif"
+  }
+ },
+ "grid": {
+  "bbox_wsen": [
+   13.2,
+   52.4,
+   13.7,
+   52.7
+  ],
+  "crs": "EPSG:32633",
+  "resolution_m": 1000.0,
+  "grid_height": 35,
+  "grid_width": 35,
+  "cells_in_grid": 1225,
+  "cells_written": 834,
+  "dropped_missing_data": 0,
+  "dropped_cloud": 2,
+  "max_cloud_frac": 0.1,
+  "dropped_implausible_ndvi": 0,
+  "dropped_below_min_built": 389,
+  "min_built": 0.05,
+  "lst_input": "berlin__ST_B10.tif",
+  "lst_scale": 0.00341802,
+  "lst_offset": 149.0,
+  "sr_scale": 2.75e-05,
+  "sr_offset": -0.2,
+  "pop_input": "berlin__GHS_POP.tif"
+ },
+ "cells": 834,
+ "fetched_utc": "2026-12-25T01:00:56Z",
+ "pipeline": "archived nanjing/fetch_inputs.py + build_grid.py (1 km, min_built 0.05, max_cloud_frac 0.10, Landsat C2 L2 ST_B10/SR_B4/SR_B5/QA_PIXEL, GHSL R2023A E2020 30 arc-sec)"
+}

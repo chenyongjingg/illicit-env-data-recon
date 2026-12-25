@@ -1,0 +1,22 @@
+{
+  "city": "singapore",
+  "name": "Singapore",
+  "bbox": [
+    103.57,
+    1.17,
+    104.07,
+    1.47
+  ],
+  "utm_zone": 48,
+  "ghs_tile": "R9_C29",
+  "scene": "LC08_L2SP_125059_20210617_02_T1",
+  "scene_cloud_pct": 14.1,
+  "scene_datetime": "2021-06-17T03:16:28.853621Z",
+  "min_built": 0.05,
+  "priority": "heat",
+  "model": "rf",
+  "repeats": 30,
+  "new": true,
+  "koppen": "Af",
+  "country": "Singapore"
+}

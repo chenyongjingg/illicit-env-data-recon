@@ -1,0 +1,22 @@
+{
+  "city": "delhi",
+  "name": "Delhi",
+  "bbox": [
+    76.95,
+    28.52,
+    77.45,
+    28.82
+  ],
+  "utm_zone": 43,
+  "ghs_tile": "R7_C26",
+  "scene": "LC08_L2SP_146040_20210401_02_T1",
+  "scene_cloud_pct": 0.03,
+  "scene_datetime": "2021-04-01T05:18:37.612108Z",
+  "min_built": 0.05,
+  "priority": "heat",
+  "model": "rf",
+  "repeats": 30,
+  "new": true,
+  "koppen": "BSh",
+  "country": "India"
+}

@@ -1,0 +1,22 @@
+{
+  "city": "berlin",
+  "name": "Berlin",
+  "bbox": [
+    13.2,
+    52.4,
+    13.7,
+    52.7
+  ],
+  "utm_zone": 33,
+  "ghs_tile": "R4_C20",
+  "scene": "LC09_L2SP_193023_20220624_02_T1",
+  "scene_cloud_pct": 0.2,
+  "scene_datetime": "2022-06-24T10:02:25.971310Z",
+  "min_built": 0.05,
+  "priority": "heat",
+  "model": "rf",
+  "repeats": 30,
+  "new": true,
+  "koppen": "Cfb",
+  "country": "Germany"
+}

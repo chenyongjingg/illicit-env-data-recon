@@ -1,0 +1,14 @@
+{
+ "city": "delhi",
+ "scene": "LC08_L2SP_146040_20210401_02_T1",
+ "scene_date": "2021-04-01",
+ "bbox": [
+  76.95,
+  28.52,
+  77.45,
+  28.82
+ ],
+ "utm_zone": 43,
+ "res_m": 500,
+ "source_1km_cells": "experiments/EXP-28/results/cities\\delhi\\cells.csv"
+}

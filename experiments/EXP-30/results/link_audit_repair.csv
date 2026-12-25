@@ -1,0 +1,6 @@
+arm,label,needs_audit,n_cities,dropout_mean_pct,recovery_mean_pct,recovery_median_pct,recovery_min_pct,recovery_max_pct,cities_recovery_gt_50,bias_vulnerable_median_c,budget_shift_median,mean_audit_cost_rmb_50,recovery_pct_per_10k_rmb_50,mean_audit_cost_rmb_200,recovery_pct_per_10k_rmb_200,mean_audit_cost_rmb_500,recovery_pct_per_10k_rmb_500
+correct,audit + re-measure correction,True,13,35.02,19.73,20.55,7.69,32.02,0,-0.563,843.8,5319.2,37.09,21276.9,9.27,53192.3,3.71
+downweight,audit + down-weight flagged,True,13,38.92,11.86,12.86,0.0,18.98,0,-0.732,1194.1,5319.2,22.29,21276.9,5.57,53192.3,2.23
+drop,audit + drop flagged,True,13,35.47,19.29,19.94,0.0,32.58,0,-0.58,805.3,5319.2,36.27,21276.9,9.07,53192.3,3.63
+none,no repair (contaminated baseline),False,13,43.59,0.0,0.0,0.0,0.0,0,-0.868,1501.9,0.0,,0.0,,0.0,
+trimmed,trimmed retraining (no audit),False,13,39.72,7.75,10.04,-36.42,29.71,0,-0.482,823.4,0.0,,0.0,,0.0,

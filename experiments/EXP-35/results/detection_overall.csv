@@ -1,0 +1,4 @@
+model,TPR_mean,TPR_min,TPR_max,PPV_median,audits_per_caught_median,n_false_pos_mean
+gbm,0.326,0.28,0.388,0.998,3.2,0.067
+rf,0.319,0.108,0.526,0.998,3.0,0.064
+ridge,0.278,0.212,0.322,0.998,3.3,0.089

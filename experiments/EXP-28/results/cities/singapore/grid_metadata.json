@@ -1,0 +1,26 @@
+{
+  "bbox_wsen": [
+    103.57,
+    1.17,
+    104.07,
+    1.47
+  ],
+  "crs": "EPSG:32648",
+  "resolution_m": 1000.0,
+  "grid_height": 34,
+  "grid_width": 56,
+  "cells_in_grid": 1904,
+  "cells_written": 400,
+  "dropped_missing_data": 2,
+  "dropped_cloud": 688,
+  "max_cloud_frac": 0.1,
+  "dropped_implausible_ndvi": 3,
+  "dropped_below_min_built": 811,
+  "min_built": 0.05,
+  "lst_input": "singapore__ST_B10.tif",
+  "lst_scale": 0.00341802,
+  "lst_offset": 149.0,
+  "sr_scale": 2.75e-05,
+  "sr_offset": -0.2,
+  "pop_input": "singapore__GHS_POP.tif"
+}

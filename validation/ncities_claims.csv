@@ -1,0 +1,48 @@
+id,claim,literal_in_text,recomputed,source,in_text,ok
+NC-28-01,cities with positive city-level contrast,12 of 13 cities,12 of 13,EXP-28/results/city_summary.csv,True,True
+NC-28-02,positive city-model configurations,36 of 39 city–model configurations,36 of 39,EXP-28/results/city_model_rate10.csv,True,True
+NC-28-03,city-level contrast range and median,18.9 to 59.6 percentage points (median 24.9,"18.9-59.6, median 24.9",EXP-28/results/city_summary.csv,True,True
+NC-28-04,"OOF pooled contrast, original 3 cities (EXP-21 spec)",43.0 percentage points (95% CI 29.0–57.0; I² = 99.8%; 95% prediction interval −9.0 to 95.0),"43.0 (29.0-57.0), I2 99.8, PI -9.0 to 95.0",EXP-28/results/oof_meta_pooled.csv,True,True
+NC-28-05,"OOF pooled contrast, 36 non-degenerate configurations",31.0 (25.9–36.1; prediction interval −0.8 to 62.8),"31.0 (25.9-36.1) PI -0.8 to 62.8, k=36",EXP-28/results/oof_meta_pooled.csv,True,True
+NC-28-06,Athens vulnerable cells and temperature,"163 vulnerable cells, whose mean temperature is lower than that of other cells (44.3 versus 46.1 °C)","n=163, 44.3 vs 46.1",EXP-28/results/cities/athens/cells.csv,True,True
+NC-28-07,"clean top-decile vulnerable count, shanghai",68 of 304 vulnerable cells in Shanghai,68.3 of 304,EXP-28/results/city_summary.csv,True,True
+NC-28-08,"clean top-decile vulnerable count, phoenix",59 of 234 in Phoenix,59.0 of 234,EXP-28/results/city_summary.csv,True,True
+NC-28-09,"clean top-decile vulnerable count, beijing",6 of 288 in Beijing,5.7 of 288,EXP-28/results/city_summary.csv,True,True
+NC-28-10,"clean top-decile vulnerable count, singapore",7 of 67 in Singapore,7.3 of 67,EXP-28/results/city_summary.csv,True,True
+NC-28-11,Delhi clean-top vulnerable count (RF vs ridge) and Berlin RF,2 of 299 (38 under ridge),rf 2 / ridge 38 of 299,EXP-28/results/city_model_rate10.csv,True,True
+NC-28-12,Berlin clean-top vulnerable count (random forest),56 of 185 in Berlin,56 of 185,EXP-28/results/city_model_rate10.csv,True,True
+NC-28-13,delta x rate sweep on five new cities,"253 positive, 104 tied and 3 negative contrasts among 360 configurations (most negative −0.33 percentage points)","253/104/3 of 360, min -0.33",EXP-28/results/sweep_headline.json,True,True
+NC-28-14,city-level cells of the sweep,"96 positive, 24 tied and no negative city-level cells among 120",96/24/0 of 120,EXP-28/results/sweep_headline.json,True,True
+NC-28-15,trait rank correlations,"0.51 with the number of grid cells, −0.54 with mean temperature and 0.45 with population density (permutation p = 0.08, 0.06 and 0.12; n = 13) and −0.28 with mean vegetation (p = 0.36)","rho n_cells 0.51, lst -0.54, pop 0.45, ndvi -0.28",EXP-28/results/traits_moderation.csv,True,True
+NC-29-01,median directional dropout by rule,"median 26.6% heat-led, 20.0% equal, 10.4% equity–green, against 33.0% for the heat-only list",26.6 / 19.9 / 10.4 vs 33.0,EXP-29/results/mo_overall.csv,True,True
+NC-29-02,positive cities/configurations for composite rules,"all 13 cities and all 39 configurations for every scheme (median 21.4, 14.1 and 6.2 percentage points; range 5.8–38.8 for heat-led)",cities_pos 13/13/13 cfg 39/39/39,EXP-29/results/mo_overall.csv,True,True
+NC-29-03,heat-only positive cities/configs,the heat-only rule is positive in 12 of 13 cities and 36 of 39 configurations,cities_pos 12 cfg 36,EXP-29/results/mo_overall.csv,True,True
+NC-29-04,composite contrast lower than heat-only,"30 of 39 configurations (heat-led), 32 of 39 (equal) and 35 of 39 (equity–green)",30/32/35,EXP-29/results/mo_vs_single.csv,True,True
+NC-29-05,"MAUP: 500 m vs 1 km contrasts, four non-degenerate new cities","19.3 (Berlin), 75.0 (Delhi), 31.9 (Phoenix) and 30.3 (Singapore) percentage points against 18.9, 35.3, 30.6 and 21.7 at 1 km (medians 31.1 and 26.1",500m 19.3/75.0/31.9/30.3; 1km 18.9/35.3/30.6/21.7; medians 31.1 / 26.1,EXP-29/results_500m/mo_draws.csv; EXP-28/results/city_summary.csv,True,True
+NC-23-01,random-arm budget shift literal (from frozen V),against −¥12 under random contamination,rbudget10 = -12,manuscript_ns/build/build_report.json (values.rbudget10),True,True
+NC-34-01,OSM facility sites per city,"196–4,279 sites per city",min 196 max 4279,EXP-34/results/osm_facilities.json,True,True
+NC-34-02,2-km buffer main scenario,"falls from 39.9% under direct cell targeting to 26.2% (ratio 0.65), because only 48% of the poisoned dose now lands on vulnerable cells",direct 39.9 -> 26.2 ratio 0.65 share 0.48,EXP-34/results/mapping_summary.csv,True,True
+NC-34-03,point mapping,"gives 33.3% (ratio 0.80) but reaches the nominal dose in only 3 of 13 cities (median achieved dose 63 cells, 55% of the nominal m)",33.3 ratio 0.80; reached 3/13; med 63; ratio 0.55,EXP-34/results/mapping_summary.csv; mapping_city_model.csv,True,True
+NC-34-04,other mapping scenarios,"1-km buffers give 34.8% (ratio 0.78, 65% of the dose on vulnerable cells), population-weighted diffusion 26.2% (0.64, 50%), built-up diffusion 20.2% (0.51, 38%) and 5-km buffers 17.8% (0.48, 37%)",b1 34.8/0.78/0.65; pop 26.2/0.64/0.50; built 20.2/0.51/0.38; b5 17.8/0.48/0.37,EXP-34/results/mapping_summary.csv,True,True
+NC-34-05,random-mapping null and above-null counts,"median 10.7%, against 11.0% for the random arm",10.7 vs 10.9,EXP-34/results/mapping_summary.csv,True,True
+NC-35-01,EXP-35 detection overall (rf),"mean recall is 32% (range 11–53%), with a median positive predictive value of 99.8% and 3.0 audits per caught record","TPR 0.319 (0.108-0.526), PPV 0.998, audits 3.0",EXP-35/results/detection_overall.csv,True,True
+NC-35-02,repair: re-measure and drop,recovers 19.7% (median 20.5%; range 7.7–32.0%) and 19.3% of the list positions,"correct 19.7 (med 20.5, 7.7-32.0), drop 19.3",EXP-35/results/repair_overall.csv,True,True
+NC-35-03,bias on vulnerable cells before/after repair,reduces the bias on vulnerable cells from −0.87 to −0.56 and −0.58 °C,"none -0.87, correct -0.56, drop -0.58",EXP-35/results/repair_overall.csv,True,True
+NC-35-04,down-weight recovery,Down-weighting flagged cells recovers 11.9%,11.9,EXP-35/results/repair_overall.csv,True,True
+NC-35-05,trimmed retraining without audit,"recovers a median 10.0% but is unstable, helping in eight cities, leaving one unchanged and losing list positions in three (range −36.4% to +29.7%; Athens undefined)","median 10.0, pos 8, zero 1, neg 3, -36.4 to 29.7",EXP-35/results/repair_overall.csv; repair_summary.csv,True,True
+NC-30-01,total records and 10% audit capacity,"1,385 of 13,851",1385 of 13851,EXP-30/results/allocation_summary.csv; headline.json,True,True
+NC-30-02,detected records at 10% coverage,"detects 468 poisoned records under a combined allocation rule and 451–471 under the other rules, against 117–120 under random audit","combined 468.0, others 451.3-470.9, random 116.6-119.9",EXP-30/results/allocation_summary.csv,True,True
+NC-30-03,recovered funds at 10% coverage,recovers ¥0.76 million of misallocated programme budget (¥0.65–0.77 million across rules) and reaches 17% of the vulnerable population in poisoned cells,"combined 758849, range 652531-767033, pop share 0.17",EXP-30/results/allocation_summary.csv,True,True
+NC-30-04,combined vs equal shares,"recovers 16% more funds than equal shares (¥758,849 against ¥652,531 per round)",758849 vs 652531 (+16.3%),EXP-30/results/allocation_summary.csv,True,True
+NC-30-05,equity rule at 10%,an equity-weighted rule recovers slightly more funds and reaches 18% of the vulnerable population but detects slightly fewer records,"recovered 767033, pop 0.18, detected 451.3",EXP-30/results/allocation_summary.csv,True,True
+NC-30-06,net return at ¥200 and ¥500 per record,"at ¥200 per audited record all four rules are net positive up to 30% audit coverage (combined: +¥482,000 at 10% coverage); at ¥500 per record net returns are negative from 20% coverage onwards for every rule, and at 10% coverage all but the equal-share rule remain positive",net200 combined F10 481828; min net200 F30 428430; net500 F20 max -249572; net500 F10 equal -40019,EXP-30/results/allocation_summary.csv,True,True
+NC-36-01,Gini/Thetail changes (kelvin),the Gini coefficient and the Theil index fall in 30 of 39 configurations (median change −1.8 × 10⁻⁴ and −1.1 × 10⁻⁶) and fall more than under random contamination in 31 of 39,"gini n=30, chg -1.75e-04, n_below=31; theil chg -1.10e-06",EXP-36/results/equity_k_overall.csv,True,True
+NC-36-02,quintile profile,predicted heat drops most in the most densely populated quintile (−0.68 °C against −0.20 °C under random contamination; the most-negative quintile in all 39 configurations),"dir -0.68, rnd -0.20",EXP-36/results/quintile_summary.csv,True,True
+GEN-01,abstract has no citations,,sup tags in abstract: 0,manuscript_cities.md,True,True
+GEN-02,no unresolved template placeholders,,count {{: 0,manuscript_cities.md,True,True
+GEN-03,one reserved [TODO: DOI] after the GitHub URL,[TODO: DOI],todos=['[TODO: DOI]'] pos_ok=True,manuscript_cities.md,True,True
+GEN-04,no [UNVERIFIED],,count: 0,manuscript_cities.md,True,True
+GEN-05,reference list length equals number of cited references (main + Methods),,"refs listed 72, keys 72, cited main 70 + Methods 2 = 72",manuscript_cities.md; reference_keys_cities.json,True,True
+GEN-06,"citation numbers appear in ascending first-appearance order: main 1..k, then Methods k+1..N",,"main first appearances 1..70; Methods [71, 72]",manuscript_cities.md,True,True
+GEN-07,no out-of-range citation,,max cited 72 of 72,manuscript_cities.md,True,True
+GEN-08,supplementary methods citations continue the same list,,supp citations max 72 (N=72),supplementary_methods.md,True,True

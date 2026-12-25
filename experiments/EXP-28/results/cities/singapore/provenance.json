@@ -1,0 +1,117 @@
+{
+ "city": "singapore",
+ "name": "Singapore",
+ "country": "Singapore",
+ "koppen": "Af",
+ "bbox": [
+  103.57,
+  1.17,
+  104.07,
+  1.47
+ ],
+ "utm_zone": 48,
+ "ghs_tile": "R9_C29",
+ "ghs_global_rasters": "GHS_POP + GHS_BUILT_S E2020 GLOBE R2023A 4326 30ss V1_0 (global)",
+ "scene_id": "LC08_L2SP_125059_20210617_02_T1",
+ "scene_datetime": "2021-06-17T03:16:28.853621Z",
+ "scene_cloud_pct": 14.1,
+ "scene_search": [
+  "2021-06-17",
+  "2021-06-17"
+ ],
+ "footprint_coverage": 1.0,
+ "requested_date": "2021-06-17",
+ "used_date": "2021-06-17",
+ "fallback_used": false,
+ "bands": {
+  "ST_B10": {
+   "file": "singapore__ST_B10.tif",
+   "sha256": "d21daa62299455bf7e2d795457512c50d56e2e3e165c38dd1e3182aeff9751e7",
+   "bytes": 3763270
+  },
+  "SR_B4": {
+   "file": "singapore__SR_B4.tif",
+   "sha256": "2d9ea05dbd5084ff0bb0b68e139db2f6496df0a9dd4df8164f791b71c3964b5e",
+   "bytes": 4171276
+  },
+  "SR_B5": {
+   "file": "singapore__SR_B5.tif",
+   "sha256": "da16daeee3d8d43a219ec1c08faa3e9176e873b06e2e9816d9763f3f3801bc9f",
+   "bytes": 4212964
+  },
+  "QA_PIXEL": {
+   "file": "singapore__QA_PIXEL.tif",
+   "sha256": "74aef720fb0556dc90888974343f787dd484d3f8d467fe523c4db98e227a6e02",
+   "bytes": 155024
+  }
+ },
+ "ghs": {
+  "GHS_POP": {
+   "url": "https://jrc-ghsl.s3.eu-central-1.amazonaws.com/ghs-pop/r2023a/4326/30asec/2020/GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0.tif",
+   "mirror": "AWS Open Data registry s3://jrc-ghsl (eu-central-1), anonymous HTTPS",
+   "sha256": "b6eec24c613d0787c14166214865a3e0578b419ceebbaff00e46904e6a61e708",
+   "bytes": 424616290,
+   "crop": {
+    "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\singapore__GHS_POP.tif",
+    "window": [
+     10506,
+     34019,
+     55,
+     79
+    ],
+    "pad_deg": 0.08,
+    "sha256": "9c4b686cd4c9b51e50e353382e4ecffa09c65218aa10c90c44e5d7da30a898ca",
+    "bytes": 18561
+   },
+   "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\singapore__GHS_POP.tif"
+  },
+  "GHS_BUILT_S": {
+   "url": "https://jrc-ghsl.s3.eu-central-1.amazonaws.com/ghs-built-s/r2023a/4326/30asec/2020/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0.tif",
+   "mirror": "AWS Open Data registry s3://jrc-ghsl (eu-central-1), anonymous HTTPS",
+   "sha256": "c622f77878056a29f41496a0d8412bf381f4501c546ef07e7d5a76696cefbc5b",
+   "bytes": 173085842,
+   "crop": {
+    "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\singapore__GHS_BUILT_S.tif",
+    "window": [
+     10506,
+     34019,
+     55,
+     79
+    ],
+    "pad_deg": 0.08,
+    "sha256": "ede40b9cca94ba49364f16a191550deccf1d85bd5593890c477c93ea4dbe27cb",
+    "bytes": 9796
+   },
+   "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\singapore__GHS_BUILT_S.tif"
+  }
+ },
+ "grid": {
+  "bbox_wsen": [
+   103.57,
+   1.17,
+   104.07,
+   1.47
+  ],
+  "crs": "EPSG:32648",
+  "resolution_m": 1000.0,
+  "grid_height": 34,
+  "grid_width": 56,
+  "cells_in_grid": 1904,
+  "cells_written": 400,
+  "dropped_missing_data": 2,
+  "dropped_cloud": 688,
+  "max_cloud_frac": 0.1,
+  "dropped_implausible_ndvi": 3,
+  "dropped_below_min_built": 811,
+  "min_built": 0.05,
+  "lst_input": "singapore__ST_B10.tif",
+  "lst_scale": 0.00341802,
+  "lst_offset": 149.0,
+  "sr_scale": 2.75e-05,
+  "sr_offset": -0.2,
+  "pop_input": "singapore__GHS_POP.tif"
+ },
+ "cells": 400,
+ "fetched_utc": "2026-12-25T01:07:28Z",
+ "pipeline": "archived nanjing/fetch_inputs.py + build_grid.py (1 km, min_built 0.05, max_cloud_frac 0.10, Landsat C2 L2 ST_B10/SR_B4/SR_B5/QA_PIXEL, GHSL R2023A E2020 30 arc-sec)"
+}

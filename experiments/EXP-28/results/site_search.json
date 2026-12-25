@@ -1,0 +1,2020 @@
+{
+ "phoenix": {
+  "name": "phoenix",
+  "bbox": [
+   -112.25,
+   33.3,
+   -111.75,
+   33.6
+  ],
+  "country": "USA",
+  "koppen": "BWh",
+  "note": "hot desert, sprawling low-density, low green supply",
+  "utm_zone": 12,
+  "ghs_tile": "R6_C7",
+  "scenes_2021": {
+   "n_total": 38,
+   "n_full_coverage": 14,
+   "n_cloud_le_30": 32,
+   "top_full": [
+    {
+     "id": "LC08_L2SP_037037_20210827_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-08-27",
+     "cloud": 0.0,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "037",
+     "wrs_row": "037"
+    },
+    {
+     "id": "LC08_L2SP_037037_20210405_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-04-05",
+     "cloud": 0.0,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "037",
+     "wrs_row": "037"
+    },
+    {
+     "id": "LC08_L2SP_037037_20210507_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-05-07",
+     "cloud": 0.01,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "037",
+     "wrs_row": "037"
+    },
+    {
+     "id": "LC08_L2SP_037037_20211030_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-10-30",
+     "cloud": 0.02,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "037",
+     "wrs_row": "037"
+    },
+    {
+     "id": "LC08_L2SP_037037_20210523_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-05-23",
+     "cloud": 0.02,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "037",
+     "wrs_row": "037"
+    },
+    {
+     "id": "LC08_L2SP_037037_20211014_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-10-14",
+     "cloud": 0.03,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "037",
+     "wrs_row": "037"
+    }
+   ],
+   "top_low_cloud": [
+    {
+     "id": "LC08_L2SP_037036_20211030_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-10-30",
+     "cloud": 0.0,
+     "coverage": 0.0003,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "037",
+     "wrs_row": "036"
+    },
+    {
+     "id": "LC08_L2SP_036037_20210921_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-09-21",
+     "cloud": 0.0,
+     "coverage": 0.3658,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "036",
+     "wrs_row": "037"
+    },
+    {
+     "id": "LC08_L2SP_037037_20210827_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-08-27",
+     "cloud": 0.0,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "037",
+     "wrs_row": "037"
+    },
+    {
+     "id": "LC08_L2SP_036037_20210804_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-08-04",
+     "cloud": 0.0,
+     "coverage": 0.3595,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "036",
+     "wrs_row": "037"
+    }
+   ],
+   "query_bbox": [
+    -112.27,
+    33.28,
+    -111.73,
+    33.62
+   ]
+  },
+  "scenes_2022": {
+   "n_total": 61,
+   "n_full_coverage": 20,
+   "n_cloud_le_30": 55,
+   "top_full": [
+    {
+     "id": "LC08_L2SP_037037_20221017_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-10-17",
+     "cloud": 0.0,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "037",
+     "wrs_row": "037"
+    },
+    {
+     "id": "LC09_L2SP_037037_20220907_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-09-07",
+     "cloud": 0.0,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "037",
+     "wrs_row": "037"
+    },
+    {
+     "id": "LC08_L2SP_037037_20220830_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-08-30",
+     "cloud": 0.0,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "037",
+     "wrs_row": "037"
+    },
+    {
+     "id": "LC08_L2SP_037037_20220526_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-05-26",
+     "cloud": 0.0,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "037",
+     "wrs_row": "037"
+    },
+    {
+     "id": "LC09_L2SP_037037_20220518_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-05-18",
+     "cloud": 0.0,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "037",
+     "wrs_row": "037"
+    },
+    {
+     "id": "LC08_L2SP_037037_20220424_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-04-24",
+     "cloud": 0.0,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "037",
+     "wrs_row": "037"
+    }
+   ],
+   "top_low_cloud": [
+    {
+     "id": "LC08_L2SP_037037_20221017_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-10-17",
+     "cloud": 0.0,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "037",
+     "wrs_row": "037"
+    },
+    {
+     "id": "LC09_L2SP_037037_20220907_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-09-07",
+     "cloud": 0.0,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "037",
+     "wrs_row": "037"
+    },
+    {
+     "id": "LC08_L2SP_037037_20220830_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-08-30",
+     "cloud": 0.0,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "037",
+     "wrs_row": "037"
+    },
+    {
+     "id": "LC09_L2SP_036037_20220527_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-05-27",
+     "cloud": 0.0,
+     "coverage": 0.4077,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "036",
+     "wrs_row": "037"
+    }
+   ],
+   "query_bbox": [
+    -112.27,
+    33.28,
+    -111.73,
+    33.62
+   ]
+  },
+  "ghs_http": {
+   "GHS_POP": {
+    "status": 200,
+    "content_length": "102751",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2020_GLOBE_R2023A_4326_30ss/V1-0/tiles/GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0_R6_C7.zip"
+   },
+   "GHS_BUILT_S": {
+    "status": 200,
+    "content_length": "102751",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss/V1-0/tiles/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0_R6_C7.zip"
+   }
+  }
+ },
+ "delhi": {
+  "name": "delhi",
+  "bbox": [
+   76.95,
+   28.52,
+   77.45,
+   28.82
+  ],
+  "country": "India",
+  "koppen": "BSh",
+  "note": "semi-arid, very high density, high vulnerability",
+  "utm_zone": 43,
+  "ghs_tile": "R7_C26",
+  "scenes_2021": {
+   "n_total": 27,
+   "n_full_coverage": 12,
+   "n_cloud_le_30": 15,
+   "top_full": [
+    {
+     "id": "LC08_L2SP_146040_20210401_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-04-01",
+     "cloud": 0.03,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "146",
+     "wrs_row": "040"
+    },
+    {
+     "id": "LC08_L2SP_146040_20211026_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-10-26",
+     "cloud": 0.13,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "146",
+     "wrs_row": "040"
+    },
+    {
+     "id": "LC08_L2SP_146040_20211010_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-10-10",
+     "cloud": 0.3,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "146",
+     "wrs_row": "040"
+    },
+    {
+     "id": "LC08_L2SP_146040_20210706_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-07-06",
+     "cloud": 0.61,
+     "coverage": 0.9991,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "146",
+     "wrs_row": "040"
+    },
+    {
+     "id": "LC08_L2SP_146040_20210503_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-05-03",
+     "cloud": 7.35,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "146",
+     "wrs_row": "040"
+    },
+    {
+     "id": "LC08_L2SP_146040_20210604_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-06-04",
+     "cloud": 14.44,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "146",
+     "wrs_row": "040"
+    }
+   ],
+   "top_low_cloud": [
+    {
+     "id": "LC08_L2SP_147040_20210526_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-05-26",
+     "cloud": 0.0,
+     "coverage": 0.6387,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "147",
+     "wrs_row": "040"
+    },
+    {
+     "id": "LC08_L2SP_147040_20210424_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-04-24",
+     "cloud": 0.0,
+     "coverage": 0.6285,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "147",
+     "wrs_row": "040"
+    },
+    {
+     "id": "LC08_L2SP_147040_20210408_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-04-08",
+     "cloud": 0.0,
+     "coverage": 0.6498,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "147",
+     "wrs_row": "040"
+    },
+    {
+     "id": "LC08_L2SP_146040_20210401_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-04-01",
+     "cloud": 0.03,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "146",
+     "wrs_row": "040"
+    }
+   ],
+   "query_bbox": [
+    76.93,
+    28.5,
+    77.47,
+    28.84
+   ]
+  },
+  "scenes_2022": {
+   "n_total": 43,
+   "n_full_coverage": 23,
+   "n_cloud_le_30": 32,
+   "top_full": [
+    {
+     "id": "LC08_L2SP_146040_20220404_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-04-04",
+     "cloud": 0.01,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "146",
+     "wrs_row": "040"
+    },
+    {
+     "id": "LC09_L2SP_146040_20220514_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-05-14",
+     "cloud": 0.02,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "146",
+     "wrs_row": "040"
+    },
+    {
+     "id": "LC09_L2SP_146040_20220428_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-04-28",
+     "cloud": 0.02,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "146",
+     "wrs_row": "040"
+    },
+    {
+     "id": "LC08_L2SP_146040_20220420_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-04-20",
+     "cloud": 0.19,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "146",
+     "wrs_row": "040"
+    },
+    {
+     "id": "LC08_L2SP_146040_20220607_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-06-07",
+     "cloud": 0.27,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "146",
+     "wrs_row": "040"
+    },
+    {
+     "id": "LC09_L2SP_146040_20220615_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-06-15",
+     "cloud": 0.56,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "146",
+     "wrs_row": "040"
+    }
+   ],
+   "top_low_cloud": [
+    {
+     "id": "LC08_L2SP_147040_20220529_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-05-29",
+     "cloud": 0.0,
+     "coverage": 0.6869,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "147",
+     "wrs_row": "040"
+    },
+    {
+     "id": "LC08_L2SP_147040_20220513_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-05-13",
+     "cloud": 0.0,
+     "coverage": 0.6455,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "147",
+     "wrs_row": "040"
+    },
+    {
+     "id": "LC08_L2SP_147040_20220427_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-04-27",
+     "cloud": 0.0,
+     "coverage": 0.6666,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "147",
+     "wrs_row": "040"
+    },
+    {
+     "id": "LC09_L2SP_147040_20220419_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-04-19",
+     "cloud": 0.0,
+     "coverage": 0.6454,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "147",
+     "wrs_row": "040"
+    }
+   ],
+   "query_bbox": [
+    76.93,
+    28.5,
+    77.47,
+    28.84
+   ]
+  },
+  "ghs_http": {
+   "GHS_POP": {
+    "status": 200,
+    "content_length": "102751",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2020_GLOBE_R2023A_4326_30ss/V1-0/tiles/GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0_R7_C26.zip"
+   },
+   "GHS_BUILT_S": {
+    "status": 200,
+    "content_length": "102751",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss/V1-0/tiles/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0_R7_C26.zip"
+   }
+  }
+ },
+ "singapore": {
+  "name": "singapore",
+  "bbox": [
+   103.57,
+   1.17,
+   104.07,
+   1.47
+  ],
+  "country": "Singapore",
+  "koppen": "Af",
+  "note": "tropical rainforest, compact high-density, high green",
+  "utm_zone": 48,
+  "ghs_tile": "R9_C29",
+  "scenes_2021": {
+   "n_total": 14,
+   "n_full_coverage": 13,
+   "n_cloud_le_30": 3,
+   "top_full": [
+    {
+     "id": "LC08_L2SP_125059_20210617_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-06-17",
+     "cloud": 14.1,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "125",
+     "wrs_row": "059"
+    },
+    {
+     "id": "LC08_L2SP_125059_20210703_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-07-03",
+     "cloud": 20.88,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "125",
+     "wrs_row": "059"
+    },
+    {
+     "id": "LC08_L2SP_125059_20210601_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-06-01",
+     "cloud": 37.64,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "125",
+     "wrs_row": "059"
+    },
+    {
+     "id": "LC08_L2SP_125059_20210905_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-09-05",
+     "cloud": 40.87,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "125",
+     "wrs_row": "059"
+    },
+    {
+     "id": "LC08_L2SP_125059_20210921_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-09-21",
+     "cloud": 46.04,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "125",
+     "wrs_row": "059"
+    },
+    {
+     "id": "LC08_L2SP_125059_20210516_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-05-16",
+     "cloud": 46.43,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "125",
+     "wrs_row": "059"
+    }
+   ],
+   "top_low_cloud": [
+    {
+     "id": "LC08_L2SP_125059_20210617_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-06-17",
+     "cloud": 14.1,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "125",
+     "wrs_row": "059"
+    },
+    {
+     "id": "LC08_L2SP_125059_20210703_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-07-03",
+     "cloud": 20.88,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "125",
+     "wrs_row": "059"
+    },
+    {
+     "id": "LC09_L2SP_125059_20211031_02_T1",
+     "platform": "landsat-9",
+     "date": "2021-10-31",
+     "cloud": 29.6,
+     "coverage": 0.8095,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "125",
+     "wrs_row": "059"
+    }
+   ],
+   "query_bbox": [
+    103.55,
+    1.15,
+    104.09,
+    1.49
+   ]
+  },
+  "scenes_2022": {
+   "n_total": 20,
+   "n_full_coverage": 20,
+   "n_cloud_le_30": 2,
+   "top_full": [
+    {
+     "id": "LC08_L2SP_125059_20220401_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-04-01",
+     "cloud": 13.13,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "125",
+     "wrs_row": "059"
+    },
+    {
+     "id": "LC09_L2SP_125059_20220628_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-06-28",
+     "cloud": 23.37,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "125",
+     "wrs_row": "059"
+    },
+    {
+     "id": "LC09_L2SP_125059_20220730_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-07-30",
+     "cloud": 35.3,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "125",
+     "wrs_row": "059"
+    },
+    {
+     "id": "LC08_L2SP_125059_20220519_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-05-19",
+     "cloud": 40.02,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "125",
+     "wrs_row": "059"
+    },
+    {
+     "id": "LC09_L2SP_125059_20220425_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-04-25",
+     "cloud": 47.19,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "125",
+     "wrs_row": "059"
+    },
+    {
+     "id": "LC08_L2SP_125059_20220604_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-06-04",
+     "cloud": 50.11,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "125",
+     "wrs_row": "059"
+    }
+   ],
+   "top_low_cloud": [
+    {
+     "id": "LC08_L2SP_125059_20220401_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-04-01",
+     "cloud": 13.13,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "125",
+     "wrs_row": "059"
+    },
+    {
+     "id": "LC09_L2SP_125059_20220628_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-06-28",
+     "cloud": 23.37,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "125",
+     "wrs_row": "059"
+    }
+   ],
+   "query_bbox": [
+    103.55,
+    1.15,
+    104.09,
+    1.49
+   ]
+  },
+  "ghs_http": {
+   "GHS_POP": {
+    "status": 200,
+    "content_length": "102751",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2020_GLOBE_R2023A_4326_30ss/V1-0/tiles/GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0_R9_C29.zip"
+   },
+   "GHS_BUILT_S": {
+    "status": 200,
+    "content_length": "102751",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss/V1-0/tiles/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0_R9_C29.zip"
+   }
+  }
+ },
+ "athens": {
+  "name": "athens",
+  "bbox": [
+   23.5,
+   37.88,
+   24.0,
+   38.18
+  ],
+  "country": "Greece",
+  "koppen": "Csa",
+  "note": "hot-summer Mediterranean, mid-density",
+  "utm_zone": 34,
+  "ghs_tile": "R6_C21",
+  "scenes_2021": {
+   "n_total": 54,
+   "n_full_coverage": 14,
+   "n_cloud_le_30": 42,
+   "top_full": [
+    {
+     "id": "LC08_L2SP_183034_20210810_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-08-10",
+     "cloud": 0.0,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "183",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_183034_20210927_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-09-27",
+     "cloud": 0.04,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "183",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_183034_20210826_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-08-26",
+     "cloud": 0.05,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "183",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_183034_20210623_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-06-23",
+     "cloud": 1.05,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "183",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_183034_20210522_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-05-22",
+     "cloud": 1.88,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "183",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_183034_20210607_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-06-07",
+     "cloud": 4.79,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "183",
+     "wrs_row": "034"
+    }
+   ],
+   "top_low_cloud": [
+    {
+     "id": "LC08_L2SP_183034_20210810_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-08-10",
+     "cloud": 0.0,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "183",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_182034_20210920_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-09-20",
+     "cloud": 0.02,
+     "coverage": 0.4912,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "182",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_182033_20210920_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-09-20",
+     "cloud": 0.02,
+     "coverage": 0.0002,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "182",
+     "wrs_row": "033"
+    },
+    {
+     "id": "LC08_L2SP_183034_20210927_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-09-27",
+     "cloud": 0.04,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "183",
+     "wrs_row": "034"
+    }
+   ],
+   "query_bbox": [
+    23.48,
+    37.86,
+    24.02,
+    38.2
+   ]
+  },
+  "scenes_2022": {
+   "n_total": 88,
+   "n_full_coverage": 22,
+   "n_cloud_le_30": 76,
+   "top_full": [
+    {
+     "id": "LC08_L2SP_183034_20220930_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-09-30",
+     "cloud": 0.03,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "183",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_183034_20220728_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-07-28",
+     "cloud": 0.06,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "183",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC09_L2SP_183034_20221024_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-10-24",
+     "cloud": 0.07,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "183",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC09_L2SP_183034_20220704_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-07-04",
+     "cloud": 0.12,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "183",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC09_L2SP_183034_20220720_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-07-20",
+     "cloud": 0.52,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "183",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC09_L2SP_183034_20220602_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-06-02",
+     "cloud": 1.26,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "183",
+     "wrs_row": "034"
+    }
+   ],
+   "top_low_cloud": [
+    {
+     "id": "LC09_L2SP_182034_20220915_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-09-15",
+     "cloud": 0.02,
+     "coverage": 0.5155,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "182",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC09_L2SP_182033_20220915_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-09-15",
+     "cloud": 0.02,
+     "coverage": 0.001,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "182",
+     "wrs_row": "033"
+    },
+    {
+     "id": "LC08_L2SP_183034_20220930_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-09-30",
+     "cloud": 0.03,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "183",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_182034_20221025_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-10-25",
+     "cloud": 0.06,
+     "coverage": 0.5401,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "182",
+     "wrs_row": "034"
+    }
+   ],
+   "query_bbox": [
+    23.48,
+    37.86,
+    24.02,
+    38.2
+   ]
+  },
+  "ghs_http": {
+   "GHS_POP": {
+    "status": 200,
+    "content_length": "102751",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2020_GLOBE_R2023A_4326_30ss/V1-0/tiles/GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0_R6_C21.zip"
+   },
+   "GHS_BUILT_S": {
+    "status": 200,
+    "content_length": "102751",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss/V1-0/tiles/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0_R6_C21.zip"
+   }
+  }
+ },
+ "seville": {
+  "name": "seville",
+  "bbox": [
+   -6.1,
+   37.3,
+   -5.6,
+   37.6
+  ],
+  "country": "Spain",
+  "koppen": "Csa",
+  "note": "hot-summer Mediterranean, continental heat",
+  "utm_zone": 30,
+  "ghs_tile": "R6_C18",
+  "scenes_2021": {
+   "n_total": 27,
+   "n_full_coverage": 13,
+   "n_cloud_le_30": 20,
+   "top_full": [
+    {
+     "id": "LC08_L2SP_202034_20210730_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-07-30",
+     "cloud": 0.0,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "202",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_202034_20210628_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-06-28",
+     "cloud": 0.03,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "202",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_202034_20210714_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-07-14",
+     "cloud": 0.43,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "202",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_202034_20211018_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-10-18",
+     "cloud": 2.04,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "202",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_202034_20211002_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-10-02",
+     "cloud": 5.52,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "202",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_202034_20210815_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-08-15",
+     "cloud": 6.74,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "202",
+     "wrs_row": "034"
+    }
+   ],
+   "top_low_cloud": [
+    {
+     "id": "LC08_L2SP_202034_20210730_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-07-30",
+     "cloud": 0.0,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "202",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_201034_20210808_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-08-08",
+     "cloud": 0.01,
+     "coverage": 0.3408,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "201",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_202034_20210628_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-06-28",
+     "cloud": 0.03,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "202",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_201034_20210418_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-04-18",
+     "cloud": 0.38,
+     "coverage": 0.4198,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "201",
+     "wrs_row": "034"
+    }
+   ],
+   "query_bbox": [
+    -6.12,
+    37.28,
+    -5.58,
+    37.62
+   ]
+  },
+  "scenes_2022": {
+   "n_total": 43,
+   "n_full_coverage": 21,
+   "n_cloud_le_30": 30,
+   "top_full": [
+    {
+     "id": "LC08_L2SP_202034_20220701_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-07-01",
+     "cloud": 0.02,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "202",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC09_L2SP_202034_20220607_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-06-07",
+     "cloud": 0.02,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "202",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC09_L2SP_202034_20220709_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-07-09",
+     "cloud": 0.08,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "202",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_202034_20220903_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-09-03",
+     "cloud": 0.16,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "202",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_202034_20221005_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-10-05",
+     "cloud": 0.17,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "202",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC09_L2SP_202034_20220826_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-08-26",
+     "cloud": 0.34,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "202",
+     "wrs_row": "034"
+    }
+   ],
+   "top_low_cloud": [
+    {
+     "id": "LC08_L2SP_201034_20220811_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-08-11",
+     "cloud": 0.0,
+     "coverage": 0.4057,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "201",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC09_L2SP_201034_20220803_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-08-03",
+     "cloud": 0.0,
+     "coverage": 0.3937,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "201",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_201034_20221014_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-10-14",
+     "cloud": 0.02,
+     "coverage": 0.3335,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "201",
+     "wrs_row": "034"
+    },
+    {
+     "id": "LC08_L2SP_202034_20220701_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-07-01",
+     "cloud": 0.02,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "202",
+     "wrs_row": "034"
+    }
+   ],
+   "query_bbox": [
+    -6.12,
+    37.28,
+    -5.58,
+    37.62
+   ]
+  },
+  "ghs_http": {
+   "GHS_POP": {
+    "status": 200,
+    "content_length": "102751",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2020_GLOBE_R2023A_4326_30ss/V1-0/tiles/GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0_R6_C18.zip"
+   },
+   "GHS_BUILT_S": {
+    "status": 200,
+    "content_length": "102751",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss/V1-0/tiles/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0_R6_C18.zip"
+   }
+  }
+ },
+ "berlin": {
+  "name": "berlin",
+  "bbox": [
+   13.2,
+   52.4,
+   13.7,
+   52.7
+  ],
+  "country": "Germany",
+  "koppen": "Cfb",
+  "note": "temperate oceanic, lower heat, high green",
+  "utm_zone": 33,
+  "ghs_tile": "R4_C20",
+  "scenes_2021": {
+   "n_total": 65,
+   "n_full_coverage": 13,
+   "n_cloud_le_30": 12,
+   "top_full": [
+    {
+     "id": "LC08_L2SP_193023_20210715_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-07-15",
+     "cloud": 33.19,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "193",
+     "wrs_row": "023"
+    },
+    {
+     "id": "LC08_L2SP_193023_20210901_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-09-01",
+     "cloud": 53.94,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "193",
+     "wrs_row": "023"
+    },
+    {
+     "id": "LC08_L2SP_193023_20210731_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-07-31",
+     "cloud": 67.64,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "193",
+     "wrs_row": "023"
+    },
+    {
+     "id": "LC08_L2SP_193023_20210410_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-04-10",
+     "cloud": 78.23,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "193",
+     "wrs_row": "023"
+    },
+    {
+     "id": "LC08_L2SP_193023_20210426_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-04-26",
+     "cloud": 79.9,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "193",
+     "wrs_row": "023"
+    },
+    {
+     "id": "LC08_L2SP_193023_20210816_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-08-16",
+     "cloud": 80.98,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "193",
+     "wrs_row": "023"
+    }
+   ],
+   "top_low_cloud": [
+    {
+     "id": "LC08_L2SP_192024_20211028_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-10-28",
+     "cloud": 0.17,
+     "coverage": 0.7677,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "192",
+     "wrs_row": "024"
+    },
+    {
+     "id": "LC08_L2SP_194023_20210908_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-09-08",
+     "cloud": 1.66,
+     "coverage": 0.0043,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "194",
+     "wrs_row": "023"
+    },
+    {
+     "id": "LC08_L2SP_192024_20210724_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-07-24",
+     "cloud": 2.75,
+     "coverage": 0.6877,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "192",
+     "wrs_row": "024"
+    },
+    {
+     "id": "LC08_L2SP_192023_20210910_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-09-10",
+     "cloud": 5.14,
+     "coverage": 0.5603,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "192",
+     "wrs_row": "023"
+    }
+   ],
+   "query_bbox": [
+    13.18,
+    52.38,
+    13.72,
+    52.72
+   ]
+  },
+  "scenes_2022": {
+   "n_total": 100,
+   "n_full_coverage": 19,
+   "n_cloud_le_30": 35,
+   "top_full": [
+    {
+     "id": "LC09_L2SP_193023_20220624_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-06-24",
+     "cloud": 0.2,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "193",
+     "wrs_row": "023"
+    },
+    {
+     "id": "LC09_L2SP_193023_20220811_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-08-11",
+     "cloud": 1.38,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "193",
+     "wrs_row": "023"
+    },
+    {
+     "id": "LC08_L2SP_193023_20220803_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-08-03",
+     "cloud": 3.86,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "193",
+     "wrs_row": "023"
+    },
+    {
+     "id": "LC08_L2SP_193023_20220515_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-05-15",
+     "cloud": 7.39,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "193",
+     "wrs_row": "023"
+    },
+    {
+     "id": "LC08_L2SP_193023_20220904_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-09-04",
+     "cloud": 12.69,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "193",
+     "wrs_row": "023"
+    },
+    {
+     "id": "LC08_L2SP_193023_20220702_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-07-02",
+     "cloud": 21.67,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "193",
+     "wrs_row": "023"
+    }
+   ],
+   "top_low_cloud": [
+    {
+     "id": "LC08_L2SP_194023_20220623_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-06-23",
+     "cloud": 0.01,
+     "coverage": 0.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "194",
+     "wrs_row": "023"
+    },
+    {
+     "id": "LC09_L2SP_192023_20221007_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-10-07",
+     "cloud": 0.03,
+     "coverage": 0.5813,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "192",
+     "wrs_row": "023"
+    },
+    {
+     "id": "LC09_L2SP_192024_20220719_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-07-19",
+     "cloud": 0.05,
+     "coverage": 0.7052,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "192",
+     "wrs_row": "024"
+    },
+    {
+     "id": "LC09_L2SP_193023_20220624_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-06-24",
+     "cloud": 0.2,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "193",
+     "wrs_row": "023"
+    }
+   ],
+   "query_bbox": [
+    13.18,
+    52.38,
+    13.72,
+    52.72
+   ]
+  },
+  "ghs_http": {
+   "GHS_POP": {
+    "status": 200,
+    "content_length": "102751",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2020_GLOBE_R2023A_4326_30ss/V1-0/tiles/GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0_R4_C20.zip"
+   },
+   "GHS_BUILT_S": {
+    "status": 200,
+    "content_length": "102751",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss/V1-0/tiles/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0_R4_C20.zip"
+   }
+  }
+ },
+ "cairo": {
+  "name": "cairo",
+  "bbox": [
+   31.1,
+   29.95,
+   31.6,
+   30.25
+  ],
+  "country": "Egypt",
+  "koppen": "BWh",
+  "note": "hot desert, dense, Nile floodplain",
+  "utm_zone": 36,
+  "ghs_tile": "R6_C22",
+  "scenes_2021": {
+   "n_total": 27,
+   "n_full_coverage": 14,
+   "n_cloud_le_30": 25,
+   "top_full": [
+    {
+     "id": "LC08_L2SP_176039_20210403_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-04-03",
+     "cloud": 0.14,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "176",
+     "wrs_row": "039"
+    },
+    {
+     "id": "LC08_L2SP_176039_20210809_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-08-09",
+     "cloud": 1.15,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "176",
+     "wrs_row": "039"
+    },
+    {
+     "id": "LC08_L2SP_176039_20210825_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-08-25",
+     "cloud": 2.35,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "176",
+     "wrs_row": "039"
+    },
+    {
+     "id": "LC08_L2SP_176039_20210622_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-06-22",
+     "cloud": 4.22,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "176",
+     "wrs_row": "039"
+    },
+    {
+     "id": "LC08_L2SP_176039_20210708_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-07-08",
+     "cloud": 4.25,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "176",
+     "wrs_row": "039"
+    },
+    {
+     "id": "LC08_L2SP_176039_20210521_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-05-21",
+     "cloud": 4.57,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "176",
+     "wrs_row": "039"
+    }
+   ],
+   "top_low_cloud": [
+    {
+     "id": "LC08_L2SP_177039_20210816_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-08-16",
+     "cloud": 0.0,
+     "coverage": 0.4762,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "177",
+     "wrs_row": "039"
+    },
+    {
+     "id": "LC08_L2SP_177039_20210629_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-06-29",
+     "cloud": 0.0,
+     "coverage": 0.4548,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "177",
+     "wrs_row": "039"
+    },
+    {
+     "id": "LC08_L2SP_177039_20210731_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-07-31",
+     "cloud": 0.02,
+     "coverage": 0.4799,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "177",
+     "wrs_row": "039"
+    },
+    {
+     "id": "LC08_L2SP_177039_20210512_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-05-12",
+     "cloud": 0.02,
+     "coverage": 0.447,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "177",
+     "wrs_row": "039"
+    }
+   ],
+   "query_bbox": [
+    31.08,
+    29.93,
+    31.62,
+    30.27
+   ]
+  },
+  "scenes_2022": {
+   "n_total": 42,
+   "n_full_coverage": 22,
+   "n_cloud_le_30": 39,
+   "top_full": [
+    {
+     "id": "LC08_L2SP_176039_20220929_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-09-29",
+     "cloud": 0.01,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "176",
+     "wrs_row": "039"
+    },
+    {
+     "id": "LC09_L2SP_176039_20220414_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-04-14",
+     "cloud": 0.09,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "176",
+     "wrs_row": "039"
+    },
+    {
+     "id": "LC08_L2SP_176039_20221031_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-10-31",
+     "cloud": 0.46,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "176",
+     "wrs_row": "039"
+    },
+    {
+     "id": "LC08_L2SP_176039_20221015_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-10-15",
+     "cloud": 0.46,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "176",
+     "wrs_row": "039"
+    },
+    {
+     "id": "LC09_L2SP_176039_20220905_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-09-05",
+     "cloud": 2.48,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "176",
+     "wrs_row": "039"
+    },
+    {
+     "id": "LC08_L2SP_176039_20220727_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-07-27",
+     "cloud": 2.87,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "176",
+     "wrs_row": "039"
+    }
+   ],
+   "top_low_cloud": [
+    {
+     "id": "LC09_L2SP_177039_20220928_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-09-28",
+     "cloud": 0.0,
+     "coverage": 0.457,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "177",
+     "wrs_row": "039"
+    },
+    {
+     "id": "LC08_L2SP_176039_20220929_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-09-29",
+     "cloud": 0.01,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "176",
+     "wrs_row": "039"
+    },
+    {
+     "id": "LC09_L2SP_177039_20220726_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-07-26",
+     "cloud": 0.01,
+     "coverage": 0.4548,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "177",
+     "wrs_row": "039"
+    },
+    {
+     "id": "LC09_L2SP_177039_20220608_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-06-08",
+     "cloud": 0.01,
+     "coverage": 0.48,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "177",
+     "wrs_row": "039"
+    }
+   ],
+   "query_bbox": [
+    31.08,
+    29.93,
+    31.62,
+    30.27
+   ]
+  },
+  "ghs_http": {
+   "GHS_POP": {
+    "status": 200,
+    "content_length": "102751",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2020_GLOBE_R2023A_4326_30ss/V1-0/tiles/GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0_R6_C22.zip"
+   },
+   "GHS_BUILT_S": {
+    "status": 200,
+    "content_length": "102751",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss/V1-0/tiles/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0_R6_C22.zip"
+   }
+  }
+ },
+ "mexicocity": {
+  "name": "mexicocity",
+  "bbox": [
+   -99.3,
+   19.3,
+   -98.8,
+   19.6
+  ],
+  "country": "Mexico",
+  "koppen": "Cwb",
+  "note": "highland subtropical, large megacity",
+  "utm_zone": 14,
+  "ghs_tile": "R7_C9",
+  "scenes_2021": {
+   "n_total": 26,
+   "n_full_coverage": 13,
+   "n_cloud_le_30": 11,
+   "top_full": [
+    {
+     "id": "LC08_L2SP_026047_20210424_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-04-24",
+     "cloud": 0.44,
+     "coverage": 0.9999,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "047"
+    },
+    {
+     "id": "LC08_L2SP_026047_20210408_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-04-08",
+     "cloud": 3.59,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "047"
+    },
+    {
+     "id": "LC08_L2SP_026047_20210729_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-07-29",
+     "cloud": 17.47,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "047"
+    },
+    {
+     "id": "LC08_L2SP_026047_20210713_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-07-13",
+     "cloud": 17.57,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "047"
+    },
+    {
+     "id": "LC08_L2SP_026047_20210814_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-08-14",
+     "cloud": 20.84,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "047"
+    },
+    {
+     "id": "LC08_L2SP_026047_20210510_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-05-10",
+     "cloud": 30.08,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "047"
+    }
+   ],
+   "top_low_cloud": [
+    {
+     "id": "LC08_L2SP_026047_20210424_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-04-24",
+     "cloud": 0.44,
+     "coverage": 0.9999,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "047"
+    },
+    {
+     "id": "LC08_L2SP_026046_20210408_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-04-08",
+     "cloud": 1.48,
+     "coverage": 0.7338,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "046"
+    },
+    {
+     "id": "LC08_L2SP_026047_20210408_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-04-08",
+     "cloud": 3.59,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "047"
+    },
+    {
+     "id": "LC08_L2SP_026046_20210424_02_T1",
+     "platform": "landsat-8",
+     "date": "2021-04-24",
+     "cloud": 4.27,
+     "coverage": 0.7399,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "046"
+    }
+   ],
+   "query_bbox": [
+    -99.32,
+    19.28,
+    -98.78,
+    19.62
+   ]
+  },
+  "scenes_2022": {
+   "n_total": 41,
+   "n_full_coverage": 20,
+   "n_cloud_le_30": 25,
+   "top_full": [
+    {
+     "id": "LC09_L2SP_026047_20220521_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-05-21",
+     "cloud": 1.33,
+     "coverage": 0.9998,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "047"
+    },
+    {
+     "id": "LC08_L2SP_026047_20220427_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-04-27",
+     "cloud": 3.52,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "047"
+    },
+    {
+     "id": "LC09_L2SP_026047_20220505_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-05-05",
+     "cloud": 4.79,
+     "coverage": 0.9996,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "047"
+    },
+    {
+     "id": "LC08_L2SP_026047_20220513_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-05-13",
+     "cloud": 5.08,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "047"
+    },
+    {
+     "id": "LC09_L2SP_026047_20220403_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-04-03",
+     "cloud": 5.38,
+     "coverage": 0.9999,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "047"
+    },
+    {
+     "id": "LC09_L2SP_026047_20220419_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-04-19",
+     "cloud": 10.3,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "047"
+    }
+   ],
+   "top_low_cloud": [
+    {
+     "id": "LC09_L2SP_026046_20220521_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-05-21",
+     "cloud": 0.86,
+     "coverage": 0.7446,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "046"
+    },
+    {
+     "id": "LC09_L2SP_026047_20220521_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-05-21",
+     "cloud": 1.33,
+     "coverage": 0.9998,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "047"
+    },
+    {
+     "id": "LC08_L2SP_026047_20220427_02_T1",
+     "platform": "landsat-8",
+     "date": "2022-04-27",
+     "cloud": 3.52,
+     "coverage": 1.0,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "047"
+    },
+    {
+     "id": "LC09_L2SP_026047_20220505_02_T1",
+     "platform": "landsat-9",
+     "date": "2022-05-05",
+     "cloud": 4.79,
+     "coverage": 0.9996,
+     "collection": "landsat-c2-l2",
+     "wrs_path": "026",
+     "wrs_row": "047"
+    }
+   ],
+   "query_bbox": [
+    -99.32,
+    19.28,
+    -98.78,
+    19.62
+   ]
+  },
+  "ghs_http": {
+   "GHS_POP": {
+    "status": 200,
+    "content_length": "102751",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2020_GLOBE_R2023A_4326_30ss/V1-0/tiles/GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0_R7_C9.zip"
+   },
+   "GHS_BUILT_S": {
+    "status": 200,
+    "content_length": "102751",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss/V1-0/tiles/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0_R7_C9.zip"
+   }
+  }
+ }
+}

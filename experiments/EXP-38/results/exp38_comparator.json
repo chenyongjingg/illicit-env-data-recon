@@ -1,0 +1,46 @@
+{
+ "product": "vehicle emission inspection certificate (per vehicle-test)",
+ "recorded": {
+  "record_id": "RED-REG-004",
+  "city": "Shenzhen Longgang",
+  "period": "2023-02 to 2024-11",
+  "reports": "nearly 2,000",
+  "total_rmb": 340000,
+  "unit_price_base": 170.0,
+  "unit_price_low": 161.9,
+  "unit_price_high": 178.95,
+  "unit": "RMB per report"
+ },
+ "official_schedule": {
+  "jurisdiction": "Lianyungang, Jiangsu, China",
+  "document": "连价费〔2015〕46 号",
+  "date": "2015-05-07",
+  "item": "24 机动车尾气检测费",
+  "approval": "苏价费〔2007〕365 号; 苏价费〔2013〕197 号; 连价费[2010]314 号",
+  "unit": "RMB per vehicle-test",
+  "fees": {
+   "steady_state_loaded_light_gasoline": 60,
+   "dual_idle_or_smoke_upto": 20,
+   "idle_free_acceleration_gasoline": 8,
+   "idle_free_acceleration_diesel": 12
+  },
+  "pdf_sha256": "88a91e967bf1c10514fe5a703fb3731c6224f53643b231646630b11099926982",
+  "pdf_bytes": 470227,
+  "url": "http://www.lyg.gov.cn/zglygzfmhwz/upload/ueditor/1478066486866.pdf",
+  "retrieved": "2026-12-25"
+ },
+ "ratios_recorded_over_cap": {
+  "steady_state_loaded_light_gasoline": 2.83,
+  "dual_idle_or_smoke_upto": 8.5,
+  "idle_free_acceleration_gasoline": 21.25,
+  "idle_free_acceleration_diesel": 14.17
+ },
+ "caveats": [
+  "different province (Jiangsu vs Guangdong) and decade (2015 schedule vs 2023-24 conduct)",
+  "vehicle inspection fees were liberalised from government pricing in many provinces after 2019; current Shenzhen fees are not verified here",
+  "the recorded fee is what a testing company charged for a false report and may bundle services",
+  "this comparator covers ONE of five price-layer points (vehicle-emission certificate); no legitimate-fee comparator exists for monitoring reports (the main product): EXP-37 found only per-indicator/per-person/per-vehicle components, not per-report prices",
+  "therefore no illicit premium or 'markup' is estimated; the official cap gives an indicative lower bound on the ratio for this product only"
+ ],
+ "comparator_available": "partial (one product, different jurisdiction/period)"
+}

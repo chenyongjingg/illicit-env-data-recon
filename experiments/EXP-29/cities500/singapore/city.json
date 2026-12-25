@@ -1,0 +1,14 @@
+{
+ "city": "singapore",
+ "scene": "LC08_L2SP_125059_20210617_02_T1",
+ "scene_date": "2021-06-17",
+ "bbox": [
+  103.57,
+  1.17,
+  104.07,
+  1.47
+ ],
+ "utm_zone": 48,
+ "res_m": 500,
+ "source_1km_cells": "experiments/EXP-28/results/cities\\singapore\\cells.csv"
+}

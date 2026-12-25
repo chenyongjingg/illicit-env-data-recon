@@ -1,0 +1,22 @@
+{
+  "city": "athens",
+  "name": "Athens",
+  "bbox": [
+    23.5,
+    37.88,
+    24.0,
+    38.18
+  ],
+  "utm_zone": 34,
+  "ghs_tile": "R6_C21",
+  "scene": "LC08_L2SP_183034_20210810_02_T1",
+  "scene_cloud_pct": 0.0,
+  "scene_datetime": "2021-08-10T09:05:15.088686Z",
+  "min_built": 0.05,
+  "priority": "heat",
+  "model": "rf",
+  "repeats": 30,
+  "new": true,
+  "koppen": "Csa",
+  "country": "Greece"
+}

@@ -1,0 +1,117 @@
+{
+ "city": "delhi",
+ "name": "Delhi",
+ "country": "India",
+ "koppen": "BSh",
+ "bbox": [
+  76.95,
+  28.52,
+  77.45,
+  28.82
+ ],
+ "utm_zone": 43,
+ "ghs_tile": "R7_C26",
+ "ghs_global_rasters": "GHS_POP + GHS_BUILT_S E2020 GLOBE R2023A 4326 30ss V1_0 (global)",
+ "scene_id": "LC08_L2SP_146040_20210401_02_T1",
+ "scene_datetime": "2021-04-01T05:18:37.612108Z",
+ "scene_cloud_pct": 0.03,
+ "scene_search": [
+  "2021-04-01",
+  "2021-04-01"
+ ],
+ "footprint_coverage": 1.0,
+ "requested_date": "2021-04-01",
+ "used_date": "2021-04-01",
+ "fallback_used": false,
+ "bands": {
+  "ST_B10": {
+   "file": "delhi__ST_B10.tif",
+   "sha256": "c06753cdca01fe29556eac051d02a86e316312d1aa71eed51c767d2983f1a4e1",
+   "bytes": 3613926
+  },
+  "SR_B4": {
+   "file": "delhi__SR_B4.tif",
+   "sha256": "4f5fcbab52fe1107e9dbdce89a45fa5418a7ff2ed2ced0970b109fb4013fb600",
+   "bytes": 4015860
+  },
+  "SR_B5": {
+   "file": "delhi__SR_B5.tif",
+   "sha256": "3850d5854b25732e8937784a0c014936d00932855c132b20a5ed335d38be363d",
+   "bytes": 4012980
+  },
+  "QA_PIXEL": {
+   "file": "delhi__QA_PIXEL.tif",
+   "sha256": "11442e191049fad5f22b5e3856678e8889440764b8fee7e650e7980e140271d8",
+   "bytes": 18726
+  }
+ },
+ "ghs": {
+  "GHS_POP": {
+   "url": "https://jrc-ghsl.s3.eu-central-1.amazonaws.com/ghs-pop/r2023a/4326/30asec/2020/GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0.tif",
+   "mirror": "AWS Open Data registry s3://jrc-ghsl (eu-central-1), anonymous HTTPS",
+   "sha256": "b6eec24c613d0787c14166214865a3e0578b419ceebbaff00e46904e6a61e708",
+   "bytes": 424616290,
+   "crop": {
+    "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\delhi__GHS_POP.tif",
+    "window": [
+     7224,
+     30825,
+     55,
+     79
+    ],
+    "pad_deg": 0.08,
+    "sha256": "767ce06c6b073c96d821553ecfb600669e25d5736e16b8abfa2bb5aa3580c61b",
+    "bytes": 35362
+   },
+   "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\delhi__GHS_POP.tif"
+  },
+  "GHS_BUILT_S": {
+   "url": "https://jrc-ghsl.s3.eu-central-1.amazonaws.com/ghs-built-s/r2023a/4326/30asec/2020/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0.tif",
+   "mirror": "AWS Open Data registry s3://jrc-ghsl (eu-central-1), anonymous HTTPS",
+   "sha256": "c622f77878056a29f41496a0d8412bf381f4501c546ef07e7d5a76696cefbc5b",
+   "bytes": 173085842,
+   "crop": {
+    "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\delhi__GHS_BUILT_S.tif",
+    "window": [
+     7224,
+     30824,
+     55,
+     79
+    ],
+    "pad_deg": 0.08,
+    "sha256": "e749913ccdc83b731ae520f5bf3f65f61adf076bc2569d6cb9e41407a39b0e19",
+    "bytes": 15538
+   },
+   "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\delhi__GHS_BUILT_S.tif"
+  }
+ },
+ "grid": {
+  "bbox_wsen": [
+   76.95,
+   28.52,
+   77.45,
+   28.82
+  ],
+  "crs": "EPSG:32643",
+  "resolution_m": 1000.0,
+  "grid_height": 35,
+  "grid_width": 50,
+  "cells_in_grid": 1750,
+  "cells_written": 1345,
+  "dropped_missing_data": 0,
+  "dropped_cloud": 0,
+  "max_cloud_frac": 0.1,
+  "dropped_implausible_ndvi": 0,
+  "dropped_below_min_built": 405,
+  "min_built": 0.05,
+  "lst_input": "delhi__ST_B10.tif",
+  "lst_scale": 0.00341802,
+  "lst_offset": 149.0,
+  "sr_scale": 2.75e-05,
+  "sr_offset": -0.2,
+  "pop_input": "delhi__GHS_POP.tif"
+ },
+ "cells": 1345,
+ "fetched_utc": "2026-12-25T00:57:32Z",
+ "pipeline": "archived nanjing/fetch_inputs.py + build_grid.py (1 km, min_built 0.05, max_cloud_frac 0.10, Landsat C2 L2 ST_B10/SR_B4/SR_B5/QA_PIXEL, GHSL R2023A E2020 30 arc-sec)"
+}

@@ -1,7 +1,7 @@
 {
  "project": "illicit-environmental-data-market",
  "root": "D:\\Foresets\\illicit_env_data_recon_2026-12-24",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "phase_status": {
   "reconnaissance": "done",
   "A_collection": "done",
@@ -270,6 +270,136 @@
   "package": "submission_package_nc/ rebuilt (docx + pdf + md; zenodo bundle + metadata + release steps + ROUND6_SUMMARY)",
   "fixes_at_final_check": [
    "frozen_facts.py diff no longer opens wordcount_report.md for writing (it truncated the report); report regenerated (1,639 B); packages rebuilt"
+  ]
+ },
+ "round7": {
+  "branch": "nature-cities",
+  "baseline_tag": "pre-nature-cities (b5a7320)",
+  "fallback": "round3 / nc-revision untouched (frozen NC package)",
+  "target_journal": "Nature Cities (Article)",
+  "experiments": {
+   "EXP-28": {
+    "what": "13-city typology (3 original + 5 archived Chinese + 5 new: Phoenix, Delhi, Singapore, Athens, Berlin); OOF EXP-21 spec on 10 extra cities x 3 models x 4 rates x 3 arms x 30 draws (10,800 rows); EXP-7 delta x rate sweep on 5 new cities (21,600 rows)",
+    "key": "12/13 cities and 36/39 configs positive; city contrasts 18.9-59.6 pp (median 24.9); OOF random-effects pooled original 3 cities 43.0 (29.0-57.0; I2 99.8; PI -9.0-95.0); 36 non-degenerate configs 31.0 (25.9-36.1); Athens clean top decile 0/163 vulnerable cells (LST 44.3 vs 46.1); clean-top coverage uneven (Shanghai 68/304, Beijing 6/288, Singapore 7/67, Delhi RF 2/299, ridge 38, Berlin RF 56/185); sweep 253 pos/104 tie/3 neg (min -0.33), city-level 96/24/0 of 120; traits n=13 descriptive rho n_cells .51 (p.08), LST -.54 (.06), pop .45 (.12), NDVI -.28 (.36)"
+   },
+   "EXP-29": {
+    "what": "multi-objective composite (heat x pop x green deficit) 3 weight schemes; 500 m MAUP for 5 new cities",
+    "key": "composite 13/13 cities & 39/39 configs positive; median contrasts 21.4/14.1/6.2 pp; dropout medians 26.6/20.0/10.4 vs 33.0 single; lower than single in 30/32/35 of 39; MAUP 500 m Berlin 19.3, Delhi 75.0, Phoenix 31.9, Singapore 30.3 vs 1km 18.9/35.3/30.6/21.7 (medians 31.1 vs 26.1); Athens degenerate at both"
+   },
+   "EXP-30": {
+    "what": "cross-city audit budget allocation (13 cities; F 1-30%; 4 rules; costs 50/200/500)",
+    "key": "F=10% (1,385 audits): residual detects 468 (combined), 451-471 across rules vs 117-120 random; recovered 0.758M RMB (0.65-0.77M; combined +16% vs equal 652,531); 17% vulnerable pop; net at 200 positive all rules up to F=30% (combined +482k at F=10%); at 500 negative from F=20%; link: correction 19.7% recovery, cost 21,277/city at 200"
+   },
+   "EXP-34": {
+    "what": "facility->grid mapping scenarios; OSM industrial sites via Overpass (196-4,279 per city); 7 kernels",
+    "key": "rf median: 2km buffer 26.2% (ratio 0.65; dose on vulnerable 48%) MAIN; point 33.3% (0.80; nominal dose reached 3/13 cities, median 63 cells 55% m); 1km 34.8% (0.78,65%); pop diff 26.2% (0.64,50%); built diff 20.2% (0.51,38%); 5km 17.8% (0.48,37%); random-map null 10.7 vs random arm 11.0; above null 11-12/13 cities"
+   },
+   "EXP-35": {
+    "what": "residual-risk audit 10% -> repair arms (none/drop/correct/downweight/trimmed; huber gbm/ridge); RF 13 cities + gbm/ridge original 3",
+    "key": "recall mean 32% (11-53%), PPV 99.8%, 3.0 audits/caught; recovery correct 19.7% (med 20.5, 7.7-32.0), drop 19.3%, downweight 11.9%, trimmed 7.8% mean/10.0 median (8 pos,1 zero,3 neg; -36.4 to 29.7; Athens undef); bias -0.87 -> -0.56/-0.58"
+   },
+   "EXP-36": {
+    "what": "equity indices on predicted heat in kelvin: Gini, Theil (between/within), Atkinson; population quintiles",
+    "key": "Gini/Theil fall in 30/39 configs (median -1.8e-4, -1.1e-6), more than random in 31/39; densest quintile drops most (-0.68 vs -0.20 C); Q5 most-negative in 39/39"
+   },
+   "EXP-37": {
+    "what": "legitimate-fee comparator (time-boxed)",
+    "key": "2 procurement pages fetched/text-verified (unit components only); no per-report legit fee; stopped; no counterfactual; limitation retained (EXP37_NOTE.md)"
+   }
+  },
+  "corrections_vs_frozen": [
+   "OOF pooled 40.6 (in-sample EXP-7/16) mislabelled as out-of-fold in Abstract/Results -> OOF pooled 43.0 (29.0-57.0) for original 3 cities; 40.6 not reported as OOF",
+   "Methods EXP-4 stale count 11 new cases/12 entries -> 13 new cases/14 entries/7 documents",
+   "Limitations (c) one-jurisdiction contradiction fixed",
+   "clean-list denominator (clean_vuln_in_top) added",
+   "terminology 1-km cells; scene dates/platform in table; Limitations"
+  ],
+  "manuscript": {
+   "title": "Data integrity as urban adaptation infrastructure: falsified compliance records and the allocation of cooling investment (120 chars; 2 shorter options logged)",
+   "abstract_words": 150,
+   "main_words": 3427,
+   "methods_words": 1626,
+   "supp_methods_words": 4473,
+   "references": 72,
+   "main_display_items": "5 figures + Table 1 = 6",
+   "ed_tables": "1-33 (28-33 new)",
+   "figures": "Fig1 concept (new); Fig2 price+supply (old 1+2); Fig3 typology (new); Fig4 rule/mapping/scale (new); Fig5 repair/budget (new)"
+  },
+  "checks": {
+   "ncities_check": "47/47 PASS (validation/ncities_check_report.md)",
+   "frozen_reproduce": "170/170 PASS",
+   "frozen_traceability": "58/58 PASS",
+   "package": "submission_package_cities/ 112 files; docx+pdf 15 pages; manifest 112/112"
+  },
+  "open_or_deviations": [
+   "references 72 > guideline 50 (not trimmed)",
+   "title 120 chars > indexed 90-char guideline (options given)",
+   "EXP-31/32/33 not done",
+   "no legitimate-fee comparator",
+   "adaptive adversary not modelled",
+   "single scene per city (season differs; Berlin Landsat 9 2022); Singapore 400 cells; Athens zero-denominator"
+  ],
+  "human_items": [
+   "Publish Zenodo archive and backfill [TODO: DOI]",
+   "Confirm institutional ethics self-determination"
+  ],
+  "dual_track": "fallback frozen NC (pre-nature-cities; nc-revision untouched) -> small edits -> npj Urban Sustainability if Nature Cities declines at screening; do NOT submit the Nature Cities rebuild to npj US"
+ },
+ "round8": {
+  "branch": "sa-revision",
+  "baseline_tag": "pre-sa (a34fbdb)",
+  "target_journal": "Science Advances (Research Article)",
+  "other_tracks": "nc-revision & nature-cities untouched; three-track note in README",
+  "title": "The illicit market for environmental compliance records and its propagation into public allocation models (105 chars; short 48)",
+  "new_experiments": {
+   "EXP-39": {
+    "what": "Tier-1 evidence audit of frame + crime-script verbatim quotes (Shenzhen RED-REG-004, Nanjing RED-CRT-007, Linfen RED-CRT-001 contrast)",
+    "key": "18 compliance base records: trigger external signal 7 / inspection-campaign 8 / case-selection-other 3; repeat yes 3 / no 4 / unknown 11 (base 40: 3/9/28); expansion layer has no trigger/repeat field; 20 verbatim quotes all verified substrings"
+   },
+   "EXP-40": {
+    "what": "disclosure comparison of five non-China cases from stored snapshots",
+    "key": "quantity explicit 3/5; quantified amount 3/5; price paid for a record 0/5; China: 10 unit-price points from 10 of 31 compliance records"
+   },
+   "EXP-38": {
+    "what": "legitimate-fee comparator (one product: vehicle emission certificate)",
+    "key": "official schedule Lianyungang 2015 (连价费〔2015〕46号): 60 / <=20 / 8-12 RMB per vehicle-test; recorded Shenzhen 170 -> 2.83-21.25x; one of five fee-layer points only; no per-report legit fee for monitoring reports; no premium estimated"
+   },
+   "threshold": {
+    "what": "delta* threshold inversion of sweep draws (EXP-7 + EXP-28 sweep)",
+    "key": "contrast positive at delta=0.5 in 19/24 configs; +1 at 1.0 (Beijing ridge); never in 4 (Athens x3; Delhi gbm); mean 10.6 pp at 0.5 -> 31.7 at 3.0; 20/24 positive at delta>=1"
+   }
+  },
+  "theory": "record fraud as supply-chain crime (six-strand dialogue); 2 new Crossref-verified refs (dulleck2006 #44, short2010 #45); 74 refs <=80",
+  "manuscript": {
+   "abstract_words": 147,
+   "main_words": 4660,
+   "methods_words": 1980,
+   "refs": 74,
+   "figures_main": 6,
+   "display_items": 7,
+   "supplement": "Supplementary Text + Figs S1-S8 + Tables S1-S38 + Data S1-S10; SM pdf 2.6MB (72 pp); no 'Extended Data' wording"
+  },
+  "auto_fixes": [
+   "three continents (not four)",
+   "labels vs records terminology",
+   "abstract rebuilt (no CI stack/budget figure; n beside price range)",
+   "Fig1 Tier-1 tags; supplier concentration as hypothesis",
+   "status stated once"
+  ],
+  "checks": {
+   "sa_check": "57/57 PASS (validation/sa_check_report.md)",
+   "frozen": "reproduce 170/170; traceability 58/58; ncities 47/47"
+  },
+  "package": "submission_package_sa/ 54 files; docx+pdf 18 pp; SM pdf 72 pp; manifest 54/54",
+  "deviations": [
+   "refs keep et al. (SA full-author formatting deferred to production)",
+   "SM tables in inherited order S1-S33, not first-citation order",
+   "no cross-jurisdiction cross-domain coded sample",
+   "no empirical anchor for delta; passive adversary; audit costs assumed"
+  ],
+  "human_items": [
+   "Publish Zenodo archive and backfill [TODO: DOI] (also in SA build)",
+   "Confirm institutional ethics self-determination"
   ]
  }
 }

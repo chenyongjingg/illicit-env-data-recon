@@ -1,0 +1,13 @@
+metric,scope,n_configs,clean_median,chg_dir_median,chg_dir_min,chg_dir_max,n_chg_dir_neg,diff_dir_rnd_median,n_dir_below_rnd,n_chg_rnd_pos
+gini,all_models,39,0.002293,-0.000175,-0.0004988,0.0003032,30,-0.000189,31,35
+gini,rf_only,13,0.0024,-0.0002286,-0.0004807,0.0002927,9,-0.0002576,10,13
+theil,all_models,39,9e-06,-1.1e-06,-4.8e-06,2.7e-06,30,-1.4e-06,31,35
+theil,rf_only,13,1.1e-05,-1.1e-06,-4.8e-06,2.7e-06,9,-1.4e-06,10,13
+atkinson_05,all_models,39,5e-06,-6e-07,-2.4e-06,1.4e-06,30,-7e-07,31,35
+atkinson_05,rf_only,13,5e-06,-6e-07,-2.4e-06,1.4e-06,9,-7e-07,10,13
+atkinson_1,all_models,39,9e-06,-1.1e-06,-4.8e-06,2.7e-06,30,-1.4e-06,31,37
+atkinson_1,rf_only,13,1.1e-05,-1.1e-06,-4.8e-06,2.7e-06,9,-1.4e-06,10,13
+theil_between,all_models,39,1e-06,-1e-06,-3.7e-06,1.9e-06,32,-1e-06,32,26
+theil_between,rf_only,13,1e-06,-1.2e-06,-3.6e-06,1.9e-06,10,-1.2e-06,10,7
+theil_within,all_models,39,8e-06,-1e-07,-1.7e-06,1e-06,22,-3e-07,24,35
+theil_within,rf_only,13,9e-06,2e-07,-1.6e-06,1e-06,6,-1e-07,7,13

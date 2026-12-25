@@ -1,0 +1,12 @@
+arm,n_configs,dropout_mean,dropout_median,recovery_mean,recovery_median,recovery_min,recovery_max,bias_median,jaccard_median,budget_shift_median,n_configs_recovery_gt_50,scope
+correct,13,35.02,32.45,19.73,20.54,7.69,32.02,-0.56,0.75,843.78,0,rf_all_cities
+downweight,13,38.92,34.6,11.86,12.86,0.0,18.98,-0.73,0.74,1194.07,0,rf_all_cities
+drop,13,35.47,34.04,19.29,19.94,0.0,32.58,-0.58,0.76,805.33,0,rf_all_cities
+none,13,43.59,39.91,0.0,0.0,0.0,0.0,-0.87,0.71,1501.85,0,rf_all_cities
+trimmed,13,39.72,40.4,7.75,10.04,-36.42,29.71,-0.48,0.69,823.43,0,rf_all_cities
+correct,6,36.28,32.06,24.31,19.11,13.87,44.95,-0.48,0.8,300.16,0,gbm_ridge_original_3
+downweight,6,71.11,74.92,-100.92,-41.76,-303.55,6.84,-0.74,0.46,1260.48,0,gbm_ridge_original_3
+drop,6,35.07,32.23,29.73,27.08,11.0,46.57,-0.41,0.81,298.09,0,gbm_ridge_original_3
+huber,6,44.24,39.09,8.24,-0.58,-24.71,46.52,-0.58,0.64,360.42,0,gbm_ridge_original_3
+none,6,48.37,48.23,0.0,0.0,0.0,0.0,-0.69,0.75,520.42,0,gbm_ridge_original_3
+trimmed,6,47.9,41.73,-19.54,-12.4,-116.94,36.7,-0.28,0.58,461.47,0,gbm_ridge_original_3

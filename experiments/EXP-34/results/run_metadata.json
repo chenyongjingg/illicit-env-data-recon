@@ -1,0 +1,41 @@
+{
+ "cities": [
+  "nanjing",
+  "beijing",
+  "shanghai",
+  "hangzhou",
+  "hefei",
+  "wuhan",
+  "xian",
+  "zhengzhou",
+  "phoenix",
+  "delhi",
+  "singapore",
+  "athens",
+  "berlin"
+ ],
+ "scenarios": [
+  "point",
+  "buffer_1km",
+  "buffer_2km",
+  "buffer_5km",
+  "pop_diffusion",
+  "built_diffusion",
+  "random_map"
+ ],
+ "main_scenario": "buffer_2km",
+ "models": [
+  "rf",
+  "ridge"
+ ],
+ "draws": 30,
+ "trees": 200,
+ "rate": 0.1,
+ "delta": 2.0,
+ "lambda_km": 2.0,
+ "cutoff_km": 15.0,
+ "seed": 7,
+ "facility_source": "OpenStreetMap via Overpass API (fetch_osm_facilities.py, results/osm_facilities.json); no synthetic points needed - all 13 cities returned real OSM industrial/facility sites",
+ "elapsed_s": 1652.1,
+ "finished_utc": "2026-12-25T03:08:43Z"
+}

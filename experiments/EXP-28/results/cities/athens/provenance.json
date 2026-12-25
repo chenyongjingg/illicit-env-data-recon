@@ -1,0 +1,117 @@
+{
+ "city": "athens",
+ "name": "Athens",
+ "country": "Greece",
+ "koppen": "Csa",
+ "bbox": [
+  23.5,
+  37.88,
+  24.0,
+  38.18
+ ],
+ "utm_zone": 34,
+ "ghs_tile": "R6_C21",
+ "ghs_global_rasters": "GHS_POP + GHS_BUILT_S E2020 GLOBE R2023A 4326 30ss V1_0 (global)",
+ "scene_id": "LC08_L2SP_183034_20210810_02_T1",
+ "scene_datetime": "2021-08-10T09:05:15.088686Z",
+ "scene_cloud_pct": 0.0,
+ "scene_search": [
+  "2021-08-10",
+  "2021-08-10"
+ ],
+ "footprint_coverage": 1.0,
+ "requested_date": "2021-08-10",
+ "used_date": "2021-08-10",
+ "fallback_used": false,
+ "bands": {
+  "ST_B10": {
+   "file": "athens__ST_B10.tif",
+   "sha256": "2678f1a10ce46d50e84b0a00c1985a5047db765526cb6c4dc80498bdf8ded4ab",
+   "bytes": 3317890
+  },
+  "SR_B4": {
+   "file": "athens__SR_B4.tif",
+   "sha256": "7bf928742fe4ea49c15650fe70ce805ee86451860385e56bbfe5964a516ad1ae",
+   "bytes": 3614232
+  },
+  "SR_B5": {
+   "file": "athens__SR_B5.tif",
+   "sha256": "e21213e14838913ac9428e68061b54067f295bb0f71f0196b9301cbc87106ce1",
+   "bytes": 3625114
+  },
+  "QA_PIXEL": {
+   "file": "athens__QA_PIXEL.tif",
+   "sha256": "1e859ad1b63e6e334cc3d52dcb717978a822cf57e04825e80921f17993e2a0f6",
+   "bytes": 22190
+  }
+ },
+ "ghs": {
+  "GHS_POP": {
+   "url": "https://jrc-ghsl.s3.eu-central-1.amazonaws.com/ghs-pop/r2023a/4326/30asec/2020/GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0.tif",
+   "mirror": "AWS Open Data registry s3://jrc-ghsl (eu-central-1), anonymous HTTPS",
+   "sha256": "b6eec24c613d0787c14166214865a3e0578b419ceebbaff00e46904e6a61e708",
+   "bytes": 424616290,
+   "crop": {
+    "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\athens__GHS_POP.tif",
+    "window": [
+     6100,
+     24411,
+     55,
+     79
+    ],
+    "pad_deg": 0.08,
+    "sha256": "7b768a1f0ea30e43e4be7281496e714b0b1eb2622bef0d76f6d09b337debde60",
+    "bytes": 25954
+   },
+   "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\athens__GHS_POP.tif"
+  },
+  "GHS_BUILT_S": {
+   "url": "https://jrc-ghsl.s3.eu-central-1.amazonaws.com/ghs-built-s/r2023a/4326/30asec/2020/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0.tif",
+   "mirror": "AWS Open Data registry s3://jrc-ghsl (eu-central-1), anonymous HTTPS",
+   "sha256": "c622f77878056a29f41496a0d8412bf381f4501c546ef07e7d5a76696cefbc5b",
+   "bytes": 173085842,
+   "crop": {
+    "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\athens__GHS_BUILT_S.tif",
+    "window": [
+     6100,
+     24410,
+     55,
+     79
+    ],
+    "pad_deg": 0.08,
+    "sha256": "18ac43121a82431d4b58814f2b34e3f3484d23f77164304e689570ae50967851",
+    "bytes": 11549
+   },
+   "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\athens__GHS_BUILT_S.tif"
+  }
+ },
+ "grid": {
+  "bbox_wsen": [
+   23.5,
+   37.88,
+   24.0,
+   38.18
+  ],
+  "crs": "EPSG:32634",
+  "resolution_m": 1000.0,
+  "grid_height": 35,
+  "grid_width": 45,
+  "cells_in_grid": 1575,
+  "cells_written": 743,
+  "dropped_missing_data": 0,
+  "dropped_cloud": 0,
+  "max_cloud_frac": 0.1,
+  "dropped_implausible_ndvi": 0,
+  "dropped_below_min_built": 832,
+  "min_built": 0.05,
+  "lst_input": "athens__ST_B10.tif",
+  "lst_scale": 0.00341802,
+  "lst_offset": 149.0,
+  "sr_scale": 2.75e-05,
+  "sr_offset": -0.2,
+  "pop_input": "athens__GHS_POP.tif"
+ },
+ "cells": 743,
+ "fetched_utc": "2026-12-25T00:55:18Z",
+ "pipeline": "archived nanjing/fetch_inputs.py + build_grid.py (1 km, min_built 0.05, max_cloud_frac 0.10, Landsat C2 L2 ST_B10/SR_B4/SR_B5/QA_PIXEL, GHSL R2023A E2020 30 arc-sec)"
+}

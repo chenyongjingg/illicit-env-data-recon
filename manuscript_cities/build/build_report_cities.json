@@ -1,0 +1,40 @@
+{
+ "refs": 72,
+ "abstract_words": 150,
+ "main_words": 3427,
+ "methods_words": 1626,
+ "nc_values": {
+  "nc_eq_gini_n": "30",
+  "nc_eq_gini_below": "31",
+  "nc_eq_gini_chg": "−1.8 × 10⁻⁴",
+  "nc_eq_theil_chg": "−1.1 × 10⁻⁶",
+  "nc_eq_q5_dir": "−0.68",
+  "nc_eq_q5_rnd": "−0.20",
+  "nc_eq_nq": "39",
+  "nc_maup": "Rebuilding the five new cities at 500 m from the same scenes and inclusion rules, the four cities with a non-degenerate clean list give out-of-fold contrasts of 19.3 (Berlin), 75.0 (Delhi), 31.9 (Phoenix) and 30.3 (Singapore) percentage points against 18.9, 35.3, 30.6 and 21.7 at 1 km (medians 31.1 and 26.1; Extended Data Table 29): the direction is unchanged, magnitudes are similar or larger, and Athens stays degenerate (at 500 m the random-forest clean top again contains no vulnerable cell and the ridge clean top about one, removed under directional contamination).",
+  "_maup_detail": {
+   "city_1km": {
+    "athens": 0.0,
+    "beijing": 59.62,
+    "berlin": 18.93,
+    "delhi": 35.26,
+    "hangzhou": 21.1,
+    "hefei": 24.88,
+    "nanjing": 20.98,
+    "phoenix": 30.58,
+    "shanghai": 48.77,
+    "singapore": 21.67,
+    "wuhan": 35.97,
+    "xian": 19.08,
+    "zhengzhou": 35.37
+   },
+   "city_500m": {
+    "athens": 50.0,
+    "berlin": 19.32,
+    "delhi": 75.02,
+    "phoenix": 31.91,
+    "singapore": 30.29
+   }
+  }
+ }
+}

@@ -1,0 +1,8 @@
+n_2026-12-24\experiments\EXP-28\raw\singapore__ST_B10.tif (1254, 2003)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\singapore__SR_B4.tif (1254, 2003)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\singapore__SR_B5.tif (1254, 2003)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\raw\singapore__QA_PIXEL.tif (1254, 2003)
+cells written: 400 of 1904 grid cells (2 dropped for missing LST/NDVI/population, 688 cloudy, 3 implausible NDVI, 811 below built-up threshold)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\results\cities\singapore\cells.csv and D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\results\cities\singapore\grid_metadata.json
+  singapore: 400 cells (scene LC08_L2SP_125059_20210617_02_T1, 14.10% cloud, date 2021-06-17) in 75s
+done

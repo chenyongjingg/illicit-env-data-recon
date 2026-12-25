@@ -1,0 +1,22 @@
+{
+  "city": "phoenix",
+  "name": "Phoenix, Arizona",
+  "bbox": [
+    -112.25,
+    33.3,
+    -111.75,
+    33.6
+  ],
+  "utm_zone": 12,
+  "ghs_tile": "R6_C7",
+  "scene": "LC08_L2SP_037037_20210827_02_T1",
+  "scene_cloud_pct": 0.0,
+  "scene_datetime": "2021-08-27T18:04:12.748180Z",
+  "min_built": 0.05,
+  "priority": "heat",
+  "model": "rf",
+  "repeats": 30,
+  "new": true,
+  "koppen": "BWh",
+  "country": "USA"
+}

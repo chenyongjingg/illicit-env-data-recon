@@ -1,0 +1,5 @@
+reuse fetched bands for athens 2021-08-10 LC08_L2SP_183034_20210810_02_T1
+cells written: 743 of 1575 grid cells (0 dropped for missing LST/NDVI/population, 0 cloudy, 0 implausible NDVI, 832 below built-up threshold)
+wrote D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\results\cities\athens\cells.csv and D:\Foresets\illicit_env_data_recon_2026-12-24\experiments\EXP-28\results\cities\athens\grid_metadata.json
+  athens: 743 cells (scene LC08_L2SP_183034_20210810_02_T1, 0.00% cloud, date 2021-08-10) in 4s
+done

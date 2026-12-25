@@ -1,0 +1,70 @@
+{
+ "n_configs": 24,
+ "dstar_any_rate_counts": {
+  "0.5": 19,
+  "1.0": 1,
+  "nan": 4
+ },
+ "dstar_rate10_counts": {
+  "0.5": 19,
+  "1.5": 1,
+  "nan": 4
+ },
+ "never_positive_configs": [
+  {
+   "city": "athens",
+   "model": "gbm"
+  },
+  {
+   "city": "athens",
+   "model": "rf"
+  },
+  {
+   "city": "athens",
+   "model": "ridge"
+  },
+  {
+   "city": "delhi",
+   "model": "gbm"
+  }
+ ],
+ "mean_contrast_by_delta": {
+  "0.5": {
+   "mean": 10.58,
+   "min": 0.0,
+   "max": 51.67,
+   "n_positive": 19
+  },
+  "1.0": {
+   "mean": 17.07,
+   "min": 0.0,
+   "max": 63.33,
+   "n_positive": 20
+  },
+  "1.5": {
+   "mean": 22.89,
+   "min": 0.0,
+   "max": 60.83,
+   "n_positive": 20
+  },
+  "2.0": {
+   "mean": 26.73,
+   "min": 0.0,
+   "max": 63.33,
+   "n_positive": 20
+  },
+  "2.5": {
+   "mean": 30.0,
+   "min": 0.0,
+   "max": 60.83,
+   "n_positive": 20
+  },
+  "3.0": {
+   "mean": 31.7,
+   "min": 0.0,
+   "max": 61.98,
+   "n_positive": 20
+  }
+ },
+ "note": "in-sample sweep (EXP-7 specification, 300 trees, 30 draws); contrast = mean directional minus random dropout of vulnerable cells from the clean top decile; averaged over the four rates for dstar_any_rate"
+}

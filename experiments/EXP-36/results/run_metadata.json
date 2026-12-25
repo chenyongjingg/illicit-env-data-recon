@@ -1,0 +1,36 @@
+{
+ "cities": [
+  "nanjing",
+  "beijing",
+  "shanghai",
+  "hangzhou",
+  "hefei",
+  "wuhan",
+  "xian",
+  "zhengzhou",
+  "phoenix",
+  "delhi",
+  "singapore",
+  "athens",
+  "berlin"
+ ],
+ "models": [
+  "rf",
+  "gbm",
+  "ridge"
+ ],
+ "arms": [
+  "directional",
+  "random",
+  "threshold"
+ ],
+ "rate": 0.1,
+ "delta": 2.0,
+ "draws": 30,
+ "trees": 200,
+ "seed": 7,
+ "units": "predicted LST in kelvin (pred + 273.15)",
+ "quintiles": "quintiles of cell population (pd.qcut(pop, 5)); dmean = population-weighted mean (pred_arm - pred_clean) in C per quintile",
+ "elapsed_s": 814.4,
+ "finished_utc": "2026-12-25T03:51:37Z"
+}

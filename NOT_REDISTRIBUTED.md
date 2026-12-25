@@ -21,3 +21,8 @@ This repository (and the accompanying archive `data_repository.zip`) is the de-i
 ## Known provenance caveat
 
 The 15 baseline Ahmia search snapshots (`01_raw/ahmia/ahmia_*.html`, first fetch 2026-12-24 09:26) were overwritten at 12:59 by the EXP-18 second-snapshot fetch (same file names); their `.meta.json` keeps the original SHA-256, so `data/raw_snapshot_manifest.json` marks them `raw_ok = false`. The baseline match counts were stored in `experiments/EXP-18/results/` before the overwrite and are checked by `pipeline/reproduce_check.py`; no claim row in `validation/claim_traceability.csv` relies on those bytes.
+
+
+## Round 7/8 additions (25 December 2026)
+
+The repository now also ships the Nature Cities and Science Advances builds (`manuscript_cities/`, `manuscript_sa/`), experiments EXP-28 to EXP-40 (13-city cell tables, 500-m grids, OSM facility inputs, cross-city audit simulations, detection–repair runs, evidence audits and the δ* threshold analysis) and their validation reports. Still withheld: raw Landsat/GHSL rasters under `experiments/EXP-28/raw/` and the third-party fee-schedule PDF `experiments/EXP-38/lyg_fee_schedule_2015.pdf` (a public Chinese price-bureau document; URL and SHA-256 are recorded in `experiments/EXP-38/results/exp38_comparator.json`). Raw third-party web pages, cleaned corpus text and the PII key remain withheld as above.

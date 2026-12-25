@@ -1,0 +1,117 @@
+{
+ "city": "phoenix",
+ "name": "Phoenix, Arizona",
+ "country": "USA",
+ "koppen": "BWh",
+ "bbox": [
+  -112.25,
+  33.3,
+  -111.75,
+  33.6
+ ],
+ "utm_zone": 12,
+ "ghs_tile": "R6_C7",
+ "ghs_global_rasters": "GHS_POP + GHS_BUILT_S E2020 GLOBE R2023A 4326 30ss V1_0 (global)",
+ "scene_id": "LC08_L2SP_037037_20210827_02_T1",
+ "scene_datetime": "2021-08-27T18:04:12.748180Z",
+ "scene_cloud_pct": 0.0,
+ "scene_search": [
+  "2021-08-27",
+  "2021-08-27"
+ ],
+ "footprint_coverage": 1.0,
+ "requested_date": "2021-08-27",
+ "used_date": "2021-08-27",
+ "fallback_used": false,
+ "bands": {
+  "ST_B10": {
+   "file": "phoenix__ST_B10.tif",
+   "sha256": "c009bca9cb473ffb6ff423b82772a5dcfc22e56604538c33022ca1d3add75d98",
+   "bytes": 3464387
+  },
+  "SR_B4": {
+   "file": "phoenix__SR_B4.tif",
+   "sha256": "a60fa17daef00a4be064528eadf3f04fbd50e1c11d7ac088829509b5282e263e",
+   "bytes": 3831699
+  },
+  "SR_B5": {
+   "file": "phoenix__SR_B5.tif",
+   "sha256": "289fefe792e3956e1fa8b5bf982056d23497babb9df3ce26fcf8e46e382dbb8b",
+   "bytes": 3883332
+  },
+  "QA_PIXEL": {
+   "file": "phoenix__QA_PIXEL.tif",
+   "sha256": "0127933fee4a556e99ed648d579d6b9f9e7a3d6960db3209370f2f8eba6ca975",
+   "bytes": 20798
+  }
+ },
+ "ghs": {
+  "GHS_POP": {
+   "url": "https://jrc-ghsl.s3.eu-central-1.amazonaws.com/ghs-pop/r2023a/4326/30asec/2020/GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0.tif",
+   "mirror": "AWS Open Data registry s3://jrc-ghsl (eu-central-1), anonymous HTTPS",
+   "sha256": "b6eec24c613d0787c14166214865a3e0578b419ceebbaff00e46904e6a61e708",
+   "bytes": 424616290,
+   "crop": {
+    "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\phoenix__GHS_POP.tif",
+    "window": [
+     6650,
+     8121,
+     55,
+     79
+    ],
+    "pad_deg": 0.08,
+    "sha256": "a3e377cdda31e5bba6e1607a372e0cd11ed05c173a00e919ee4e4e361d7299ab",
+    "bytes": 29663
+   },
+   "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\phoenix__GHS_POP.tif"
+  },
+  "GHS_BUILT_S": {
+   "url": "https://jrc-ghsl.s3.eu-central-1.amazonaws.com/ghs-built-s/r2023a/4326/30asec/2020/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0.tif",
+   "mirror": "AWS Open Data registry s3://jrc-ghsl (eu-central-1), anonymous HTTPS",
+   "sha256": "c622f77878056a29f41496a0d8412bf381f4501c546ef07e7d5a76696cefbc5b",
+   "bytes": 173085842,
+   "crop": {
+    "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\phoenix__GHS_BUILT_S.tif",
+    "window": [
+     6650,
+     8120,
+     55,
+     79
+    ],
+    "pad_deg": 0.08,
+    "sha256": "972d54a637a5602a99ee685f8fabe5836935145ec778038be5f90da5154f0f46",
+    "bytes": 13919
+   },
+   "path": "D:\\Foresets\\illicit_env_data_recon_2026-12-24\\experiments\\EXP-28\\raw\\ghsl\\phoenix__GHS_BUILT_S.tif"
+  }
+ },
+ "grid": {
+  "bbox_wsen": [
+   -112.25,
+   33.3,
+   -111.75,
+   33.6
+  ],
+  "crs": "EPSG:32612",
+  "resolution_m": 1000.0,
+  "grid_height": 34,
+  "grid_width": 47,
+  "cells_in_grid": 1598,
+  "cells_written": 1291,
+  "dropped_missing_data": 0,
+  "dropped_cloud": 0,
+  "max_cloud_frac": 0.1,
+  "dropped_implausible_ndvi": 0,
+  "dropped_below_min_built": 307,
+  "min_built": 0.05,
+  "lst_input": "phoenix__ST_B10.tif",
+  "lst_scale": 0.00341802,
+  "lst_offset": 149.0,
+  "sr_scale": 2.75e-05,
+  "sr_offset": -0.2,
+  "pop_input": "phoenix__GHS_POP.tif"
+ },
+ "cells": 1291,
+ "fetched_utc": "2026-12-25T00:56:18Z",
+ "pipeline": "archived nanjing/fetch_inputs.py + build_grid.py (1 km, min_built 0.05, max_cloud_frac 0.10, Landsat C2 L2 ST_B10/SR_B4/SR_B5/QA_PIXEL, GHSL R2023A E2020 30 arc-sec)"
+}

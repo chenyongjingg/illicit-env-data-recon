@@ -1,0 +1,54 @@
+{
+ "cities": [
+  "nanjing",
+  "beijing",
+  "shanghai",
+  "hangzhou",
+  "hefei",
+  "wuhan",
+  "xian",
+  "zhengzhou",
+  "phoenix",
+  "delhi",
+  "singapore",
+  "athens",
+  "berlin"
+ ],
+ "models": [
+  "rf",
+  "gbm",
+  "ridge"
+ ],
+ "rate": 0.1,
+ "arms": [
+  "directional",
+  "random",
+  "threshold"
+ ],
+ "schemes": {
+  "heat_led": [
+   0.5,
+   0.3,
+   0.2
+  ],
+  "equal": [
+   0.3333333333333333,
+   0.3333333333333333,
+   0.3333333333333333
+  ],
+  "equity_green": [
+   0.2,
+   0.4,
+   0.4
+  ]
+ },
+ "draws": 30,
+ "trees": 200,
+ "delta": 2.0,
+ "seed": 7,
+ "folds": 5,
+ "cells_dir": null,
+ "elapsed_s": 814.6,
+ "finished_utc": "2026-12-25T02:25:55Z",
+ "definition": "composite = wH*rank01(pred_LST) + wP*rank01(pop) + wG*(1-rank01(ndvi)); top 10% by composite; vulnerable = pop>=p70 & ndvi<=median (unchanged)"
+}

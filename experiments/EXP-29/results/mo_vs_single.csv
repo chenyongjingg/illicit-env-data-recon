@@ -1,0 +1,4 @@
+scheme,n_configs,mo_lower_than_single,mo_higher_than_single,median_single,median_mo,median_drop_dir_single,median_drop_dir_single_all
+equal,39,32,7,26.69,12.86,16.25,35.9
+equity_green,39,35,4,26.69,7.03,9.63,35.9
+heat_led,39,30,9,26.69,17.07,24.71,35.9
